@@ -5,19 +5,215 @@
 <link>https://arxiv.org/list/q-fin.ST/recent</link>
 
 <item>
+<title>Improving Algorithmic Trading for BESS on Intraday Electricity Markets through Distributional Price Forecasts</title>
+<link>https://arxiv.org/abs/2611.17170</link>
+<guid>https://arxiv.org/abs/2611.17170</guid>
+<content:encoded><![CDATA[
+<div> BESS储能 日内市场 限价订单簿 预测 策略优化
+<br><br>总结: 针对BESS在日内市场缺乏针对性预测的问题，本文提出了一种基于限价订单簿动态的新目标变量，扩展了滚动内在策略。该方法在保持计算效率的同时，能更好地预测未来利润机会。在高频模拟中，相比基础策略，利润提升42%。研究还发现预测准确性与稳定性呈逆相关，且BESS的规模与持续时间共同影响盈利能力和预测收益。 <div>
+Grid-scale battery energy storage systems (BESS) are becoming increasingly important in short-term energy markets, where they help balance fluctuations in variable renewable generation. In many countries, the continuous intraday market is the most important wholesale market for BESS to monetize their flexibility. In this paper, we propose an extension to the myopic rolling intrinsic policy that incorporates intraday price forecasts tailored specifically to the BESS trading problem. While a large literature addresses intraday price forecasting, most existing work focuses on volume-weighted prices during the last hours of trading and consequently fails to capture the features most relevant to BESS trading. Our approach addresses this gap by introducing a novel target variable derived from the limit order book and its dynamics. The resulting forecasts are designed to inform the optimization about future profit opportunities while preserving computational efficiency and avoiding the burden of full stochastic optimization. In a realistic high-frequency simulation setting covering 2023 and 2024, our method improves profits by up to 42% over the naive rolling intrinsic formulation. We further analyze the relationship between forecast accuracy, stability, and financial performance, establishing a clear inverse relationship between accuracy and stability. Finally, we find evidence that BESS size and duration jointly influence both overall profitability and the marginal benefit of incorporating forecasts.
+
+arXiv categories: q-fin.ST, q-fin.CP, q-fin.TR, stat.AP
+]]></content:encoded>
+<pubDate>Thu, 12 Nov 2026 17:43:52 +0000</pubDate>
+<pubDate>Thu, 12 Nov 2026 17:43:52 +0000</pubDate>
+</item>
+<item>
+<title>Global Seasonality Factor Investing</title>
+<link>https://arxiv.org/abs/2611.15657</link>
+<guid>https://arxiv.org/abs/2611.15657</guid>
+<content:encoded><![CDATA[
+<div> 季节性, 期货市场, 风险调整回报, 统计学习, 因子模型
+<br><br>总结:
+1. 发现全球期货市场普遍存在5种季节性异常，非现有因子可解释。
+2. 利用统计学习拟合非线性模型，区分快慢速季节性。
+3. 快速模式（日/月）因高换手导致净回报为负，慢速模式（季/半年/年）则产生正净回报。
+4. 均值加权模型组合具有竞争力夏普比率且不相关。
+5. 加入季节性因子可使全球投资组合夏普比率提升约30%。 <div>
+We study seasonality as a factor for predicting risk-adjusted returns across global futures markets. We document five seasonality anomalies that, in aggregate, are pervasive across bond, commodity and equity markets. We demonstrate that each seasonality factor produces excess returns that are not reasonably explained by established global time series carry, momentum and skewness factors. We apply recent innovations in statistical learning and fit nonlinear seasonality models at the individual market level, thereby allowing each feature-market pair to express its unique seasonal prediction pattern. We discuss candidate economic rationales for the existence and persistence of each seasonality anomaly. Walk-forward out-of-sample testing demonstrates that fast-moving seasonal patterns, such as day-of-week and day-of-month, produce strong gross performance but with extremely high turnover, resulting in negative performance net of transaction costs. In contrast, slower-moving seasonal patterns, such as day-of-quarter, day-of-half-year and day-of-year, produce positive gross performance and, with the exception of day-of-quarter, positive net performance. An equal-weight ensemble of seasonality models produces an out-of-sample Sharpe ratio that is competitive with, and uncorrelated to, established global time series factor portfolios. Empirical results demonstrate that adding seasonality to a global factor portfolio increases the out-of-sample Sharpe ratio by approximately $30\%$ over the full evaluation period.
+
+arXiv categories: q-fin.MF, q-fin.PM, q-fin.ST
+]]></content:encoded>
+<pubDate>Wed, 11 Nov 2026 16:06:34 +0000</pubDate>
+<pubDate>Wed, 11 Nov 2026 16:06:34 +0000</pubDate>
+</item>
+<item>
+<title>Idiosyncratic Market Effects in Global Time Series Momentum</title>
+<link>https://arxiv.org/abs/2611.15646</link>
+<guid>https://arxiv.org/abs/2611.15646</guid>
+<content:encoded><![CDATA[
+<div> 时间序列动量 非线性因子模型 个体市场 异质性 样本外表现
+<br><br>总结:
+- 介绍了时间序列动量及其从线性模型到全局非线性因子模型的扩展。
+- 指出个体市场模型与全局模型相比具有独特的响应曲线。
+- 提出了一个允许每个特征-市场对表现其独特预测行为的框架。
+- 证明拟合个体市场的非线性模型是稳健的，即使样本量小，也能提高样本外表现。 <div>
+Time series momentum is a pervasive explanatory factor in financial markets whereby a market's recent historical average return positively predicts future returns. Recent applications of statistical learning augment the traditional linear model definition with a more descriptive global nonlinear factor model. We extend the work of \citet{MoskowitzNonlinear} and demonstrate that models fit at the individual market level exhibit response curves that are distinct from the global factor model. We highlight the heterogeneity of forward market returns as a function of time series momentum and provide a framework that enables each feature-market pair to express its unique prediction behaviour. Empirical results demonstrate that, despite substantially smaller sample sizes, fitting nonlinear models to individual markets is a robust and often overlooked modelling approach that can result in a marginal improvement in out-of-sample performance.
+
+arXiv categories: q-fin.MF, q-fin.PM, q-fin.ST
+]]></content:encoded>
+<pubDate>Wed, 11 Nov 2026 15:56:37 +0000</pubDate>
+<pubDate>Wed, 11 Nov 2026 15:56:37 +0000</pubDate>
+</item>
+<item>
+<title>Parsimonious and Flexible Parameterizations for Realized Covariance Matrix Models</title>
+<link>https://arxiv.org/abs/2611.15619</link>
+<guid>https://arxiv.org/abs/2611.15619</guid>
+<content:encoded><![CDATA[
+<div> 动态条件协方差, 金融资产收益, 正定性, 时变系数, 协方差模型
+<br><br>总结:
+1. 指出动态协方差模型面临参数爆炸（维度诅咒）及保持正定性的挑战，且简单模型无法捕捉复杂关系。
+2. 提出一种新参数化方法，允许时变系数但保持参数简洁。
+3. 推导了确保正定性的充分条件。
+4. 通过蒙特卡洛模拟和实证分析验证了方法。
+5. 结果显示模型能捕捉复杂依赖结构且保持计算可处理性。 <div>
+Covariance models describe the dynamics of conditional covariance matrices as functions of past variances and covariances and are widely used to model the joint evolution of financial asset returns. Their specification faces two major challenges: the curse of dimensionality, whereby the number of parameters increases rapidly with the matrix dimension, and the need to ensure the positive definiteness of the estimated covariance matrices. Moreover, commonly used parsimonious parameterizations, such as scalar and diagonal specifications, fail to capture complex interactions among variances and covariances across assets and cannot accommodate the abrupt changes that often characterize financial markets. We propose a new class of parameterizations that reconciles parsimony with flexibility by allowing distinct, time-varying coefficients for each variance and covariance while requiring only a limited number of parameters. We derive sufficient conditions to ensure the positive definiteness of the resulting covariance matrices and assess the proposed approach through Monte Carlo simulations and an empirical application. The results show that the proposed models can capture complex dependence structures while preserving computational tractability.
+
+arXiv categories: q-fin.ST
+]]></content:encoded>
+<pubDate>Wed, 11 Nov 2026 15:36:27 +0000</pubDate>
+<pubDate>Wed, 11 Nov 2026 15:36:27 +0000</pubDate>
+</item>
+<item>
+<title>Point-in-Time Encoders for Earnings Calls</title>
+<link>https://arxiv.org/abs/2611.14325</link>
+<guid>https://arxiv.org/abs/2611.14325</guid>
+<content:encoded><![CDATA[
+<div> 文本编码器, 前瞻偏差, 点时编码器, 检索效果, 收益预测<br><br>总结: 为解决金融回测中的前瞻偏差，文章训练了2010-2024年的点时编码器。专用编码器在检索答案上优于通用编码器；其向量提高了预测收益的相关性；迭代训练的编码器在早期季度表现更好，提升了基于检索的模型效果。但点时编码器对回报预测帮助不大。 <div>
+Text encoders turn earnings calls into vectors for search, for language models that answer from retrieved passages, and for forecasting models. A live retriever can use an encoder trained once on all available text, as finance retrievers are, but a backtest needs an encoder that read no text written after the date of each vector. To address this look-ahead bias, from 412,248 calls we train vintages under four pretraining recipes, with yearly cutoffs from 2010 to 2024, and each vintage reads only text dated on or before its cutoff. We then fine-tune each vintage on the question-answer pairs of the calls themselves. The vintages we train on calls alone, with 33.8M parameters, retrieve answers on held-out calls better than the general retrievers we tested in every test quarter. Their vectors also raise by about half the rank correlation between next-day returns and forecasts built from past returns and firm size. When each vintage continues the previous one, a later vintage retrieves better on earlier quarters than the vintage available at the time, and a point-in-time language model that answers from the passages the later vintage retrieves inherits the gain. The 2024 vintage of our families also forecasts earnings surprises better, although the interval of this gain includes zero on calls that no vintage read. It forecasts returns no better, so point-in-time vintages matter most for retrieval and little for forecasts of returns.
+
+arXiv categories: cs.CL, cs.IR, q-fin.ST
+]]></content:encoded>
+<pubDate>Tue, 10 Nov 2026 16:49:15 +0000</pubDate>
+<pubDate>Tue, 10 Nov 2026 16:49:15 +0000</pubDate>
+</item>
+<item>
+<title>Tabular Foundation Models in Financial Predictions</title>
+<link>https://arxiv.org/abs/2611.13550</link>
+<guid>https://arxiv.org/abs/2611.13550</guid>
+<content:encoded><![CDATA[
+<div> 表格基础模型, 收益预测, TabFM, 会计研究, 大语言模型<br><br>总结:
+本文介绍了表格基础模型在会计研究中的应用，主要评估其预测企业下一年度收益变化的能力。
+1. TabFM具备上下文学习能力，无需微调，且在合成数据上预训练以避免前视偏差。
+2. 与大语言模型和树模型相比，TabFM在准确性上更优，且计算成本更低。
+3. 树模型预测速度更快，但准确度较低，体现了精度与速度的权衡。
+4. 结论认为TFM是预测领域的新工具，但需注意单一基准下的局限性。 <div>
+This technical note introduces tabular foundation models (TFMs) to accounting research and evaluates their performance in one common benchmark task: predicting firms' next-year earnings changes. TFMs produce numeric predictions and learn in context, without post-release training or tuning, making them natural and easy to use for forecasting. The TFMs we study are pretrained on synthetic tabular data, so they avoid look-ahead bias from memorizing firms' outcomes. We compare Google Research's TabFM with a fine-tuned open-weight large language model developed in recent accounting research and with several tree-based models. TabFM is more accurate than all comparison models. It is also faster and less computationally intensive than the large language model. Several tree-based specifications produce predictions more quickly than TabFM, so choosing between them involves a trade-off between accuracy and speed. We conclude that TFMs have promise as a new tool for forecasting in accounting and finance. However, our evaluation is based on a single benchmark task, and no class of models is likely to dominate in all settings.
+
+arXiv categories: cs.LG, q-fin.CP, q-fin.ST
+]]></content:encoded>
+<pubDate>Tue, 10 Nov 2026 04:09:40 +0000</pubDate>
+<pubDate>Tue, 10 Nov 2026 04:09:40 +0000</pubDate>
+</item>
+<item>
+<title>Making sense of rule 605</title>
+<link>https://arxiv.org/abs/2611.13365</link>
+<guid>https://arxiv.org/abs/2611.13365</guid>
+<content:encoded><![CDATA[
+<div> Virtu, SoHo, 预测准确性, 月度相关性, 交易参数<br><br>总结: 本文分析了Virtu和SoHo在2021年1月至2024年3月期间的月度报告。研究发现，尽管股票订单概率律相对稳定，线性回归和LSTM等标准方法的预测能力较差，但月度相关性表现出高度的稳定性和可预测性。研究重点考察了由26个交易参数产生的16个数据集的分布情况。 <div>
+The paper analyzes monthly reports of two companies: one market maker, Virtu, and one broker-dealer, SoHo, in the period between January 2021 and March 2024. The predictive power of standard methods for the probability laws of stock orders- linear regression and LSTM- is poor, despite their probability laws being relatively stable. However, the month-to-month correlations are highly stable and predictable. In this paper, we study the distributions of the sixteen datasets resulting from the 26 stock-trading parameters reported by brokerages under regulatory requirements.
+
+arXiv categories: q-fin.TR, q-fin.GN, q-fin.ST
+]]></content:encoded>
+<pubDate>Mon, 09 Nov 2026 23:38:44 +0000</pubDate>
+<pubDate>Mon, 09 Nov 2026 23:38:44 +0000</pubDate>
+</item>
+<item>
+<title>Optimal execution in a fractional setting with reinforcement learning</title>
+<link>https://arxiv.org/abs/2611.11373</link>
+<guid>https://arxiv.org/abs/2611.11373</guid>
+<content:encoded><![CDATA[
+<div> 分数布朗运动, 线性市场冲击, 最优清算, 策略梯度, CARA效用
+
+<br><br>总结: 本文研究了具有线性市场冲击的分数布朗运动最优清算问题。针对 $H \neq 1/2$ 时确定性解失效的情况，提出利用价格增量相关性，通过参数化为神经网络的策略梯度算法最大化CARA效用，实现了清算策略的显著改进。 <div>
+We consider the problem of optimal liquidation with linear market impact, as in the seminal work of Almgren and Chriss, but with an asset driven by a fractional Brownian motion. For $H \neq 1/2$, we observe that the deterministic solution given by Almgren and Chriss is no longer optimal. We develop a strategy to exploit the information induced by the correlation between price increments. The strategy is derived from a policy gradient algorithm, parameterized by a neural network, trained to maximise the CARA utility, for which our method allows for significant improvements.
+
+arXiv categories: q-fin.TR, q-fin.CP, q-fin.ST
+]]></content:encoded>
+<pubDate>Sun, 08 Nov 2026 13:31:28 +0000</pubDate>
+<pubDate>Sun, 08 Nov 2026 13:31:28 +0000</pubDate>
+</item>
+<item>
+<title>Is price-impact decay statistically identifiable by propagator estimation? Diffusive prices force the inferred kernel to be transient and fine-tuned</title>
+<link>https://arxiv.org/abs/2611.10574</link>
+<guid>https://arxiv.org/abs/2611.10574</guid>
+<content:encoded><![CDATA[
+<div> 经济物理学, 扩散, 冲击衰减, 传播者模型, 无果定理
+<br><br>
+总结: 文章针对市场订单流记忆性与价格扩散的矛盾，提出传播者模型作为解决方案。作者证明了一个无果定理：在Wiener-Hopf去卷积下，冲击衰减无法被统计识别。即使真实冲击永久，推断出的传播者也会呈现瞬态和精细平衡衰减。文中通过一个具有永久冲击的精确可解模型证实了这一点。结论是，这种衰减是去卷积的属性，而非冲击衰减的证据。 <div>
+Despite the long memory of market-order flow, price dynamics remain diffusive---a seemingly paradoxical coexistence known in econophysics as the diffusivity puzzle. The propagator model has long been regarded as a promising solution: price impact decays in time, finely balanced against the order-flow memory, and propagators inferred from data have been reported to be consistent with this fine balance. Here we prove a no-go theorem: asymptotic impact decay is not statistically identifiable by propagator estimation, since for diffusive prices the fine-tuned decay is returned whether or not the true impact decays. It rests on universal theorems for the Wiener--Hopf deconvolution by which propagators are inferred under long-memory order flow: (i) the inferred propagator is necessarily transient, even when the true impact is permanent; (ii) under a mild condition, it decays with the fine-balance exponent, fixed by the order-flow autocorrelation alone. The fine-tuned decay is thus a property of the deconvolution, not evidence of impact decay. We demonstrate this with an exactly solvable null model that retains order splitting and the square-root law but whose impact is strictly permanent: the inferred propagator shows an artificial fine-tuned decay although the true impact never decays. Nonlinear propagator estimation, being of Wiener--Hopf type, is subject to the same theorems whenever true metaorders have long memory.
+
+arXiv categories: q-fin.TR, cond-mat.stat-mech, physics.soc-ph, q-fin.MF, q-fin.ST
+]]></content:encoded>
+<pubDate>Sat, 07 Nov 2026 08:29:10 +0000</pubDate>
+<pubDate>Sat, 07 Nov 2026 08:29:10 +0000</pubDate>
+</item>
+<item>
+<title>Objective Diversification of Dynamic Hedging</title>
+<link>https://arxiv.org/abs/2611.10333</link>
+<guid>https://arxiv.org/abs/2611.10333</guid>
+<content:encoded><![CDATA[
+<div> 对冲目标、滚动估计、预期损失、自适应加权、多输出模型
+<br><br>总结:
+*   构建了五种基于不同目标（最小方差、LAD、下侧半方差、分位数、预期损失）的滚动对冲比率估计量。
+*   利用多输出ExtraTrees模型预测候选估计量排名，并通过自适应加权与基准对比。
+*   结果显示，自适应加权在所有16种目标-窗口组合中均提升了损失。
+*   即使是无权重的简单平均，也能改善下侧和分位数对冲。
+*   结论表明，基于其他目标的估计量可用于固定最终目标的对冲，自适应加权能带来进一步改进。 <div>
+A hedging objective reflects the risk preference of the hedger, so the conventional approach is to estimate the hedge ratio directly under the chosen objective. This paper asks whether that estimate should be used alone. We construct five objective-specific rolling hedge-ratio estimators---minimum variance, least absolute deviation (LAD), downside semivariance, lower-tail quantile, and Expected Shortfall (ES)---from the same historical stock--market returns, and combine the resulting estimates under a fixed final evaluation objective. Separate multi-output ExtraTrees models predict the within-stock-date ranks of the five candidates under MSE, LAD, downside semivariance, and 10\% quantile loss. The design uses pre-specified 60-, 90-, 120-, and 180-day windows with objective-matched rolling estimators as benchmarks. Adaptive weighting improves the corresponding loss in all sixteen objective--window comparisons. Equal weighting, which uses the same objective-specific hedge ratios without state variables or learned reweighting, already improves downside and quantile hedging. The results therefore suggest that estimates generated under other objectives can be useful even when the final hedging preference and evaluation objective are fixed, while adaptive weighting can provide a further improvement.
+
+arXiv categories: q-fin.ST, q-fin.RM, stat.ML
+]]></content:encoded>
+<pubDate>Sat, 07 Nov 2026 00:03:55 +0000</pubDate>
+<pubDate>Sat, 07 Nov 2026 00:03:55 +0000</pubDate>
+</item>
+<item>
+<title>The End-of-Day Reversal After 2019: A Pre-Registered Test on S&amp;P 500 Stocks Excluding Heavily Traded Names</title>
+<link>https://arxiv.org/abs/2611.09286</link>
+<guid>https://arxiv.org/abs/2611.09286</guid>
+<content:encoded><![CDATA[
+<div> 尾盘反转, S&P 500, 点在时间, 预注册, 统计显著性
+<br><br>总结: 研究验证了2019年发现的尾盘反转效应。使用点在时间（PIT）数据和排除80只高频交易股的样本，2016-2019年测得反转显著。2023-2026年测得反转仍为3.05 bps，但95%置信区间显示大幅下降。具体来看，2020-2022年反转消失，2023年占主要贡献，2020年后总体减弱至1.69 bps。全指数反转从3.40 bps降至0.74 bps。预注册的机制测试均未通过。 <div>
+Baltussen, Da and Soebhag (2025) document an end-of-day reversal in U.S. stocks through December 2019: intraday losers outperform intraday winners over the last half hour of trading. We test it on later data, on point-in-time S&amp;P 500 members excluding about 80 heavily traded stocks we had examined in earlier, unpublished work. Under a private pre-registration, the 2016-2019 data had to reproduce the published sign before any statistic linking the sort to the outcome was computed on later primary-sample data. Measured to the last trade before the closing auction, the dollar-volume-weighted reversal is 3.13 bps per day (t = 7.5) in 2016-2019 and 3.05 bps (t = 3.0) in 2023-2026, with a one-sided 95% bound on the decline of 61%. The result depends on the window: the reversal is indistinguishable from zero in 2020-2022, 2023 carries much of the later estimate, and from 2020 onward it is 1.69 bps (t = 2.3), with a bound of 91%. A proxy sample, added after the run, gives 2.81 and 3.86 bps. On the full index the reversal falls from 3.40 to 0.74 bps (t of the change -1.83, short of the registered bar of -3); descriptive comparisons concentrate this weakness in the very largest stocks. No pre-registered mechanism test passes.
+
+arXiv categories: q-fin.ST, q-fin.TR
+]]></content:encoded>
+<pubDate>Fri, 06 Nov 2026 10:40:26 +0000</pubDate>
+<pubDate>Fri, 06 Nov 2026 10:40:26 +0000</pubDate>
+</item>
+<item>
+<title>Price-Volume Correlations Are Always Zero</title>
+<link>https://arxiv.org/abs/2611.08528</link>
+<guid>https://arxiv.org/abs/2611.08528</guid>
+<content:encoded><![CDATA[
+<div> 价格-数量相关性, 数量加权平均价格, 实证计算, 误导性结果, 统计依赖性
+
+<br><br>总结:
+1. 传统基于价格、数量和时间的实证计算总是导致零相关性。
+2. 误导源于使用了数量加权平均价格，该价格依赖于数量而非单纯价格时间序列。
+3. 所谓的正负结果实质是价格与数量平方之间的相关性。
+4. 为确定真实统计依赖性，应计算价格与数量平方的相关性。 <div>
+We argue that the use of the empirical time series of values, volumes, and prices of consecutive trades made during the averaging interval to calculate the price-volume correlation in a way that follows the definition of correlation always gives zero correlation. We show that the usual expression for the empirical calculation of the correlation misleads the researchers and doesn't fulfill the definition of price-volume correlation. The mistake has its origin in the dependence of volume weighted average price on the mean values and volumes of trades during the averaging interval but not on time series of prices only. The true sense of the declared positive or negative results of the empirical calculations of price-volume correlations made by numerous researchers in reality is determined by the difference between the volume weighted average price and its limiting expression of average price, which is correct only when all volumes of consecutive trades are constant, and multiplication of this difference by the mean trade volume. To empirically determine the statistical dependence between time series of prices and trade volumes, one should calculate the correlations between prices and squares of trade volumes or correlations between squares of prices and squares of volumes. We derive the expressions for empirical calculations of these correlations.
+
+arXiv categories: econ.EM, q-fin.PM, q-fin.PR, q-fin.ST, q-fin.TR
+]]></content:encoded>
+<pubDate>Wed, 04 Nov 2026 10:08:04 +0000</pubDate>
+<pubDate>Wed, 04 Nov 2026 10:08:04 +0000</pubDate>
+</item>
+
+<item>
 <title>Neural Realized Measures: Forecast-Supervised Intraday Aggregation for Volatility Forecasting</title>
 <link>https://arxiv.org/abs/2611.07287</link>
 <guid>https://arxiv.org/abs/2611.07287</guid>
 <content:encoded><![CDATA[
 <div> 高频波动率预测, 神经实现测度, 预测监督聚合, 实现测度, 加密货币
 
-<br><br>总结:
+<br /><br />总结:
 文章提出Neural Realized Measures (NRM)框架，通过预测目标监督学习聚合权重，替代传统固定规则。该方法保留了原始测度贡献及逐条目归因能力，且包含传统方法作为特例。在Heston模拟和加密货币数据的评估中，NRM在多种模型下均降低了RMSE和QLIKE。分析显示学习到的权重具有系统性的时间效应和非线性上下文特征。 <div>
 High-frequency volatility forecasting typically separates measurement from prediction: intraday observations are first compressed into a daily realized measure using a fixed aggregation rule, and the resulting statistic is then passed to a forecasting model. This conventional pipeline therefore treats measure construction as forecast-agnostic preprocessing. We ask whether the aggregation stage itself can instead be learned from the downstream forecasting objective while preserving the statistical structure of established realized measures. We propose Neural Realized Measures (NRM), a primitive-preserving, forecast-supervised aggregation framework that retains the original measure-specific intraday contributions but replaces uniform aggregation with positive, mean-normalized context-dependent weights. Uniform weights exactly recover the corresponding raw realized measure (RRM), so the classical construction is nested as a special case. Because NRM remains an explicit weighted sum of established primitive contributions, it also retains direct bar-level attribution. Across SF, HAR, and MIDAS forecasting specifications, NRM is evaluated against corresponding RRM specifications under controlled comparisons. In Heston simulations, NRM reduces RMSE for both contemporaneous and next-day latent integrated variance across all evaluated primitive--regime combinations. On six cryptocurrencies using five-minute data, NRM improves QLIKE in all 54 paired out-of-sample comparisons, with mean gains of 7.23\%, 8.15\%, and 9.22\% under SF, HAR, and MIDAS, respectively. Validation-selected NRM specifications also achieve the lowest mean QLIKE across the six assets among the evaluated approaches. Ablation and SHAP analyses reveal systematic time-of-day and nonlinear local-context effects in the learned allocation.
 
 arXiv categories: q-fin.ST, stat.ML
 ]]></content:encoded>
-<pubDate>Thu, 05 Nov 2026 01:10:44 +0000</pubDate>
 <pubDate>Thu, 05 Nov 2026 01:10:44 +0000</pubDate>
 </item>
 <item>
@@ -26,12 +222,11 @@ arXiv categories: q-fin.ST, stat.ML
 <guid>https://arxiv.org/abs/2611.06459</guid>
 <content:encoded><![CDATA[
 <div> 分位数积分 解析密度 独立性 Black-Scholes隐含波动率 区间表示
-<br><br>总结: 本文证明了严格正实解析密度的分位数积分存在独立于概率水平的轮廓。文章提供了明确的构造方法，覆盖了五个广泛的分布族。最终，利用前向函数得出了Black-Scholes隐含波动率的有限区间表示。 <div>
+<br /><br />总结: 本文证明了严格正实解析密度的分位数积分存在独立于概率水平的轮廓。文章提供了明确的构造方法，覆盖了五个广泛的分布族。最终，利用前向函数得出了Black-Scholes隐含波动率的有限区间表示。 <div>
 This work proves existence of contours independent of probability level for exact quantile integrals of strictly positive real-analytic densities. Explicit constructions cover five broad distribution families and yield a finite-interval representation of Black-Scholes implied volatility using forward functions.
 
 arXiv categories: q-fin.ST, math.PR
 ]]></content:encoded>
-<pubDate>Wed, 04 Nov 2026 12:56:31 +0000</pubDate>
 <pubDate>Wed, 04 Nov 2026 12:56:31 +0000</pubDate>
 </item>
 <item>
@@ -41,12 +236,11 @@ arXiv categories: q-fin.ST, math.PR
 <content:encoded><![CDATA[
 <div> Hyperliquid, Level-4, 钱包身份, 回报预测, 高频交易特征
 
-<br><br>总结: 本文利用Hyperliquid Level-4数据（含钱包身份）重构全深度订单簿，进行短期回报预测。研究发现，基于名义交易量的排名在相邻窗口间保持稳定。通过将钱包身份作为特征，在调整协变量后，预测收益在顶部十分位达到3.11个基点。此外，利用顶级交易者的特征将1秒期外R2从10.88%提升至12%。 <div>
+<br /><br />总结: 本文利用Hyperliquid Level-4数据（含钱包身份）重构全深度订单簿，进行短期回报预测。研究发现，基于名义交易量的排名在相邻窗口间保持稳定。通过将钱包身份作为特征，在调整协变量后，预测收益在顶部十分位达到3.11个基点。此外，利用顶级交易者的特征将1秒期外R2从10.88%提升至12%。 <div>
 Conventional public order-book data summarize trading without identifying the accounts behind it. Hyperliquid's Level-4 record also exposes persistent pseudonymous wallet addresses. We reconstruct full-depth books from consensus-ordered messages and evaluate wallet identity as a feature for short-horizon return prediction. The July 1-27, 2026 record covers 17.1 billion messages, 14.3 million aggressive orders by 147,113 wallets, and $84.3 billion in taker notional across ten markets. In the three model markets, notional-weighted ten-second markout rankings persist across adjacent ten-day windows (Spearman rho = 0.52); covariate-adjusted validation markouts reach 3.11 basis points in the top ventile. On a 100-millisecond grid, eleven features describing previously scored top-decile wallets raise one-second out-of-sample R2 from 10.88% to 12.
 
 arXiv categories: q-fin.TR, q-fin.ST
 ]]></content:encoded>
-<pubDate>Tue, 03 Nov 2026 17:03:36 +0000</pubDate>
 <pubDate>Tue, 03 Nov 2026 17:03:36 +0000</pubDate>
 </item>
 <item>
@@ -54,12 +248,11 @@ arXiv categories: q-fin.TR, q-fin.ST
 <link>https://arxiv.org/abs/2611.04223</link>
 <guid>https://arxiv.org/abs/2611.04223</guid>
 <content:encoded><![CDATA[
-<div> 序列预测区间, 校准记忆限制, 高波动状态, 金融范围预测, 近期优先<br><br>总结: 1. **问题识别**：序列预测区间仅靠聚合覆盖率评估会受限于校准记忆，导致在经济重要状态复发后出现误导。<br>2. **实验设置**：在次日金融范围预测中，保持模型和预算不变，对比了近期优先（FIFO）、无界状态历史和罕见重放三种方法。<br>3. **实证结果**：近期优先校准虽整体达标，但在高波动状态期间严重覆盖不足；罕见重放方法在高VIX区间表现更优。<br>4. **核心结论**：有界校准记忆属于预测信息设计，仅凭聚合校准指标无法发现特定状态下的可靠性失败。 <div>
+<div> 序列预测区间, 校准记忆限制, 高波动状态, 金融范围预测, 近期优先<br /><br />总结: 1. **问题识别**：序列预测区间仅靠聚合覆盖率评估会受限于校准记忆，导致在经济重要状态复发后出现误导。<br />2. **实验设置**：在次日金融范围预测中，保持模型和预算不变，对比了近期优先（FIFO）、无界状态历史和罕见重放三种方法。<br />3. **实证结果**：近期优先校准虽整体达标，但在高波动状态期间严重覆盖不足；罕见重放方法在高VIX区间表现更优。<br />4. **核心结论**：有界校准记忆属于预测信息设计，仅凭聚合校准指标无法发现特定状态下的可靠性失败。 <div>
 Sequential forecast intervals are often evaluated by aggregate coverage even when calibration memory is bounded. This can be misleading when economically important states recur after long absences: a recent-only buffer may satisfy its overall coverage target while no longer containing errors from earlier episodes of the returning state. We study this problem in next-day financial range forecasting, holding the forecasting model, conformity score, adaptive update, and memory budget constant while varying the historical residual information available at each query. Recent-only first-in, first-out (FIFO) calibration is near nominal in aggregate but undercovers substantially during high-volatility states in both an exchange-traded fund development panel and a fixed stock panel. An unbounded state-history reference yields a lower observed stress-period interval score; Rare replay yields lower high-VIX interval scores than the matched Recent-n and Hybrid-n controls in both panels, and the state-structured versus recent-only contrast is largest near stress re-entry. Bounded calibration memory is therefore part of the forecasting information design, and aggregate calibration alone can conceal state-specific reliability failures.
 
 arXiv categories: stat.ME, q-fin.ST
 ]]></content:encoded>
-<pubDate>Tue, 03 Nov 2026 03:04:15 +0000</pubDate>
 <pubDate>Tue, 03 Nov 2026 03:04:15 +0000</pubDate>
 </item>
 <item>
@@ -67,12 +260,11 @@ arXiv categories: stat.ME, q-fin.ST
 <link>https://arxiv.org/abs/2611.04116</link>
 <guid>https://arxiv.org/abs/2611.04116</guid>
 <content:encoded><![CDATA[
-<div> 时间非平稳性、模型排名逆转、R方分解、记忆敏感度、自适应回溯<br><br>总结:<br>提出统一框架：针对时间非平稳性下模型排名逆转问题，建立统一理论框架。<br>将预测误差分解为对齐度、失准激进性和预测不稳定性。<br>理论推导：推导复杂度边界，给出局部漂移下岭回归的最优记忆方程。<br>机制验证：在金融数据上验证，证明排名逆转由激进性激增驱动。 <div>
+<div> 时间非平稳性、模型排名逆转、R方分解、记忆敏感度、自适应回溯<br /><br />总结:<br />提出统一框架：针对时间非平稳性下模型排名逆转问题，建立统一理论框架。<br />将预测误差分解为对齐度、失准激进性和预测不稳定性。<br />理论推导：推导复杂度边界，给出局部漂移下岭回归的最优记忆方程。<br />机制验证：在金融数据上验证，证明排名逆转由激进性激增驱动。 <div>
 Under temporal nonstationarity, model performance rankings reverse across training horizons due to heterogeneous sensitivities to memory. While existing literature addresses adaptive lookbacks, effective model complexity, and empirical forecast evaluation in isolation, no unified framework explains the structural mechanics driving these rank reversals. We bridge this gap by deriving a model-agnostic decomposition of out-of-sample $R^2$ into target alignment, miscalibrated aggressiveness, and predictive instability. Within this framework, we mathematically characterize complexity phase boundaries, establish closed-form optimal-memory equations for ridge regression under local drift, and extend these guarantees to complex model architectures via surrogate bounds. We validate these theoretical dynamics by benchmarking 14 linear, tree-based, and neural architectures across large-scale financial panels. In doing so, our framework demonstrates that empirical model rank reversals are driven by predictable surges in miscalibrated aggressiveness, providing a rigorous mechanistic diagnosis of generalization under temporal shift.
 
 arXiv categories: cs.LG, q-fin.ST
 ]]></content:encoded>
-<pubDate>Tue, 03 Nov 2026 00:46:03 +0000</pubDate>
 <pubDate>Tue, 03 Nov 2026 00:46:03 +0000</pubDate>
 </item>
 <item>
@@ -80,12 +272,10 @@ arXiv categories: cs.LG, q-fin.ST
 <link>https://arxiv.org/abs/2611.04070</link>
 <guid>https://arxiv.org/abs/2611.04070</guid>
 <content:encoded><![CDATA[
-
 Researchers ask large language model (LLM) research agents whether a forecasting model beats a static benchmark, a verdict that real data cannot check. We treat the agent as a statistical test and score pre-specified runs of three frontier models and one open-weight model in simulated worlds with a planted signal. The agents detect weak signals more often than a pre-specified out-of-sample test, mainly because they accept weaker evidence: held to an agent's false-positive rate, a conventional in-sample test does as well or better. The agents claim predictability too often in worlds without a signal, state miscalibrated probabilities, and change their verdicts after a sentence about prior research; the magnitudes depend on the model. The excess false claims persist in simulated worlds without a resampling artifact. Agent verdicts are informative but need a neutral brief, a decision rule fixed outside the agent and a sealed holdout.
 
 arXiv categories: q-fin.ST
 ]]></content:encoded>
-<pubDate>Mon, 02 Nov 2026 23:25:11 +0000</pubDate>
 <pubDate>Mon, 02 Nov 2026 23:25:11 +0000</pubDate>
 </item>
 <item>
@@ -94,7 +284,7 @@ arXiv categories: q-fin.ST
 <guid>https://arxiv.org/abs/2611.04040</guid>
 <content:encoded><![CDATA[
 <div> PanelGP, 高斯过程, 条件因子模型, 非参数估计, 股票回报
-<br><br>总结:
+<br /><br />总结:
 1. 提出PanelGP，利用高斯过程非参数估计公司特征与经济条件对因子载荷及期望因子的影响。
 2. 通过稀疏变分推断分离异质与系统性风险，并预测回报和协方差矩阵。
 3. 相比IPCAs，非线性载荷能更好排名股票并提升预测准确度。
@@ -105,7 +295,6 @@ We develop PanelGP, a conditional factor model for large panels of stock returns
 arXiv categories: q-fin.ST, econ.EM, stat.ML
 ]]></content:encoded>
 <pubDate>Mon, 02 Nov 2026 22:35:34 +0000</pubDate>
-<pubDate>Mon, 02 Nov 2026 22:35:34 +0000</pubDate>
 </item>
 <item>
 <title>Thinking Fast, Trading Late: System One Decision Models vs the Market</title>
@@ -113,7 +302,7 @@ arXiv categories: q-fin.ST, econ.EM, stat.ML
 <guid>https://arxiv.org/abs/2611.03985</guid>
 <content:encoded><![CDATA[
 <div> 大语言模型, 股票预测, OLIVIA协议, 稳健性测试, 信息系数
-<br><br>总结:
+<br /><br />总结:
 1. 大语言模型通过阅读新闻预测股票，但需严格测试排除过拟合。
 2. 提出OLIVIA协议，通过掩码身份和加密分析计划进行盲测。
 3. 实验显示，微调模型在盲测中信号减弱，商业模型仅能预测开盘价变动。
@@ -123,7 +312,6 @@ Large language models (LLMs) read company news at scale, and backtests suggest t
 arXiv categories: cs.AI, cs.CL, cs.LG, q-fin.ST
 ]]></content:encoded>
 <pubDate>Mon, 02 Nov 2026 21:24:49 +0000</pubDate>
-<pubDate>Mon, 02 Nov 2026 21:24:49 +0000</pubDate>
 </item>
 <item>
 <title>Hardware-Aware Design and Layout Selection in Quantum Reservoir Computing for Insurance Claims Forecasting</title>
@@ -131,12 +319,11 @@ arXiv categories: cs.AI, cs.CL, cs.LG, q-fin.ST
 <guid>https://arxiv.org/abs/2611.03891</guid>
 <content:encoded><![CDATA[
 <div> 量子储备池计算, 保险索赔预测, 硬件感知布局, IBM Kingston, 转移鲁棒性
-<br><br>总结: 文章验证了小型量子储备池计算（QRC）在预测次日汽车保险索赔中的竞争力。通过基于硬件本原图和动力学筛选出五个候选模型，理想模拟中其RMSE与经典Ridge回归相当。在IBM Kingston处理器上，采用硬件感知布局显著优于Qiskit布局，避免了随机布局的严重失败，并将最大转移失真控制在7.59（Qiskit为11.84）。文章发现硬件感知布局能有效减少系统性预报偏移，结论是小型QRC能达到竞争性精度，且硬件感知布局能确保向硬件的稳定转移。 <div>
+<br /><br />总结: 文章验证了小型量子储备池计算（QRC）在预测次日汽车保险索赔中的竞争力。通过基于硬件本原图和动力学筛选出五个候选模型，理想模拟中其RMSE与经典Ridge回归相当。在IBM Kingston处理器上，采用硬件感知布局显著优于Qiskit布局，避免了随机布局的严重失败，并将最大转移失真控制在7.59（Qiskit为11.84）。文章发现硬件感知布局能有效减少系统性预报偏移，结论是小型QRC能达到竞争性精度，且硬件感知布局能确保向硬件的稳定转移。 <div>
 Quantum reservoir computing (QRC) processes temporal information through quantum dynamics, but it remains unclear whether small QRC models can forecast real data competitively with classical models and whether their predictions survive the transfer from ideal simulation to noisy hardware. We address both questions for a six-qubit gate-based reservoir that forecasts next-day motor-insurance claim counts. Five reservoir candidates were selected and frozen using hardware-native interaction graphs, Trotterized Ising dynamics, memory and measurement-robustness criteria, circuit cost, and calibrated-noise screening. On 232 held-out test days, the ideal candidates reached root-mean-square errors (RMSEs) of 5.66-6.12 claims/day, compared with 5.36 for ridge regression. For four of the five, the difference from ridge was not significant under a 95% block bootstrap, and their accuracy was comparable with classical recurrent and reservoir baselines. On the 156-qubit IBM Kingston processor, we ran 63 evaluations in 21 paired rounds, comparing hardware-aware, random-native, and Qiskit optimization level 1 layouts. Hardware-aware placement gave lower RMSE than Qiskit in every round, with a maximum transfer distortion of 7.59 claims/day (11.84 for Qiskit), and avoided the severe transfer failures seen for some random layouts. Most of the hardware distortion appeared as a systematic forecast shift, which a short hardware probe on training inputs detected before the test runs. Longer replay windows raised circuit cost without a consistent gain in forecasting accuracy or hardware transfer. Small QRC models can thus reach competitive accuracy on this task, and hardware-aware layout selection makes their transfer to IBM Kingston more consistent.
 
 arXiv categories: quant-ph, cs.LG, q-fin.ST
 ]]></content:encoded>
-<pubDate>Mon, 02 Nov 2026 19:58:16 +0000</pubDate>
 <pubDate>Mon, 02 Nov 2026 19:58:16 +0000</pubDate>
 </item>
 <item>
@@ -144,12 +331,11 @@ arXiv categories: quant-ph, cs.LG, q-fin.ST
 <link>https://arxiv.org/abs/2611.03384</link>
 <guid>https://arxiv.org/abs/2611.03384</guid>
 <content:encoded><![CDATA[
-<div> PROMOTE协议 交易规则 财富分配 Ville论证 伪外样本回放<br><br>总结: 文章提出了 PROMOTE 协议，为候选交易规则分配可预测的测试财富，并仅从回报中积累成本感知的 e-process。基于加权 Ville 论证，该协议在总财富约束下限制了宣称净得分非正的规则被推广的概率，支持依赖性候选和自适应监控。实验表明，相比未调整测试，PROMOTE 在零假设路径上实现了零假阳性，且具备 70.1% 的目标功率。市场回放显示成本后无推广。需注意，该证书仅控制历史错误推广，不保证部署时的盈利能力。 <div>
+<div> PROMOTE协议 交易规则 财富分配 Ville论证 伪外样本回放<br /><br />总结: 文章提出了 PROMOTE 协议，为候选交易规则分配可预测的测试财富，并仅从回报中积累成本感知的 e-process。基于加权 Ville 论证，该协议在总财富约束下限制了宣称净得分非正的规则被推广的概率，支持依赖性候选和自适应监控。实验表明，相比未调整测试，PROMOTE 在零假设路径上实现了零假阳性，且具备 70.1% 的目标功率。市场回放显示成本后无推广。需注意，该证书仅控制历史错误推广，不保证部署时的盈利能力。 <div>
 Financial research agents can generate and monitor trading rules faster than a human can document the resulting selection process. Candidates appear at data-dependent times, weak rules are abandoned, and promising ones are watched until they cross a reporting threshold. We introduce PROMOTE, a protocol that assigns every candidate predictable testing wealth at birth and accumulates a cost-aware e-process only from subsequent returns. If lifetime allocations sum to at most one, a weighted Ville argument bounds the probability of ever promoting a rule whose declared bounded net score has always had nonpositive conditional mean. The result permits dependent candidates, adaptive births, and indefinite monitoring. We audit the implementation in two settings. A retrospective pseudo-out-of-sample replay contains 24 panel--rule hypotheses, 3,000 shared-sign null paths, injected alternatives, and public ETF and industry data. Repeated unadjusted tests produce a family crossing in 94.5% of null paths, versus 0.0% for PROMOTE; at a 15-bp aligned ETF-component perturbation, PROMOTE has 70.1% target power and median crossing session 2,327. A separate exact mean-zero experiment lets an agent select candidate identities and birth times from past scores; the funded gate has 1.77% false-family crossings across 3,000 programs. The market replay produces zero promotions after costs. The certificate controls historical false promotion under the declared null; it is not a certificate that an earlier edge remains profitable at deployment. AI-use disclosure. Generative AI tools, including OpenAI Codex, assisted manuscript preparation. For this preprint version, Codex assisted with LaTeX editing, author and venue metadata, compilation, and layout checks.
 
 arXiv categories: cs.AI, q-fin.ST
 ]]></content:encoded>
-<pubDate>Mon, 02 Nov 2026 16:24:43 +0000</pubDate>
 <pubDate>Mon, 02 Nov 2026 16:24:43 +0000</pubDate>
 </item>
 <item>
@@ -159,12 +345,11 @@ arXiv categories: cs.AI, q-fin.ST
 <content:encoded><![CDATA[
 <div> EventGPT 银行事件预测 分层因果Transformer 无监督预训练 下游任务
 
-<br><br>总结:EventGPT是一种用于预测客户下一个事件的分层因果Transformer。它在包含千万级交易和定位数据的数据集上进行无监督预训练，训练效率高。模型在无标签情况下对首次交易等目标的预测准确率高达0.92，优于需大量标注数据的梯度提升方法。在产品预测任务中，其冻结嵌入虽略逊于工程特征，但作为集成组件能提升性能。代码与权重已开源。 <div>
+<br /><br />总结:EventGPT是一种用于预测客户下一个事件的分层因果Transformer。它在包含千万级交易和定位数据的数据集上进行无监督预训练，训练效率高。模型在无标签情况下对首次交易等目标的预测准确率高达0.92，优于需大量标注数据的梯度提升方法。在产品预测任务中，其冻结嵌入虽略逊于工程特征，但作为集成组件能提升性能。代码与权重已开源。 <div>
 A model pretrained to predict a customer's next event can estimate the probability of future events without training on their labels and provide a reusable representation for supervised downstream banking tasks. We pretrain EventGPT, a hierarchical causal transformer, by next-token maximum likelihood estimation on the public Multimodal Banking Dataset (MBD-mini: 100,224 clients, 38.8 million transactions and 66.3 million geolocation pings). Keeping one state per event, EventGPT trains in about two hours on one L4 GPU at windows up to 8,192 tokens. From its next-event distribution, with no labels, EventGPT scores five targets of the form "the client makes a transaction of a given kind for the first time next month" at ROC-AUC 0.79 to 0.92. Gradient boosting on 114 engineered features needs 10,000 to 300,000 labeled client-months to match it on four targets and stays below it on the fifth. For product prediction, frozen EventGPT embeddings score below the engineered features (mean ROC-AUC 0.787 against 0.808 over five test folds), and a rank-averaged ensemble of EventGPT, profile fields and token counts with the engineered features adds 0.014 to 0.017, of which 0.007 to 0.016 is EventGPT's own. The code and pretrained weights are released.
 
 arXiv categories: stat.ML, cs.LG, q-fin.ST
 ]]></content:encoded>
-<pubDate>Mon, 02 Nov 2026 15:36:23 +0000</pubDate>
 <pubDate>Mon, 02 Nov 2026 15:36:23 +0000</pubDate>
 </item>
 <item>
@@ -173,12 +358,11 @@ arXiv categories: stat.ML, cs.LG, q-fin.ST
 <guid>https://arxiv.org/abs/2611.03755</guid>
 <content:encoded><![CDATA[
 <div> System-1决策模型, 金融校准, 窄域微调, 混合语料补救, 概率预测
-<br><br>总结: 本文针对金融工作流提出System-1决策模型，在K2-Horizon和Qwen系列上验证了0.8B至32B参数模型。研究发现窄域微调会损害通用决策能力，且模型在现实结果问题上表现自然诚实的平坦校准概率。通过混合语料补救，可在保持政策天花板和校准的同时，提升公开基准表现，实现部署。 <div>
+<br /><br />总结: 本文针对金融工作流提出System-1决策模型，在K2-Horizon和Qwen系列上验证了0.8B至32B参数模型。研究发现窄域微调会损害通用决策能力，且模型在现实结果问题上表现自然诚实的平坦校准概率。通过混合语料补救，可在保持政策天花板和校准的同时，提升公开基准表现，实现部署。 <div>
 Financial workflows need fast, calibrated, auditable decisions, not just generated text. We train System-1 decision models, small language models fine-tuned to answer typed questions (choice/score/noul) with a probability in a single forward pass, across two model families (K2-Horizon and Qwen3.5/3.8) and nine rungs from 0.8B to 32B parameters, using one frozen LoRA recipe on a public decision benchmark and two new finance corpora: a programmatic-gold policy corpus (rule-reading with exact labels) and a reality-labeled outcome corpus (19,640 realized forward-return questions in walk-forward splits, plus a sealed 2026 test of 1,360 questions). Narrow fine-tuning costs general decision competence 9-45 percentage points, a data-mixture effect that shrinks with model scale and is associated with narrow-gradient volume. On reality-labeled questions, every trained rung from 0.8B to 32B lands at the horizon-conditioned prior baseline (accuracy 0.37-0.38, no detectable conditional edge under our controls); the models respond with flat, well-calibrated probabilities that track per-horizon base rates: naturally honest uncertainty, with a mid-scale calibration sweet spot (ECE 0.026 at 2B, degrading to 0.043-0.044 at 9-32B under prior drift). A mixed-corpus remediation carries all competencies in one adapter at modest cost: it matches or slightly exceeds the generalist specialist on the public benchmark while holding the policy ceiling and near-specialist outcome calibration, yielding a deployable artifact with per-domain temperature regimes and a band-dispatch escalation analysis: sharp, dispatchable bands where rules determine answers; flat, review-routing bands where reality does not.
 
 arXiv categories: cs.LG, q-fin.ST
 ]]></content:encoded>
-<pubDate>Mon, 02 Nov 2026 11:18:05 +0000</pubDate>
 <pubDate>Mon, 02 Nov 2026 11:18:05 +0000</pubDate>
 </item>
 <item>
@@ -186,12 +370,10 @@ arXiv categories: cs.LG, q-fin.ST
 <link>https://arxiv.org/abs/2611.02866</link>
 <guid>https://arxiv.org/abs/2611.02866</guid>
 <content:encoded><![CDATA[
-
 The limit order book (LOB) records outstanding buy and sell orders across multiple price levels. Its state evolves over time across market side, price level, and order attribute, naturally forming a multiway structure. However, existing LOB models typically flatten these dimensions into a matrix model, thus obscuring the existing structural relationships. Starting from first principles and the market-microstructure intuition of the LOB, we design TensorLOB to operate entirely in the tensor domain. TensorLOB uses mode-wise tensor contractions for feature extraction and directly contracts the learned representation with low-rank class-weight tensors for prediction, retaining the distinct roles of time, side, level, and attribute modes. Experiments on the FI-2010 benchmark show that TensorLOB achieves the highest accuracy, recall, and F1 score across all four evaluated horizons. This proof of concept highlights the potential of high-dimensional modelling of multi-way latent information intrinsic to financial markets, which has so far been largely overlooked.
 
 arXiv categories: cs.LG, q-fin.ST
 ]]></content:encoded>
-<pubDate>Mon, 02 Nov 2026 10:03:43 +0000</pubDate>
 <pubDate>Mon, 02 Nov 2026 10:03:43 +0000</pubDate>
 </item>
 <item>
@@ -199,15 +381,12 @@ arXiv categories: cs.LG, q-fin.ST
 <link>https://arxiv.org/abs/2611.01185</link>
 <guid>https://arxiv.org/abs/2611.01185</guid>
 <content:encoded><![CDATA[
-
 We introduce the Boom-Busty Marketron, a model of a multi-asset market in which the demand of a single collective investor moves prices and itself depends on market performance. This creates an investor-market reflexive loop in the spirit of Soros's theory. The market state is stationary without being at equilibrium: a non-equilibrium steady state (NESS), with broken detailed balance and a probability current circulating between mispricing, demand and volatility. While stochastic volatility with the leverage effect already breaks detailed balance and makes the market dynamics irreversible, the investor-market loop pushes the market further away from equilibrium. Calibrated to the S\&amp;P 500 from 1996 to 2024 by simulated moments, the model reproduces the stylised facts of returns together with quantitative metrics of the market, including cross-sectional ones, and its return and cycle statistics stay stationary for a century and a half on the 1996--2010 inputs. Its central emergent behaviour is a boom-bust cycle, whose frequency meets the S\&amp;P's within one-sigma ranges. The model also produces a default rate of the order of that of investment-grade issuers, prices inside Fisher Black's factor of two of value, the dumb-money effect of Frazzini and Lamont, and a measurable arrow of time. Standard long-short factors built from its cross section rotate through the cycle, and so do its industry groups along the defensive axis.
 
 arXiv categories: q-fin.ST, nlin.AO, q-fin.GN
 ]]></content:encoded>
 <pubDate>Sat, 31 Oct 2026 18:36:48 +0000</pubDate>
-<pubDate>Sat, 31 Oct 2026 18:36:48 +0000</pubDate>
 </item>
-
 <item>
 <title>Do Round Numbers Hold Prices? Occupation Densities and Depth-Conditioned Hazards in the Limit Order Book</title>
 <link>https://arxiv.org/abs/2610.34787</link>

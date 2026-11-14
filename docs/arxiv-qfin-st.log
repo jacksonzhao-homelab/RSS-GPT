@@ -146,3 +146,46 @@ Append: [TensorLOB: Structure-Preserving Tensor Learning for Limit Order Book Fo
 Append: [Boom-Busty Marketron as a Model of Market Dynamics: How Investor-Market Reflexivity Amplifies Non-Equilibrium](https://arxiv.org/abs/2611.01185)
 append_entries: 14
 Finish: 2026-11-07 13:51:30.475930
+------------------------------------------------------
+Started: 2026-11-14 01:58:37.661498
+Existing_entries: 31
+Fetching from file://docs/arxiv-qfin-st-raw.xml
+Token length: 1577
+Summarized using glm-4.7-flash
+Append: [Improving Algorithmic Trading for BESS on Intraday Electricity Markets through Distributional Price Forecasts](https://arxiv.org/abs/2611.17170)
+Token length: 1577
+Summarized using glm-4.7-flash
+Append: [Global Seasonality Factor Investing](https://arxiv.org/abs/2611.15657)
+Token length: 994
+Summarized using glm-4.7-flash
+Append: [Idiosyncratic Market Effects in Global Time Series Momentum](https://arxiv.org/abs/2611.15646)
+Token length: 1286
+Summarized using glm-4.7-flash
+Append: [Parsimonious and Flexible Parameterizations for Realized Covariance Matrix Models](https://arxiv.org/abs/2611.15619)
+Token length: 1493
+Summarized using glm-4.7-flash
+Append: [Point-in-Time Encoders for Earnings Calls](https://arxiv.org/abs/2611.14325)
+Filter: [Deceleration without identification: testing a power-law trend in Bitcoin prices under persistent noise](https://arxiv.org/abs/2611.13962)
+Token length: 1176
+Summarized using glm-4.7-flash
+Append: [Tabular Foundation Models in Financial Predictions](https://arxiv.org/abs/2611.13550)
+Token length: 624
+Summarized using glm-4.7-flash
+Append: [Making sense of rule 605](https://arxiv.org/abs/2611.13365)
+Token length: 627
+Summarized using glm-4.7-flash
+Append: [Optimal execution in a fractional setting with reinforcement learning](https://arxiv.org/abs/2611.11373)
+Token length: 1521
+Summarized using glm-4.7-flash
+Append: [Is price-impact decay statistically identifiable by propagator estimation? Diffusive prices force the inferred kernel to be transient and fine-tuned](https://arxiv.org/abs/2611.10574)
+Token length: 1361
+Summarized using glm-4.7-flash
+Append: [Objective Diversification of Dynamic Hedging](https://arxiv.org/abs/2611.10333)
+Token length: 1273
+Summarized using glm-4.7-flash
+Append: [The End-of-Day Reversal After 2019: A Pre-Registered Test on S&P 500 Stocks Excluding Heavily Traded Names](https://arxiv.org/abs/2611.09286)
+Token length: 1433
+Summarized using glm-4.7-flash
+Append: [Price-Volume Correlations Are Always Zero](https://arxiv.org/abs/2611.08528)
+append_entries: 12
+Finish: 2026-11-14 02:12:08.535402

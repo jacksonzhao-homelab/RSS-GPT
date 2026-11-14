@@ -4,6 +4,34 @@
 <title>Recent Commits to awesome-quant:main</title>
 <link>https://github.com/wilsonfreitas/awesome-quant/commits/main</link>
 
+<item>
+<title>Remove legacy tooling and consolidate Codex workflows (#1019)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/b381e7f14b9fa5c2456b27eb2830efaccb53ac2e</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/b381e7f14b9fa5c2456b27eb2830efaccb53ac2e</guid>
+<content:encoded><![CDATA[
+<div> 遗留工具, 工作流, Claude, PyPI, 元数据
+<br><br>总结: 本次更新移除了 Claude 兼容性并统一 Codex 审核策略。停用过时工具和未使用实现，重构并记录手动发现工具。修复了跨工具的 PyPI 上传日期选择、截断响应容忍度，以及 README 预览和站点过滤器中的元数据标签保留问题。最后增加了针对代码变更的离线回归测试。 <div>
+<pre style="white-space: pre-wrap; width: 81ex;">Remove legacy tooling and consolidate Codex workflows (#1019)
+
+* chore: remove Claude compatibility and align Codex review policy
+
+* chore: retire obsolete tools and unused implementation
+
+* refactor: isolate and document manual discovery tools
+
+* fix: share PyPI upload-date selection across metadata tools
+
+* fix: generate previews from current README with explicit production input
+
+* fix: preserve complete metadata tags in site filters
+
+* ci: run offline regression tests for repository changes
+
+* fix: tolerate truncated PyPI metadata responses</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-13T09:50:29Z</pubDate>
+</item>
 
 <item>
 <title>Add stochastly-calculators to Portfolio Optimization &amp; Risk Analysis …</title>

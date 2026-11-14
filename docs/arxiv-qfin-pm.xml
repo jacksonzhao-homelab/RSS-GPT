@@ -5,17 +5,114 @@
 <link>https://arxiv.org/list/q-fin.PM/recent</link>
 
 <item>
+<title>Dynamic Scenario-Based Portfolio Optimization for Multi-Asset ETFs</title>
+<link>https://arxiv.org/abs/2611.16540</link>
+<guid>https://arxiv.org/abs/2611.16540</guid>
+<content:encoded><![CDATA[
+<div> ETF ARMA-GARCH Student-t copula Portfolio constraints Downside risk
+<br><br>总结:
+研究对比了30只美国ETF的历史回报与ARMA-GARCH及学生-t联合分布的情景。
+1. 历史投资组合风险调整回报较高，但无显著差异；假设情景未显著降低下行风险。
+2. 区分了目标权重调整与市场波动导致的再平衡交易。
+3. 放宽目标调整限制的影响大于改变情景数量或随机种子。
+4. 结论：评估假设回报输入需考虑投资组合约束和交易要求。 <div>
+Portfolio outcomes may depend as much on trading restrictions as on how returns are modeled. We compared historical moving-window returns with conditional scenarios from ARMA--GARCH models and a Student-$t$ copula for 30 U.S.-listed exchange-traded funds. Matched mean--variance and conditional value-at-risk portfolios were evaluated under long-only and limited long--short bounds over 946 sessions. Historical portfolios had higher observed reward--risk ratios in most comparisons, but no paired difference remained significant after multiple-testing adjustment. Conditional scenarios did not consistently reduce realized downside risk. We distinguished changes in target weights from trades required to rebalance holdings after market movements. Relaxing the target-adjustment limit changed exposures, turnover, and some returns more than varying scenario count or seed in the examined tests. These findings suggest that assessments of conditional return inputs should consider portfolio constraints and trading requirements.
+
+arXiv categories: q-fin.RM, q-fin.PM
+]]></content:encoded>
+<pubDate>Thu, 12 Nov 2026 09:34:35 +0000</pubDate>
+<pubDate>Thu, 12 Nov 2026 09:34:35 +0000</pubDate>
+</item>
+<item>
+<title>Global Seasonality Factor Investing</title>
+<link>https://arxiv.org/abs/2611.15657</link>
+<guid>https://arxiv.org/abs/2611.15657</guid>
+<content:encoded><![CDATA[
+<div> 季节性, 期货市场, 异常收益, 统计学习, 夏普比率
+<br><br>总结: 研究发现五个季节性异常在债券、商品和股票中普遍存在，无法被现有全球因子解释。通过统计学习模型分析，快速季节性（日/周/月）因高换手率导致负净收益，而慢速季节性（季度/半年/年）产生正净收益。均值加权模型具有竞争力且不相关的夏普比率。实证显示，加入季节性因子能使全球组合的样本外夏普比率提高约30%。 <div>
+We study seasonality as a factor for predicting risk-adjusted returns across global futures markets. We document five seasonality anomalies that, in aggregate, are pervasive across bond, commodity and equity markets. We demonstrate that each seasonality factor produces excess returns that are not reasonably explained by established global time series carry, momentum and skewness factors. We apply recent innovations in statistical learning and fit nonlinear seasonality models at the individual market level, thereby allowing each feature-market pair to express its unique seasonal prediction pattern. We discuss candidate economic rationales for the existence and persistence of each seasonality anomaly. Walk-forward out-of-sample testing demonstrates that fast-moving seasonal patterns, such as day-of-week and day-of-month, produce strong gross performance but with extremely high turnover, resulting in negative performance net of transaction costs. In contrast, slower-moving seasonal patterns, such as day-of-quarter, day-of-half-year and day-of-year, produce positive gross performance and, with the exception of day-of-quarter, positive net performance. An equal-weight ensemble of seasonality models produces an out-of-sample Sharpe ratio that is competitive with, and uncorrelated to, established global time series factor portfolios. Empirical results demonstrate that adding seasonality to a global factor portfolio increases the out-of-sample Sharpe ratio by approximately $30\%$ over the full evaluation period.
+
+arXiv categories: q-fin.MF, q-fin.PM, q-fin.ST
+]]></content:encoded>
+<pubDate>Wed, 11 Nov 2026 16:06:34 +0000</pubDate>
+<pubDate>Wed, 11 Nov 2026 16:06:34 +0000</pubDate>
+</item>
+<item>
+<title>Idiosyncratic Market Effects in Global Time Series Momentum</title>
+<link>https://arxiv.org/abs/2611.15646</link>
+<guid>https://arxiv.org/abs/2611.15646</guid>
+<content:encoded><![CDATA[
+<div> 时间序列动量, 非线性模型, 异质性, 统计学习, 样本外表现
+
+<br><br>总结:
+1. 本文扩展了非线性模型在时间序列动量中的应用，超越了传统的线性定义。
+2. 研究发现个体市场的响应曲线与全球非线性因子模型不同，揭示了向前回报的异质性。
+3. 提供了框架使每个特征-市场对能表达独特的预测行为。
+4. 实证表明，尽管样本量小，在个体市场拟合非线性模型是稳健的，能提升样本外表现。 <div>
+Time series momentum is a pervasive explanatory factor in financial markets whereby a market's recent historical average return positively predicts future returns. Recent applications of statistical learning augment the traditional linear model definition with a more descriptive global nonlinear factor model. We extend the work of \citet{MoskowitzNonlinear} and demonstrate that models fit at the individual market level exhibit response curves that are distinct from the global factor model. We highlight the heterogeneity of forward market returns as a function of time series momentum and provide a framework that enables each feature-market pair to express its unique prediction behaviour. Empirical results demonstrate that, despite substantially smaller sample sizes, fitting nonlinear models to individual markets is a robust and often overlooked modelling approach that can result in a marginal improvement in out-of-sample performance.
+
+arXiv categories: q-fin.MF, q-fin.PM, q-fin.ST
+]]></content:encoded>
+<pubDate>Wed, 11 Nov 2026 15:56:37 +0000</pubDate>
+<pubDate>Wed, 11 Nov 2026 15:56:37 +0000</pubDate>
+</item>
+<item>
+<title>Conformal Risk Certificates for Portfolio Optimization Under Uncertainty: A Gated Reinforcement-Learning Approach</title>
+<link>https://arxiv.org/abs/2611.14699</link>
+<guid>https://arxiv.org/abs/2611.14699</guid>
+<content:encoded><![CDATA[
+<div> <br><br>总结: 强化学习, 投资组合管理, 语义风险, 符合预测, 门控控制
+<br>
+*   **核心方法**：提出Gated Conformal Semantic Risk Control (Gated-CSRC)，利用指令微调语言模型将披露映射为语义风险状态，并通过符合预测校准不确定性集。
+*   **风险控制**：采用不对称二阶锥门控机制，在执行前严格验证提案是否超出认证的语义损失预算。
+*   **实证结果**：在9只美国行业ETF的测试中，该方法完全消除了语义违规，保留11.7%年化收益，获得100个基点的可审计安全溢价，且统计显著。 <div>
+Reinforcement-learning portfolio policies can optimize allocations from prices, covariances, and prior positions, yet they lack a calibrated, replayable mechanism for certifying that a proposed allocation respects a bounded risk envelope before execution. Regulators increasingly expect automated portfolio systems to provide exactly this kind of pre-trade audit trail, interpretable risk limit, and human-oversight mechanism. Gated Conformal Semantic Risk Control addresses this gap by separating return-seeking allocation from text-conditioned downside-risk verification. An instruction-tuned language model maps timestamped disclosures into schema-validated semantic risk states over macro, liquidity, earnings, and sector channels. These states induce correlated ellipsoidal factor-shock uncertainty sets whose conformal radii are calibrated by rolling finite-sample prediction over localized semantic nonconformity buckets. An asymmetric second-order cone gate then checks each raw PPO proposal against a certified worst-case semantic loss budget. The gate stays inactive for compliant proposals and intervenes only when that budget is exceeded. In walk-forward out-of-sample tests on nine liquid U.S. Select Sector SPDR ETFs, Raw PPO earns a 12.7% annual return while incurring a 4.05% semantic violation rate. Gated-CSRC removes all observed out-of-sample semantic limit breaches while retaining an 11.7% annual return. This 100-basis-point auditable safety premium is smaller than the yield loss imposed by unconditional hard projection, and exact McNemar testing confirms the compliance gain at $p < 10^{-15}$. Loughran-McDonald lexicon controls and time-shuffled text controls fail to reproduce this certificate.
+
+arXiv categories: q-fin.PM, cs.LG, math.OC, q-fin.RM
+]]></content:encoded>
+<pubDate>Tue, 10 Nov 2026 20:07:06 +0000</pubDate>
+<pubDate>Tue, 10 Nov 2026 20:07:06 +0000</pubDate>
+</item>
+<item>
+<title>The Logic of Factor Portfolios: Boolean Rules, Interactions, and Trading Costs</title>
+<link>https://arxiv.org/abs/2611.09834</link>
+<guid>https://arxiv.org/abs/2611.09834</guid>
+<content:encoded><![CDATA[
+<div> 沃尔什分解, 交互项, 持久性, 换手率, 交易成本
+
+<br><br>总结: 1. 沃尔什分解将规则回报拆分为信号及交互项暴露。2. 交互项持久性低于组件且阈值规则丢弃信息，导致高频交易。3. 实证显示预测与实际高度吻合，交互项在阈值规则下更不稳定。4. 单信号组合回报覆盖成本比例最高（58%），三信号最低（6%）。5. 交互项组合能提高夏普比率并成功拒绝六因子模型。 <div>
+Investors turn signals into holdings through decision rules: buy the top decile, hold stocks with high momentum and low volatility, exclude stocks that fail a screen. Many such rules are Boolean functions of threshold statements about signal ranks, and writing them this way shows both what a rule holds and how often it trades. A Walsh decomposition splits the return of any rule into exposures to individual signals and to interactions among signals; an intersection and a union of the same two screens, for example, have opposite interaction exposures. The same coefficients, together with the persistence of the underlying statements, determine turnover. Interactions are less persistent than their components, so rules that load on higher-order interactions trade more, and thresholds discard information, so at equal risk threshold implementations of interactions trade more than smooth ones. In U.S. stocks from 1973 to 2024, these predictions hold closely: predicted and realized persistence have correlations of at least 0.999, predicted turnover matches realized turnover with a slope of 1.02, and the same interactions are more persistent as products of ranks than as threshold rules. Trading costs rise with order, and because premia fall with order, 58% of single-signal portfolios have absolute premia above their quoted-spread costs over 1995-2024, against 24% of two-signal and 6% of three-signal interaction portfolios. Out of sample, interaction portfolios raise the Sharpe ratio of single-signal tangency portfolios, and over 1995-2024 they reject a six-factor model that conventional sorts on the same signals do not reject.
+
+arXiv categories: q-fin.PM, q-fin.GN
+]]></content:encoded>
+<pubDate>Fri, 06 Nov 2026 18:17:58 +0000</pubDate>
+<pubDate>Fri, 06 Nov 2026 18:17:58 +0000</pubDate>
+</item>
+<item>
+<title>Price-Volume Correlations Are Always Zero</title>
+<link>https://arxiv.org/abs/2611.08528</link>
+<guid>https://arxiv.org/abs/2611.08528</guid>
+<content:encoded><![CDATA[
+<div> 价格-成交量相关性 VWAP 计算方法 统计误判 价格与成交量<br><br>总结:文章指出利用标准公式计算价格-成交量相关性总是为零。这是因为公式中的VWAP依赖成交量而不仅是价格，导致结果被误导。现有研究的正负结果实际由VWAP与平均价格的差值及平均成交量决定。正确做法是计算价格与成交量平方的相关性，或价格平方与成交量平方的相关性。 <div>
+We argue that the use of the empirical time series of values, volumes, and prices of consecutive trades made during the averaging interval to calculate the price-volume correlation in a way that follows the definition of correlation always gives zero correlation. We show that the usual expression for the empirical calculation of the correlation misleads the researchers and doesn't fulfill the definition of price-volume correlation. The mistake has its origin in the dependence of volume weighted average price on the mean values and volumes of trades during the averaging interval but not on time series of prices only. The true sense of the declared positive or negative results of the empirical calculations of price-volume correlations made by numerous researchers in reality is determined by the difference between the volume weighted average price and its limiting expression of average price, which is correct only when all volumes of consecutive trades are constant, and multiplication of this difference by the mean trade volume. To empirically determine the statistical dependence between time series of prices and trade volumes, one should calculate the correlations between prices and squares of trade volumes or correlations between squares of prices and squares of volumes. We derive the expressions for empirical calculations of these correlations.
+
+arXiv categories: econ.EM, q-fin.PM, q-fin.PR, q-fin.ST, q-fin.TR
+]]></content:encoded>
+<pubDate>Wed, 04 Nov 2026 10:08:04 +0000</pubDate>
+<pubDate>Wed, 04 Nov 2026 10:08:04 +0000</pubDate>
+</item>
+
+<item>
 <title>Constrained defined-contribution pension management: A reparameterized neural network approach</title>
 <link>https://arxiv.org/abs/2611.06495</link>
 <guid>https://arxiv.org/abs/2611.06495</guid>
 <content:encoded><![CDATA[
 <div> 受约束的确定给付缴费型养老金, 交易约束, 通胀挂钩债券, 神经网络, 对偶间隙
-<br><br>总结: 本文研究了两因子市场中的受约束DC养老金管理，允许投资通胀挂钩债券并购买寿险。考虑包含无卖空、无借款等的一般交易约束集。通过构建人工市场和神经网络方法求解，发现该方法对偶间隙较小。对比有约束与无约束结果，发现约束显著改变财富积累、投资组合策略及保险需求，表明无约束解在实际养老金管理中具有误导性。 <div>
+<br /><br />总结: 本文研究了两因子市场中的受约束DC养老金管理，允许投资通胀挂钩债券并购买寿险。考虑包含无卖空、无借款等的一般交易约束集。通过构建人工市场和神经网络方法求解，发现该方法对偶间隙较小。对比有约束与无约束结果，发现约束显著改变财富积累、投资组合策略及保险需求，表明无约束解在实际养老金管理中具有误导性。 <div>
 This paper studies constrained defined contribution (DC) pension management under a two-factor financial market model. The pension participant is allowed to invest in cash, two nominal bonds, an inflation-linked bond, and a stock index. Moreover, they can also purchase term life insurance to manage pre-retirement death risk. Unlike traditional literature, we consider a pension member restricted to a general non-empty, closed, and convex trading constraint set that includes no short-selling, no borrowing, and portfolio-mix constraints as special cases. Such restrictions reflect common limits on pension-account trading. To solve the problem, we construct a family of unconstrained artificial markets, in which the original trading constraints are satisfied by adjusting the drift terms of the risky assets. Using a duality transformation, we derive the Lagrangian dual problem and propose a reparameterized neural network method to compute lower and upper bounds on the primal value function. We calibrate our model with U.S. data using a Kalman filter method, and find that our method produces a smaller duality gap than the benchmark methods. We also compare the constrained results with the unconstrained explicit solution and find that trading constraints substantially change wealth accumulation, portfolio strategies, and insurance demand. This highlights that unconstrained solutions may provide misleading guidance for pension management in practice.
 
 arXiv categories: q-fin.PM, math.OC
 ]]></content:encoded>
-<pubDate>Wed, 04 Nov 2026 13:30:05 +0000</pubDate>
 <pubDate>Wed, 04 Nov 2026 13:30:05 +0000</pubDate>
 </item>
 <item>
@@ -24,12 +121,11 @@ arXiv categories: q-fin.PM, math.OC
 <guid>https://arxiv.org/abs/2611.05310</guid>
 <content:encoded><![CDATA[
 <div> 嵌套聚类优化, 下行风险, 粘性动态, 板块轮动, 回测表现
-<br><br>总结: 本文针对传统马科维茨矩阵对称惩罚波动及HMM过度切换问题，提出Asym-Sticky-NCO框架。该框架采用下行半协方差矩阵替代对称协方差，并引入含自转移先验的粘性高斯HMM进行S&P 500板块轮动。65个月回测显示，年化收益率由10.65%提升至13.41%，总回报97.74%，最大回撤降至14.22%，Calmar比率0.94。同时，粘性动态将切换次数减少75%，月度换手率减半至30.48%，显著降低了交易成本。 <div>
+<br /><br />总结: 本文针对传统马科维茨矩阵对称惩罚波动及HMM过度切换问题，提出Asym-Sticky-NCO框架。该框架采用下行半协方差矩阵替代对称协方差，并引入含自转移先验的粘性高斯HMM进行S&amp;P 500板块轮动。65个月回测显示，年化收益率由10.65%提升至13.41%，总回报97.74%，最大回撤降至14.22%，Calmar比率0.94。同时，粘性动态将切换次数减少75%，月度换手率减半至30.48%，显著降低了交易成本。 <div>
 Hierarchical clustering and Nested Clustered Optimization (NCO) mitigate the mathematical ill-conditioning of classical Markowitz covariance matrices. However, two structural vulnerabilities persist in equity markets: (1) symmetric variance penalizes upside and downside return dispersion identically, inducing acute return drag against soaring momentum sectors; and (2) unconstrained Hidden Markov Models (HMM) exhibit hyper-active regime switching (whipsaw instability), incurring excessive turnover and transaction drag. We propose Asymmetric Downside-Risk Nested Clustered Optimization with Sticky Regime Dynamics (Asym-Sticky-NCO) for tactical sector rotation across all 11 S&amp;P 500 GICS sectors. The framework substitutes symmetric covariance with the Bawa-Lindenberg downside semi-covariance matrix across both hierarchical tree clustering and two-stage allocation. Furthermore, we introduce a Sticky Gaussian HMM incorporating a diagonal self-transition persistence prior (\k{appa}) and confidence-adaptive boundaries (δ) to enforce macroeconomic persistence. Strictly non-anticipative walk-forward backtesting across 65 out-of-sample months (August 2020 to December 2025) demonstrates that the architecture elevates CAGR from 10.65% (Plain NCO) to 13.41% (+276 bps/year), delivers a 97.74% total return versus 72.99%, suppresses maximum drawdown to 14.22% (versus 23.93% for the S&amp;P 500), and achieves a Calmar ratio of 0.94 (+38.2% over S&amp;P 500; +84.3% over Baseline Regime-NCO). Crucially, sticky dynamics cut regime whipsaws by 75.0% (from 16 to 4 switches) and reduce monthly turnover from 60.78% to 30.48%, addressing core limitations of machine learning asset allocation.
 
 arXiv categories: q-fin.PM
 ]]></content:encoded>
-<pubDate>Tue, 03 Nov 2026 18:19:23 +0000</pubDate>
 <pubDate>Tue, 03 Nov 2026 18:19:23 +0000</pubDate>
 </item>
 <item>
@@ -39,12 +135,11 @@ arXiv categories: q-fin.PM
 <content:encoded><![CDATA[
 <div> 机器预测, 延迟反馈, 投资组合控制器, 安全基准, 后悔最小化
 
-<br><br>总结: 本文针对预测不可靠且反馈延迟的情境，提出了一种投资组合控制器。控制器包含安全、跟随和反转三种动作，通过信号自适应学习而非假设方向。系统采用证据门禁、延迟抵押预算和受保护账户来管理风险，提供路径安全和后悔最小化的双重证书。在24股开发集上，保守策略接近等权且换手率低；在82股测试集上，该策略未能产生超额收益，但受保护财富始终紧贴安全基准。本文的主要贡献在于证明了在不确定性下安全使用机器预测的可行性，而非证明Alpha收益。 <div>
+<br /><br />总结: 本文针对预测不可靠且反馈延迟的情境，提出了一种投资组合控制器。控制器包含安全、跟随和反转三种动作，通过信号自适应学习而非假设方向。系统采用证据门禁、延迟抵押预算和受保护账户来管理风险，提供路径安全和后悔最小化的双重证书。在24股开发集上，保守策略接近等权且换手率低；在82股测试集上，该策略未能产生超额收益，但受保护财富始终紧贴安全基准。本文的主要贡献在于证明了在不确定性下安全使用机器预测的可行性，而非证明Alpha收益。 <div>
 Portfolio use of machine predictions must often proceed while the predictions' economic direction, reliability, and timing remain untrusted, and while feedback from overlapping multi-period positions arrives with delay. A controller chooses among Safe, Follow, and Reverse portfolio actions, so signal orientation is learned rather than assumed. A share-adaptive master updates action probabilities from matured Safe-relative rewards, an evidence gate can abstain by transferring unsupported directional probability to Safe, a delayed collateral budget reserves worst-case loss capacity before exposure is funded, and a protected split account caps the capital adaptive decisions may touch. The architecture carries a dual certificate, tracking regret against switching action sequences under delay and one-sided intervention, together with a pathwise collateral safety bound that holds when predictions fail. On a 24-stock development universe a conservative prediction-assisted overlay stays near equal-weight performance at a fraction of the turnover. On a frozen 82-stock holdout, the pre-specified Reverse orientation fails to outperform Equal Weight; a separately labeled post-holdout diagnostic shows that permanently flipping the sign to Follow also does not recover a return edge. Under the post-holdout controller, protected wealth remains within 15.9 basis points of the Safe benchmark throughout. The contribution is safe adaptive use of untrusted predictions, not demonstrated alpha.
 
 arXiv categories: q-fin.MF, cs.CE, q-fin.CP, q-fin.PM
 ]]></content:encoded>
-<pubDate>Tue, 03 Nov 2026 12:55:15 +0000</pubDate>
 <pubDate>Tue, 03 Nov 2026 12:55:15 +0000</pubDate>
 </item>
 <item>
@@ -54,7 +149,7 @@ arXiv categories: q-fin.MF, cs.CE, q-fin.CP, q-fin.PM
 <content:encoded><![CDATA[
 <div> 信号碰撞, 线性-影响博弈, 特征值投资组合, 投资组合惩罚, AI拥挤
 
-<br><br>总结:
+<br /><br />总结:
 1. **理论机制**：提出“信号碰撞”概念，指代模型因共享数据或目标导致的决策趋同，并用线性-影响博弈模型分析其外部性。
 2. **解决方案**：提出通过重叠依赖的过路费及简单的后模型层，在投资组合中减去近期共同回报载荷来抑制过度暴露。
 3. **实证表现**：在ETF数据测试中，该策略降低了最大回撤和波动率，但统计学显著性（自助法）较低，存在不确定性。
@@ -64,7 +159,6 @@ Different learning systems can make nearly the same trade when they share data, 
 arXiv categories: q-fin.PM
 ]]></content:encoded>
 <pubDate>Mon, 02 Nov 2026 16:59:38 +0000</pubDate>
-<pubDate>Mon, 02 Nov 2026 16:59:38 +0000</pubDate>
 </item>
 <item>
 <title>Specification LASSO and a Flexible Characteristics-Based Asset Pricing Model</title>
@@ -72,12 +166,11 @@ arXiv categories: q-fin.PM
 <guid>https://arxiv.org/abs/2611.03391</guid>
 <content:encoded><![CDATA[
 <div> Specification LASSO 变量选择 自适应组LASSO 高维 资产定价
-<br><br>总结: 本文针对高维部分线性半参数可加模型提出Specification LASSO (S-LASSO)方法。该方法结合LASSO与自适应组LASSO，旨在实现变量选择与模型规格化。理论证明S-LASSO具有选择一致性和渐近正态性。模拟显示其优于现有方法。实证应用于资产定价模型，分析资产特征对回报的影响及其与公司规模的交互作用。 <div>
+<br /><br />总结: 本文针对高维部分线性半参数可加模型提出Specification LASSO (S-LASSO)方法。该方法结合LASSO与自适应组LASSO，旨在实现变量选择与模型规格化。理论证明S-LASSO具有选择一致性和渐近正态性。模拟显示其优于现有方法。实证应用于资产定价模型，分析资产特征对回报的影响及其与公司规模的交互作用。 <div>
 This paper studies a partially linear semiparametric additive model that allows for interactions among variables in high-dimensional settings. We propose the Specification LASSO (S-LASSO), a two-step method that integrates LASSO and Adaptive Group LASSO to simultaneously perform variable selection and model specification. Theoretically, we establish that S-LASSO possesses oracle properties in terms of selection consistency and asymptotic normality. Monte Carlo simulations confirm that S-LASSO outperforms existing alternatives across a variety of scenarios. Empirically, we apply S-LASSO to a characteristics-based asset pricing model, exploring the linear and nonlinear effects of asset-specific characteristics on cross-sectional returns, as well as their interactions with firm size.
 
 arXiv categories: math.ST, econ.EM, q-fin.PM, stat.ME
 ]]></content:encoded>
-<pubDate>Mon, 02 Nov 2026 16:28:46 +0000</pubDate>
 <pubDate>Mon, 02 Nov 2026 16:28:46 +0000</pubDate>
 </item>
 <item>
@@ -85,12 +178,11 @@ arXiv categories: math.ST, econ.EM, q-fin.PM, stat.ME
 <link>https://arxiv.org/abs/2611.03022</link>
 <guid>https://arxiv.org/abs/2611.03022</guid>
 <content:encoded><![CDATA[
-<div> 股票组合, 模型预测控制器, 回撤控制, 选股策略, 模拟测试<br><br>总结:该系统对373只美股进行了涵盖选股、权重与交易时机的测试。在真实市场中，选股比权重规则更重要，早期重置虽降低最差回撤但未增利。在模拟极端回撤中，随机选择也能跑赢SPY和等权组合，表明优势来自系统共性而非选股。随市场变弱收紧的Beta对冲在模拟中有效但在真实中降利，且模拟趋势的持久性影响选股公平性判断。 <div>
+<div> 股票组合, 模型预测控制器, 回撤控制, 选股策略, 模拟测试<br /><br />总结:该系统对373只美股进行了涵盖选股、权重与交易时机的测试。在真实市场中，选股比权重规则更重要，早期重置虽降低最差回撤但未增利。在模拟极端回撤中，随机选择也能跑赢SPY和等权组合，表明优势来自系统共性而非选股。随市场变弱收紧的Beta对冲在模拟中有效但在真实中降利，且模拟趋势的持久性影响选股公平性判断。 <div>
 A live equity portfolio poses three problems: which stocks to hold, when to trade, and whether the strategy holds up beyond the observed market. We built one system for all three and tested it on 373 US equities, calibrated on 2014-2024 and traded from January 2025 to September 2026. A selection rule chose stocks by score, by a bandit, or at random, and one of seven weighting rules, four consumer-theory utilities, and three standard portfolios, set share counts under limits on budget, single-stock weight, portfolio volatility, and turnover, with each stock's preference weight a bounded score of its trend, market beta, and the market's recent direction. A model-predictive controller forecasts portfolio value with a multi-asset geometric Brownian motion and re-planned at its horizon, when the value left its forecast band, or at a drawdown stop. To probe deeper declines than the real window held, we also ran the system on simulated markets from per-asset hidden Markov generators with jumps, linked by market and sector factors. On real prices, the stocks chosen mattered more to terminal wealth than the weighting rule, and the early re-plans shrank the worst drawdown in most rule combinations against a fixed calendar without consistently raising wealth. In the deepest simulated declines, every combination, random picks included, ended above simulated SPY and the equal-weight universe in the median, even without early re-plans, so the margin came from shared parts of the system, not from stock selection or re-plan timing. A market hedge that tightened a beta cap as the market weakened cost wealth on real prices but paid off in the most sustained simulated declines, and the generator's persistent trends favored score-based selection more than the real market did, which suggests a synthetic test judges stock selection fairly only if its generator does not build in that persistence.
 
 arXiv categories: q-fin.PM, cs.CE, q-fin.RM
 ]]></content:encoded>
-<pubDate>Mon, 02 Nov 2026 12:20:25 +0000</pubDate>
 <pubDate>Mon, 02 Nov 2026 12:20:25 +0000</pubDate>
 </item>
 <item>
@@ -100,12 +192,11 @@ arXiv categories: q-fin.PM, cs.CE, q-fin.RM
 <content:encoded><![CDATA[
 <div> 强化学习 投资组合消费 熵正则化 无卖空约束 高斯策略
 
-<br><br>总结: 本文提出了连续时间最优投资组合-消费的强化学习框架。针对无卖空约束，采用熵正则化并建立非负条件均值约束。对于CRRA效用，推导了齐次值函数及最优高斯投资组合和Gibbs消费策略，并给出验证定理。算法采用约束策略迭代，评估利用轨迹矩条件，改进通过求解非负象限上的凸二次规划实现。训练时进行高斯探索，部署时将随机策略转换为确定性控制，确保策略满足无卖空约束。 <div>
+<br /><br />总结: 本文提出了连续时间最优投资组合-消费的强化学习框架。针对无卖空约束，采用熵正则化并建立非负条件均值约束。对于CRRA效用，推导了齐次值函数及最优高斯投资组合和Gibbs消费策略，并给出验证定理。算法采用约束策略迭代，评估利用轨迹矩条件，改进通过求解非负象限上的凸二次规划实现。训练时进行高斯探索，部署时将随机策略转换为确定性控制，确保策略满足无卖空约束。 <div>
 We develop a reinforcement-learning framework for the continuous-time optimal portfolio-consumption via utility maximization under no-shorting portfolio constraints. We adopt the exploratory formulation under entropy regularization and impose no-shorting constraint through a componentwise nonnegative conditional-mean constraint on the class of admissible randomized policies, while the sampled actions are allowed to be negative during the training. For CRRA utility, we derive the homothetic value function and the optimal Gaussian portfolio and Gibbs consumption policies under some model conditions and establish a verification theorem. These results allow compatible parameterizations in actor, critic, and $q$ functions for a constrained policy-iteration algorithm. Policy evaluation uses trajectory-based moment conditions, and policy improvement uses fitted coefficients to solve a convex quadratic program over the nonnegative orthant without requiring market coefficients as inputs. The mean constraint preserves tractable Gaussian exploration throughout parameter learning, while modal deployment converts the learned randomized policies into deterministic controls. In particular, the Gaussian mode coincides with its constrained mean and hence satisfies no-shorting constraint, and the Gibbs mode determines the deployed consumption rule.
 
 arXiv categories: q-fin.PM
 ]]></content:encoded>
-<pubDate>Sat, 31 Oct 2026 06:50:45 +0000</pubDate>
 <pubDate>Sat, 31 Oct 2026 06:50:45 +0000</pubDate>
 </item>
 <item>
@@ -115,7 +206,7 @@ arXiv categories: q-fin.PM
 <content:encoded><![CDATA[
 <div> CVaR, SGLD, 投资组合选择, 非光滑损失, 非渐近分析
 
-<br><br>总结:
+<br /><br />总结:
 1. 针对具有非光滑损失和 softmax 参数化的 CVaR 投资组合选择问题，提出了一种非渐近分析框架。
 2. 利用 CVaR 目标的几何结构，证明了随机梯度满足线性增长和单侧 Lipschitz 性质，且常数与资产数量无关。
 3. 在 Wasserstein-2 距离下建立了收敛率 $\mathcal{O}(λ^{1/4})$，并给出了关于资产数量的线性维度依赖的超额风险界。
@@ -125,9 +216,7 @@ Conditional-Value-at-Risk (CVaR) optimization is a fundamental tool in portfolio
 arXiv categories: q-fin.PM, math.OC, math.PR, math.ST, q-fin.MF
 ]]></content:encoded>
 <pubDate>Sat, 31 Oct 2026 03:09:23 +0000</pubDate>
-<pubDate>Sat, 31 Oct 2026 03:09:23 +0000</pubDate>
 </item>
-
 <item>
 <title>Optimal collective investment under regulatory uncertainty</title>
 <link>https://arxiv.org/abs/2610.32959</link>

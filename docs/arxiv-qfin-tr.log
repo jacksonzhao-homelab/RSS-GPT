@@ -99,3 +99,47 @@ Summarized using glm-4.7-flash
 Append: [Reading the Count: Prediction Markets and Brazil's 2026 Presidential Election](https://arxiv.org/abs/2611.00338)
 append_entries: 6
 Finish: 2026-11-07 13:56:09.959609
+------------------------------------------------------
+Started: 2026-11-14 02:24:42.688943
+Existing_entries: 20
+Fetching from file://docs/arxiv-qfin-tr-raw.xml
+Token length: 1577
+Summarized using glm-4.7-flash
+Append: [Improving Algorithmic Trading for BESS on Intraday Electricity Markets through Distributional Price Forecasts](https://arxiv.org/abs/2611.17170)
+Token length: 1178
+Summarized using glm-4.7-flash
+Append: [Verifiable Settlement and Pricing for Local Energy Markets: Architecture and Deployment on Hyperledger Besu](https://arxiv.org/abs/2611.16495)
+Token length: 1114
+Summarized using glm-4.7-flash
+Append: [Deep Learning for Operator Maps in Optimal Liquidation](https://arxiv.org/abs/2611.14245)
+Token length: 1219
+Summarized using glm-4.7-flash
+Append: [Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting](https://arxiv.org/abs/2611.14117)
+Token length: 688
+Summarized using glm-4.7-flash
+Append: [Optimal Trading Speed on Blockchain](https://arxiv.org/abs/2611.13616)
+Token length: 624
+Summarized using glm-4.7-flash
+Append: [Making sense of rule 605](https://arxiv.org/abs/2611.13365)
+Token length: 1878
+Summarized using glm-4.7-flash
+Append: [Retrospective Analysis of Team-Following Trading Profitability in Pumpfun Meme Coins Using Funding Networks](https://arxiv.org/abs/2611.11436)
+Token length: 627
+Summarized using glm-4.7-flash
+Append: [Optimal execution in a fractional setting with reinforcement learning](https://arxiv.org/abs/2611.11373)
+Token length: 1521
+Summarized using glm-4.7-flash
+Append: [Is price-impact decay statistically identifiable by propagator estimation? Diffusive prices force the inferred kernel to be transient and fine-tuned](https://arxiv.org/abs/2611.10574)
+Token length: 1579
+Summarized using glm-4.7-flash
+Append: [Track or Follow? A Jev-Compatible Multi-Agent Trading System When Web News Lags the Market](https://arxiv.org/abs/2611.10414)
+Token length: 1273
+Summarized using glm-4.7-flash
+Append: [The End-of-Day Reversal After 2019: A Pre-Registered Test on S&P 500 Stocks Excluding Heavily Traded Names](https://arxiv.org/abs/2611.09286)
+Token length: 797
+Summarized using glm-4.7-flash
+Append: [Towards Robust Reinforcement Learning Market Making: Lessons from Loss Function Experimentation](https://arxiv.org/abs/2611.09012)
+Append: [Does a Trading Policy Need to Know What It Trades? Microstructure Invariance and Zero-Shot Transfer of Execution Policies](https://arxiv.org/abs/2611.08701)
+Append: [Price-Volume Correlations Are Always Zero](https://arxiv.org/abs/2611.08528)
+append_entries: 14
+Finish: 2026-11-14 02:33:16.246864

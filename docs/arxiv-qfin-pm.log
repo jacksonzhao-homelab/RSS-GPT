@@ -120,3 +120,27 @@ Summarized using glm-4.7-flash
 Append: [Non-asymptotic analysis of SGLD with discontinuous stochastic gradients: a new route to portfolio CVaR minimization](https://arxiv.org/abs/2611.00578)
 append_entries: 8
 Finish: 2026-11-07 13:53:26.823383
+------------------------------------------------------
+Started: 2026-11-14 02:12:08.549992
+Existing_entries: 22
+Fetching from file://docs/arxiv-qfin-pm-raw.xml
+Token length: 1066
+Summarized using glm-4.7-flash
+Append: [Dynamic Scenario-Based Portfolio Optimization for Multi-Asset ETFs](https://arxiv.org/abs/2611.16540)
+Token length: 1577
+Summarized using glm-4.7-flash
+Append: [Global Seasonality Factor Investing](https://arxiv.org/abs/2611.15657)
+Token length: 994
+Summarized using glm-4.7-flash
+Append: [Idiosyncratic Market Effects in Global Time Series Momentum](https://arxiv.org/abs/2611.15646)
+Token length: 1776
+Summarized using glm-4.7-flash
+Append: [Conformal Risk Certificates for Portfolio Optimization Under Uncertainty: A Gated Reinforcement-Learning Approach](https://arxiv.org/abs/2611.14699)
+Token length: 1682
+Summarized using glm-4.7-flash
+Append: [The Logic of Factor Portfolios: Boolean Rules, Interactions, and Trading Costs](https://arxiv.org/abs/2611.09834)
+Token length: 1433
+Summarized using glm-4.7-flash
+Append: [Price-Volume Correlations Are Always Zero](https://arxiv.org/abs/2611.08528)
+append_entries: 6
+Finish: 2026-11-14 02:17:43.809534
