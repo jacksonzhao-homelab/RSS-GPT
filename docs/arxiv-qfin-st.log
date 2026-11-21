@@ -189,3 +189,27 @@ Summarized using glm-4.7-flash
 Append: [Price-Volume Correlations Are Always Zero](https://arxiv.org/abs/2611.08528)
 append_entries: 12
 Finish: 2026-11-14 02:12:08.535402
+------------------------------------------------------
+Started: 2026-11-21 02:59:03.867358
+Existing_entries: 43
+Fetching from file://docs/arxiv-qfin-st-raw.xml
+Token length: 951
+Summarized using glm-4.7-flash
+Append: [Bond yield dynamics: a multi-country multi-horizon string model](https://arxiv.org/abs/2611.26466)
+Token length: 1644
+Summarized using glm-4.7-flash
+Append: [Neckpinches in a Positively Curved Market: Ricci Flow with Surgery on the Nikkei-225](https://arxiv.org/abs/2611.25860)
+Token length: 1117
+Summarized using glm-4.7-flash
+Append: [When Price Charts Rhyme: Historical Visual Retrieval for Stock Return Prediction](https://arxiv.org/abs/2611.23723)
+Token length: 1299
+Summarized using glm-4.7-flash
+Append: [Which Past Matters? Training History and Multi-Forecast Horizon in Equity Transformers](https://arxiv.org/abs/2611.23126)
+Token length: 939
+Summarized using glm-4.7-flash
+Append: [Covariate-Indexed Inclusion Probabilities on Unbalanced Panels](https://arxiv.org/abs/2611.22730)
+Token length: 1575
+Summarized using glm-4.7-flash
+Append: [EWMA Principal Eigenportfolios of Equity Returns: Market Representation and Beta-Hedging Performance](https://arxiv.org/abs/2611.20363)
+append_entries: 6
+Finish: 2026-11-21 03:02:36.310713

@@ -93,3 +93,29 @@ Summarized using glm-4.7-flash
 Append: [Remove legacy tooling and consolidate Codex workflows (#1019)](https://github.com/wilsonfreitas/awesome-quant/commit/b381e7f14b9fa5c2456b27eb2830efaccb53ac2e)
 append_entries: 1
 Finish: 2026-11-14 02:19:10.013165
+------------------------------------------------------
+Started: 2026-11-21 03:03:57.097281
+Existing_entries: 21
+Fetching from https://github.com/wilsonfreitas/awesome-quant/commits/main.atom
+Token length: 529
+Summarized using glm-4.7-flash
+Append: [Clarify maintenance evidence and preserve trustworthy catalogue metad…](https://github.com/wilsonfreitas/awesome-quant/commit/c285428fce3da53b9a3b0c5ef3594310046a2b52)
+Token length: 142
+Summarized using glm-4.7-flash
+Append: [Add Kaspar-HFT to Trading & Backtesting (#774)](https://github.com/wilsonfreitas/awesome-quant/commit/2f76e67063529b4ba17250e8d7d14871e0ff5f33)
+Token length: 145
+Summarized using glm-4.7-flash
+Append: [Add Backtest Integrity Guard (#744)](https://github.com/wilsonfreitas/awesome-quant/commit/2fe095daef1d05ac6d8e754d56ec946b48953587)
+Append: [Make PR review selective and bind CI evidence to reviewed inputs (#1026)](https://github.com/wilsonfreitas/awesome-quant/commit/a03b7c685758a04eb4624b95ecb2c381215e4a3a)
+Append: [Add TriDomainMoE to Trading & Backtesting (#658)](https://github.com/wilsonfreitas/awesome-quant/commit/be6e33ecf0a8d05b6f456d9fb2babe501f7020f2)
+Append: [Add smv-eeff to Market Data & Data Sources (#737)](https://github.com/wilsonfreitas/awesome-quant/commit/5aed1a88f5bc82cbc13fd979228ccb5df18d63e8)
+Append: [Add QuantTrainer Stochastic Calculus Labs (#708)](https://github.com/wilsonfreitas/awesome-quant/commit/a0b420c6e9365ac1dfc09ebbb2945d4c384e2f83)
+Append: [Add QuantVibe to Trading & Backtesting (#643)](https://github.com/wilsonfreitas/awesome-quant/commit/31828d33cb7517f93a7d72ef22bc81e46f22c1e0)
+Append: [Update yliveticker listing with storage and Grafana features (#940)](https://github.com/wilsonfreitas/awesome-quant/commit/f7230363d2b5d8a43244144646c14978dc375016)
+Append: [Update TA-Lib entry and add tags (#932)](https://github.com/wilsonfreitas/awesome-quant/commit/dd1688b167ac225a6de651d61619823e74cb3488)
+Append: [Update trading-research-agents entry: renamed to TRA (bitra), market …](https://github.com/wilsonfreitas/awesome-quant/commit/95c1957f3189dd99c7d1d4525dfd08d926f7133c)
+Append: [Rename Gloomberb entry to Gloom and link its website (#853)](https://github.com/wilsonfreitas/awesome-quant/commit/6c9a7687f1b7c961f633605d430bf03bcfd00816)
+Append: [Add Zenodo DOI to Korean Market Data entry (#710)](https://github.com/wilsonfreitas/awesome-quant/commit/504b406b5a679e3fc6c9d1123b541116a7a8a742)
+Append: [Update FXNewsBias entry to its current coverage (#834)](https://github.com/wilsonfreitas/awesome-quant/commit/3bb8f1e86638fd0ac61b3273f175032d962ce1c8)
+append_entries: 14
+Finish: 2026-11-21 03:05:24.534308

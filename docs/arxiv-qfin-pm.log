@@ -144,3 +144,18 @@ Summarized using glm-4.7-flash
 Append: [Price-Volume Correlations Are Always Zero](https://arxiv.org/abs/2611.08528)
 append_entries: 6
 Finish: 2026-11-14 02:17:43.809534
+------------------------------------------------------
+Started: 2026-11-21 03:02:36.329047
+Existing_entries: 28
+Fetching from file://docs/arxiv-qfin-pm-raw.xml
+Token length: 1182
+Summarized using glm-4.7-flash
+Append: [Revisiting Equity-Bond Diversification under Tail Risk and Structural Market Change: Evidence from Global ETFs and Model-Implied Option Prices](https://arxiv.org/abs/2611.21897)
+Token length: 1524
+Summarized using glm-4.7-flash
+Append: [A Second Order Transport Scheme for Dynamic Portfolio Subspaces under a Varying Risk Metric](https://arxiv.org/abs/2611.20911)
+Token length: 1716
+Summarized using glm-4.7-flash
+Append: [Dynamic Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization for Multi-Asset Portfolios](https://arxiv.org/abs/2611.19903)
+append_entries: 3
+Finish: 2026-11-21 03:03:57.085465

@@ -2,8 +2,19 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>QC sitemap</title>
-<link>https://www.quantconnect.com/research/21634/shorting-unprofitable-international-stocks-against-the-s-amp-p-500/</link>
+<link>https://www.quantconnect.com/research/21678/regime-switching-pairs-trading-in-the-s-amp-p-500/</link>
 
+<item>
+<title>regime switching pairs trading in the s amp p 500</title>
+<link>https://www.quantconnect.com/research/21678/regime-switching-pairs-trading-in-the-s-amp-p-500/</link>
+<guid>https://www.quantconnect.com/research/21678/regime-switching-pairs-trading-in-the-s-amp-p-500/</guid>
+<content:encoded><![CDATA[
+<div> 状态切换, 配对交易, 标普500, 动态策略, 市场波动<br><br>总结: 策略首先利用马尔可夫模型识别标普500市场的不同波动状态；其次，在特定状态下筛选具有高相关性的股票配对；再次，根据市场状态动态调整交易的开仓阈值和止损线；同时，针对不同状态调整风险敞口以降低回撤；最后，实证结果显示该策略能显著提升夏普比率并优化风险收益比。 <div>
+regime switching pairs trading in the s amp p 500
+]]></content:encoded>
+<pubDate>Mon, 16 Nov 2026 15:36:27 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 15:36:27 +0000</pubDate>
+</item>
 
 <item>
 <title>shorting unprofitable international stocks against the s amp p 500</title>

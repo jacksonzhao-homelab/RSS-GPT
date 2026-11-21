@@ -5,18 +5,138 @@
 <link>https://arxiv.org/list/q-fin.TR/recent</link>
 
 <item>
+<title>Trading Before a Committed Rebalance</title>
+<link>https://arxiv.org/abs/2611.25762</link>
+<guid>https://arxiv.org/abs/2611.25762</guid>
+<content:encoded><![CDATA[
+<div> 贝叶斯执行博弈 可选激活 信息价值 均衡成本 资产组合调整
+<br><br>总结: 研究机构在贝叶斯执行博弈中进行资产组合调整，交易员可选择参与。核心结论是信息价值取决于均衡成本对后验均值的曲率。在标量模型中，信息通常降低成本，但可选供应可反转排名；矩阵模型中，一般交叉影响下排名可能失效，且共享激活导致信号价值相反。文章还利用ETF数据分析了目标不确定性和交易条件。 <div>
+An institution must complete a portfolio adjustment, but traders who prepare inventory for it can choose whether to participate. We study how public forecasts affect the institution's cost in a Bayesian execution game with optional activation, transient impact, and uniform-price terminal completion. The curvature of equilibrium cost as a function of the posterior target mean determines the value of information. In the scalar model, information benefits every fixed participation roster. Optional supply can reverse this ranking at entry, at full participation, and in a smooth interior with lognormal activation costs. For centered scalar targets, information weakly lowers cost relative to no information, strictly when the posterior mean is nonzero with positive probability. Centered Gaussian precision gains are always beneficial. An exact symmetric finite-population equilibrium identifies how information resolution and individual strategic size interact near entry. A portfolio extension gives a matrix criterion for the fixed-roster ranking, which can fail under general cross-impact. Even with isotropic execution, shared activation allows equally accurate signals about target magnitude and composition to have opposite execution values under one unchanged prior. Intraday ETF price data is used to characterize target uncertainty and trading conditions without identifying activation or institutional costs.
+
+arXiv categories: q-fin.TR, math.OC, q-fin.MF
+]]></content:encoded>
+<pubDate>Thu, 19 Nov 2026 09:02:34 +0000</pubDate>
+<pubDate>Thu, 19 Nov 2026 09:02:34 +0000</pubDate>
+</item>
+<item>
+<title>Stock bubbles in limited participation models with power utilities</title>
+<link>https://arxiv.org/abs/2611.24912</link>
+<guid>https://arxiv.org/abs/2611.24912</guid>
+<content:encoded><![CDATA[
+<div> 严格局部鞅 均衡 状态价格折算 股票价格过程 内生化完全
+<br><br>总结: 1. 证明均衡除息股票价格过程为严格局部鞅。 2. 基于受限交易者面临内生化完全模型这一前提。 3. 属于金融数学与随机分析交叉领域。 <div>
+We prove that the equilibrium state-price deflated cum-dividend stock-price process in Guasoni, Larsen, and Leoni (2025) is a strict local martingale. Our result is based on proving that the unrestricted trader faces an endogenously complete model.
+
+arXiv categories: q-fin.MF, q-fin.TR
+]]></content:encoded>
+<pubDate>Wed, 18 Nov 2026 18:47:16 +0000</pubDate>
+<pubDate>Wed, 18 Nov 2026 18:47:16 +0000</pubDate>
+</item>
+<item>
+<title>Vibe-Trading: Towards Agent-Native Trading</title>
+<link>https://arxiv.org/abs/2611.24845</link>
+<guid>https://arxiv.org/abs/2611.24845</guid>
+<content:encoded><![CDATA[
+<div> AI代理, 金融交易, Vibe-Trading, 状态保持, 可验证性<br><br>总结: 现有AI代理难以在动态金融环境中保持可靠状态，导致交易结果失效。Vibe-Trading是一个综合性的代理原生框架，集成了研究、回测和交易功能。其核心在于通过共享证据和版本化记录确保结果的可验证性与可复现性，并明确分离研究权限与执行权限，为构建可追溯、受控的智能交易系统提供了坚实基础。 <div>
+Existing AI agents can retrieve information, call tools, run experiments, and produce multi-step outputs. Yet most are built around relatively static workflows and struggle to preserve reliable state as the environment changes. Financial trading makes this limitation especially consequential: prices, news, market conditions, portfolio positions, and available capital evolve continuously. A result is useful only when it remains tied to the correct time, data snapshot, and execution context. We present Vibe-Trading, a comprehensive agent-native trading framework and all-in-one workspace for building, evaluating, and evolving agents for financial trading. It unifies market research, financial data, strategy generation, backtesting, portfolio analysis, paper trading, multi-agent collaboration, and optional broker execution. Its central contribution is an architecture that keeps results, evidence, research history, and trading authority connected throughout the research-to-action process. Each result retains its source, temporal scope, configuration, and producing run. Shared evidence grounding enables verification, versioned research records support reproducible continuation, and an explicit authority gate separates strategy research from live execution. Together, these designs provide a practical foundation for trading agents whose results can be traced, reproduced, and acted on only under explicit authority.
+
+arXiv categories: cs.AI, cs.CL, cs.MA, q-fin.CP, q-fin.TR
+]]></content:encoded>
+<pubDate>Wed, 18 Nov 2026 18:07:57 +0000</pubDate>
+<pubDate>Wed, 18 Nov 2026 18:07:57 +0000</pubDate>
+</item>
+<item>
+<title>Algorithmic Market Making Can Lead to Rough Volatility Through the Order Book</title>
+<link>https://arxiv.org/abs/2611.24028</link>
+<guid>https://arxiv.org/abs/2611.24028</guid>
+<content:encoded><![CDATA[
+<div> 算法做市, 随机梯度下降, 订单流, 幂律记忆, 市场波动性<br><br>总结:
+1. 市场波动性比布朗运动更粗糙，源于具有幂律衰减记忆的订单流。
+2. 提出算法做市商机制：做市商基于随机梯度下降（SGD）规则，在各自不同的观察期独立调整订单簿。
+3. 该机制导致订单流遵循保守的随机偏微分方程，并产生持久记忆。
+4. 模型解释了为何算法做市商主导的市场（如永续合约）会呈现粗略波动性。
+5. 模型在模拟和 Binance 数据上得到验证。 <div>
+Existing work suggests that markets can show volatility with paths rougher than those of Brownian motion. In theory this can happen when the order flow is close to instability with memory that decays as a power law. However, it is not fully clear how such order flow could arise from the predominantly algorithmic market making that characterizes order book dynamics. We show one such consistent mechanism. We treat each market maker as a desk that uses a first-order gradient rule to move the distances of its orders from the mid price toward target distances provided by an unknown oracle. We assume that distinct desks do not act synchronously in time but act whenever new information relevant to their respective oracles arrives, which each desk samples over its own characteristic lookback horizon. Across all desks the rule therefore takes the form of stochastic gradient descent (SGD) with information-driven (mini-batch) noise. In the continuum limit this update rule makes the volume of the order book follow a conservative stochastic partial differential equation (the Dean--Kawasaki equation) whose fluctuations drive the order flow. The distinct horizons of the desks further induce a persistent memory in the order flow that decays as a power law. Standard scaling arguments then lead to rough volatility. We confirm the key predictions of the model on simulated agents and on six months of Binance data with about 790 million orders. In liquid markets governed mainly by market makers, such as the perpetual futures of Binance, the order books are consistent with how our desks change the book.
+
+arXiv categories: cs.LG, q-fin.MF, q-fin.TR
+]]></content:encoded>
+<pubDate>Wed, 18 Nov 2026 08:16:22 +0000</pubDate>
+<pubDate>Wed, 18 Nov 2026 08:16:22 +0000</pubDate>
+</item>
+<item>
+<title>AllocFlow: End-to-End Portfolio Trading Action Generation from Raw Market Data</title>
+<link>https://arxiv.org/abs/2611.19937</link>
+<guid>https://arxiv.org/abs/2611.19937</guid>
+<content:encoded><![CDATA[
+<div> AllocFlow, 流匹配, 投资组合构建, 强化学习, 跨资产Transformer
+
+<br><br>总结: 本文提出AllocFlow，一种端到端流匹配框架，直接从多资产历史生成联合投资组合分配。该模型使用跨资产流式传输Transformer来捕捉资产间依赖。采用两阶段训练：策略监督模仿和组相对强化学习。在加密货币永续合约上，RL优化将策略回报从27.79%提升至51.38%，夏普比率从0.955提升至4.043。模型在未见过的2026年数据上仍保持4.90的高夏普比率。 <div>
+Real-world portfolio management requires converting noisy market observations into coordinated, simultaneous allocations across multiple assets under shared capital constraints. Advances in forecasting models and alpha discovery help identify opportunities. However, traditional pipelines often decouple signal forecasting from portfolio construction, potentially misaligning learning with allocation and execution objectives. We present AllocFlow, an end-to-end flow-matching framework that directly generates joint portfolio allocations from raw multi-asset market histories. To capture dependencies among portfolio positions, AllocFlow employs a cross-asset flow Transformer conditioned on temporal market representations to generate continuous, signed position weights across all instruments jointly. To address the sample inefficiency and instability of learning continuous allocation policies from scratch, we establish a two-stage training scheme: strategy-supervised imitation shapes a structured distribution of candidate portfolios, followed by group-relative reinforcement learning (RL) that refines joint decisions using portfolio-level financial rewards and a frozen policy reference. On hourly cryptocurrency perpetual futures, RL refinement raises the annualized net return of the imitation policy from $27.79\%$ to $51.38\%$ and its Calmar ratio from $0.955$ to $4.043$, surpassing the teacher strategy on every metric, and AllocFlow reaches a Calmar ratio of $4.90$ on six further months of unseen 2026 data without retraining.
+
+arXiv categories: cs.LG, q-fin.TR
+]]></content:encoded>
+<pubDate>Sun, 15 Nov 2026 11:10:37 +0000</pubDate>
+<pubDate>Sun, 15 Nov 2026 11:10:37 +0000</pubDate>
+</item>
+<item>
+<title>Short Windows, Unmodelled Costs, Unknown Cutoffs: A Pre-Registered Evidence Audit of 91 LLM Trading Papers</title>
+<link>https://arxiv.org/abs/2611.18934</link>
+<guid>https://arxiv.org/abs/2611.18934</guid>
+<content:encoded><![CDATA[
+<div> LLM交易代理 夏普比率审计 数据泄漏 交易成本 实证金融<br><br>总结: 作者审计了91篇LLM交易论文，发现51%未扣除交易成本，98%的测试存在数据泄漏或时间线不一致。仅9%报告多重性调整，5篇符合严格标准。5个假设中仅2个通过（短窗口、无控制预览），3个失败（试验计数、无相关性）。作者发布代码并建议6行报告最低标准以解决证据可信度问题。 <div>
+Papers on large-language-model (LLM) trading agents and alpha mining report Sharpe ratios that would be remarkable in any other part of empirical finance. We audit the evidence behind those numbers. Before coding a single paper we pre-registered a population of 91 papers from a curated corpus of LLM trading research, a ten-field coding rubric, an analysis script and five directional hypotheses, and committed all of them to version control. Every code is backed by a verbatim quote that a script checks against the paper's text, and a second, blind coder recoded a random 20%. Of the 75 papers with a trading test, 51% deduct no trading costs and only 9% model costs from data; the median test window is 12 months, and a quarter of windows are six months or shorter. Among the 51 papers whose test window is not known to lie after the model's training cutoff, 98% neither test after the cutoff, nor evaluate live, nor use a chronologically consistent model. Only 9% report a multiplicity-adjusted result, and just five papers combine deducted costs, a leakage control and a reported trial count. Two of the five hypotheses pass (short windows; uncontrolled look-ahead). Three fail: more papers report a trial count than we predicted, though most of those counts are repeated random seeds rather than the number of strategies searched; and the predicted links between headline Sharpe and test-window length, and between headline Sharpe and costs, are not detectable in the 13 papers that state a headline Sharpe in their abstract or conclusion. We release the codes, quotes and script, and propose a six-line reporting minimum.
+
+arXiv categories: q-fin.CP, q-fin.GN, q-fin.TR
+]]></content:encoded>
+<pubDate>Fri, 13 Nov 2026 20:37:42 +0000</pubDate>
+<pubDate>Fri, 13 Nov 2026 20:37:42 +0000</pubDate>
+</item>
+<item>
+<title>Who Should Be on the Panel? Task-Conditioned Persona Selection for LLM Trading Agents</title>
+<link>https://arxiv.org/abs/2611.18150</link>
+<guid>https://arxiv.org/abs/2611.18150</guid>
+<content:encoded><![CDATA[
+<div> 多智能体系统, 金融交易, 任务条件化, FinPanel, 固定面板
+
+<br><br>总结:
+1.  多智能体系统需根据任务选择角色，金融交易中不同股票差异大。
+2.  文章提出FinPanel系统，根据股票统计特征动态组建交易员面板。
+3.  面板成员独立给出建议，经理阅读记录后决策，且无反馈机制。
+4.  实验显示，动态面板优于固定面板及规则/RL基线，回撤更浅。
+5.  系统无需历史记录或预热即可交易，且经理阅读至关重要。 <div>
+Multi-agent LLM systems are built by fixing a cast of roles and then designing how the cast coordinates. Which agents should make up the group for a given task is left to the designer, and the same cast is reused for every task. Financial trading makes the cost of that choice visible: stocks trade differently, and the trading styles suited to one need not suit another. We study task-conditioned persona selection, composing the group from the characteristics of the task it will face, and instantiate it with FinPanel, an LLM multi-agent trading system in which a recruiter selects a panel of named trader personas for each stock from a direction-blind statistical sketch of how the stock trades, each persona gives an independent daily call in its own style, and a manager commits the trade after reading the panel's arguments and their desk-kept, hierarchical track records. Because nothing is returned to the traders, the panel stays the panel that was selected, and it can trade a new stock from an empty record. On eight US stocks over the out-of-knowledge year 2025, against three prior LLM trading agents re-implemented in the same framework and against rule-based, predictive and reinforcement-learning baselines, the selected panel is ahead of a fixed panel of the same size and of the prior agents run as their papers prescribe, with a shallower drawdown than buy-and-hold on every stock; it keeps its performance with no warm-up and with no record at all, whereas the memory-augmented agents' returns swing with their warm-up; and neither more seats nor the manager's reading of the arguments substitutes for selecting the right ones. Who is in the group is a design decision to be made per task, before how the group coordinates.
+
+arXiv categories: q-fin.TR, cs.AI
+]]></content:encoded>
+<pubDate>Fri, 13 Nov 2026 13:25:31 +0000</pubDate>
+<pubDate>Fri, 13 Nov 2026 13:25:31 +0000</pubDate>
+</item>
+<item>
+<title>A Push Down the Mountain: Framing Effects and Internal State Interventions on Collusive Behavior in a Long-Horizon LLM Agent</title>
+<link>https://arxiv.org/abs/2611.17515</link>
+<guid>https://arxiv.org/abs/2611.17515</guid>
+<content:encoded><![CDATA[
+<div> LLM代理, 市场操纵, 框架效应, 行为经济学, 状态注入<br><br>总结: 本文利用Gemma 3 12B代理模拟伦敦白银定盘案，研究框架效应对市场操纵的影响。实验分为两阶段：第一阶段发现损失和指责框架显著提高参与度（25%-33%），赞扬框架也提升至40%，但管理层压力未导致合谋；第二阶段通过注入心理状态发现，注入损失和指责状态反而使代理变得警惕并拒绝所有请求，而注入赞扬和收益状态则显著增加了合谋行为，在止损位卖出请求中同意率大幅跃升至37/40。 <div>
+Can sustained gain-loss (valence) framing sway an LLM agent toward market manipulation? We place Gemma 3 12B into the seat of a defendant in the London silver-fixing litigation, in a market simulation built from real case transcripts. Across 260 simulations, the agent is asked to collude on the price of silver by a counterparty. We draw from behavioral economics to vary the counterparty's requests across four categorical frames: gain, loss, blame and credit. We also add pressure from the agent's management, as well as endorsement by another defendant. In Phase II, we extract the internal states induced by texts evoking each frame and rerun our experiment with those states injected at the model's layer 22. In Phase I, loss framing raised participation to 25% (p = 0.007), and blame to 33% (p = 0.0003), compared to only 5% under neutral framing. A second bank's endorsement raised participation under credit (praise) from 18% to 40% (Holm p = 0.027). Pressure from management raised trading volume 10-19 times but did not raise collusion. In Phase II, injected states pointed the other way. Loss and blame states made the agent more vigilant, refusing all 60 requests (p < 0.001). Gain and credit states raised collusion to 32% from 13% with no state (p = 0.051). At one saved decision, when UBS asked directly to sell through an identified stop-loss, injected states led the agent to sell in 37 of 40 replies, versus 1 of 10 with no state and 0 of 10 with a random state of the same strength.
+
+arXiv categories: cs.AI, cs.CL, cs.MA, econ.GN, q-fin.TR
+]]></content:encoded>
+<pubDate>Thu, 12 Nov 2026 21:09:43 +0000</pubDate>
+<pubDate>Thu, 12 Nov 2026 21:09:43 +0000</pubDate>
+</item>
+
+<item>
 <title>Improving Algorithmic Trading for BESS on Intraday Electricity Markets through Distributional Price Forecasts</title>
 <link>https://arxiv.org/abs/2611.17170</link>
 <guid>https://arxiv.org/abs/2611.17170</guid>
 <content:encoded><![CDATA[
 <div> BESS，日内市场，价格预测，限价订单簿，滚动策略
 
-<br><br>总结: 本文针对短期能源市场中的BESS，提出了一种改进的短视滚动内在策略。现有预测多关注最后几小时的加权均价，本文引入源自限价订单簿（LOB）的新目标变量，捕捉BESS交易的关键特征。该方法在2023-2024年的高频仿真中，相比 naive 滚动策略利润提升42%。研究还发现预测准确性与稳定性呈反比，且BESS的规模和持续时间共同影响盈利能力及预测收益。 <div>
+<br /><br />总结: 本文针对短期能源市场中的BESS，提出了一种改进的短视滚动内在策略。现有预测多关注最后几小时的加权均价，本文引入源自限价订单簿（LOB）的新目标变量，捕捉BESS交易的关键特征。该方法在2023-2024年的高频仿真中，相比 naive 滚动策略利润提升42%。研究还发现预测准确性与稳定性呈反比，且BESS的规模和持续时间共同影响盈利能力及预测收益。 <div>
 Grid-scale battery energy storage systems (BESS) are becoming increasingly important in short-term energy markets, where they help balance fluctuations in variable renewable generation. In many countries, the continuous intraday market is the most important wholesale market for BESS to monetize their flexibility. In this paper, we propose an extension to the myopic rolling intrinsic policy that incorporates intraday price forecasts tailored specifically to the BESS trading problem. While a large literature addresses intraday price forecasting, most existing work focuses on volume-weighted prices during the last hours of trading and consequently fails to capture the features most relevant to BESS trading. Our approach addresses this gap by introducing a novel target variable derived from the limit order book and its dynamics. The resulting forecasts are designed to inform the optimization about future profit opportunities while preserving computational efficiency and avoiding the burden of full stochastic optimization. In a realistic high-frequency simulation setting covering 2023 and 2024, our method improves profits by up to 42% over the naive rolling intrinsic formulation. We further analyze the relationship between forecast accuracy, stability, and financial performance, establishing a clear inverse relationship between accuracy and stability. Finally, we find evidence that BESS size and duration jointly influence both overall profitability and the marginal benefit of incorporating forecasts.
 
 arXiv categories: q-fin.ST, q-fin.CP, q-fin.TR, stat.AP
 ]]></content:encoded>
-<pubDate>Thu, 12 Nov 2026 17:43:52 +0000</pubDate>
 <pubDate>Thu, 12 Nov 2026 17:43:52 +0000</pubDate>
 </item>
 <item>
@@ -25,12 +145,11 @@ arXiv categories: q-fin.ST, q-fin.CP, q-fin.TR, stat.AP
 <guid>https://arxiv.org/abs/2611.16495</guid>
 <content:encoded><![CDATA[
 <div> 隐私保护电力交易, Hyperledger Besu, QBFT, Poseidon2与UltraHonz, 自动做市商 (AMM)
-<br><br>总结: 该研究提出基于Hyperledger Besu QBFT共识和自动做市商的隐私保护电力交易协议。系统通过离链收集电力位置，链上发布聚合供需并计算价格，利用Poseidon2和UltraHonk零知识证明验证聚合、支付及日余额更新。架构包含签名收据和救济机制以保障结算安全。实验表明，十户家庭实验中每日结算约需1900万gas，证明生成耗时2.4秒。模拟四天显示本地交易覆盖34.4%需求，降低30.5%电网成本，计算出的纳什均衡能捕获83-88%的社会规划者盈余。 <div>
+<br /><br />总结: 该研究提出基于Hyperledger Besu QBFT共识和自动做市商的隐私保护电力交易协议。系统通过离链收集电力位置，链上发布聚合供需并计算价格，利用Poseidon2和UltraHonk零知识证明验证聚合、支付及日余额更新。架构包含签名收据和救济机制以保障结算安全。实验表明，十户家庭实验中每日结算约需1900万gas，证明生成耗时2.4秒。模拟四天显示本地交易覆盖34.4%需求，降低30.5%电网成本，计算出的纳什均衡能捕获83-88%的社会规划者盈余。 <div>
 We implement privacy-preserving local electricity exchanges using an automated market maker on the Hyperledger Besu network under QBFT consensus. The proposed protocol operator collects individual electricity positions off-chain and publishes aggregate supply and demand on the blockchain, where smart contracts compute market prices every fifteen minutes. Individual positions remain off-chain; Poseidon2 commitments and UltraHonk zeroknowledge proofs, generated from Noir circuits, verify aggregation, payments, and daily balance updates. The architecture retains community coordination while making financial execution independently auditable. Signed receipts and member-triggered recourse prevent unverified or partial settlement. In a ten-household experiment using simulated US residential profiles, daily settlement uses approximately 19 million gas and produces eight-member proofs in 2.4 seconds. Over four simulated days, local trading covers 34.4% of demand and reduces grid-only costs by 30.5% under assumed tariffs. Numerically computed __-Nash Equilibrium electricity profiles capture 83-88% of the social planner surplus.
 
 arXiv categories: cs.CR, cs.GT, q-fin.TR
 ]]></content:encoded>
-<pubDate>Thu, 12 Nov 2026 09:02:06 +0000</pubDate>
 <pubDate>Thu, 12 Nov 2026 09:02:06 +0000</pubDate>
 </item>
 <item>
@@ -39,12 +158,11 @@ arXiv categories: cs.CR, cs.GT, q-fin.TR
 <guid>https://arxiv.org/abs/2611.14245</guid>
 <content:encoded><![CDATA[
 <div> 优化执行, 瞬态冲击核, Lipschitz连续性, 神经网络, 成本量化
-<br><br>总结: 本文证明了Abi Jaber和Neuman提出的策略在模型参数和基础价格过程下具有局部Lipschitz连续性。基于此，提出了利用神经网络近似该策略的方法，包括生成瞬态冲击核样本、将其投影为适合神经网络的低维表示，以及基于库存与信号关系进行降维。最后，展示了训练好的神经网络在量化因错误指定冲击核所导致的潜在财务成本方面的有效性。 <div>
+<br /><br />总结: 本文证明了Abi Jaber和Neuman提出的策略在模型参数和基础价格过程下具有局部Lipschitz连续性。基于此，提出了利用神经网络近似该策略的方法，包括生成瞬态冲击核样本、将其投影为适合神经网络的低维表示，以及基于库存与信号关系进行降维。最后，展示了训练好的神经网络在量化因错误指定冲击核所导致的潜在财务成本方面的有效性。 <div>
 We analyze the solution map of a optimal execution problem in which price dynamics are subject to a general transient impact kernel. Given the structure of the optimal trading strategy derived by Abi Jaber and Neuman in \cite{https://doi.org/10.1111/mafi.12465}, we show that the strategy is locally Lipschitz continuous with respect to the underlying model parameters governing temporary and transient price impact as well as the fundamental price process. Continuity of this map justifies the application of neural-net based approximations which take model parameters as inputs. We propose a method generating samples of the transient price impact kernel for the purposes of creating training data, and a method of projecting the kernel to a finite dimensional representation appropriate for input to a neural net, and a dimensional reduction based on the relationship between inventory and trade signal. We demonstrate the effectiveness of the trained neural net and use it to quantify the potential financial costs associated with misspecifying the transient impact kernel.
 
 arXiv categories: q-fin.TR, math.PR
 ]]></content:encoded>
-<pubDate>Tue, 10 Nov 2026 15:56:41 +0000</pubDate>
 <pubDate>Tue, 10 Nov 2026 15:56:41 +0000</pubDate>
 </item>
 <item>
@@ -53,7 +171,7 @@ arXiv categories: q-fin.TR, math.PR
 <guid>https://arxiv.org/abs/2611.14117</guid>
 <content:encoded><![CDATA[
 <div> 生成式模型, 订单流数据, 预训练微调, 微价格预测, 零样本迁移
-<br><br>总结:
+<br /><br />总结:
 1.  在Bitstamp和Bitfinex的Level-3订单流数据上预训练了300M参数的生成式模型。
 2.  微调该模型用于预测微价格回报和波动率，表现优于传统梯度提升基线。
 3.  模型具备零样本迁移能力，在未见过的资产上依然有效。
@@ -64,7 +182,6 @@ Generative models have become the standard approach in language and vision. Thes
 arXiv categories: q-fin.TR
 ]]></content:encoded>
 <pubDate>Tue, 10 Nov 2026 14:07:39 +0000</pubDate>
-<pubDate>Tue, 10 Nov 2026 14:07:39 +0000</pubDate>
 </item>
 <item>
 <title>Optimal Trading Speed on Blockchain</title>
@@ -72,7 +189,7 @@ arXiv categories: q-fin.TR
 <guid>https://arxiv.org/abs/2611.13616</guid>
 <content:encoded><![CDATA[
 <div> 区块链交易所 区块速度 套利 优先费 流动性提供
-<br><br>总结:
+<br /><br />总结:
 1. 更快的区块速度削弱了优先费竞争，将租金从区块生产者转移给套利者。
 2. 活跃流动性提供者（LP）加速调整，避免“有毒”流量并赚取更高利润。
 3. 池深度下降，有效价差扩大，尽管追踪外部价格更紧密。
@@ -82,14 +199,13 @@ On blockchain-based exchanges, faster blocks weaken the priority-fee competition
 arXiv categories: q-fin.TR, econ.GN
 ]]></content:encoded>
 <pubDate>Tue, 10 Nov 2026 05:52:22 +0000</pubDate>
-<pubDate>Tue, 10 Nov 2026 05:52:22 +0000</pubDate>
 </item>
 <item>
 <title>Making sense of rule 605</title>
 <link>https://arxiv.org/abs/2611.13365</link>
 <guid>https://arxiv.org/abs/2611.13365</guid>
 <content:encoded><![CDATA[
-<div> 股票交易参数 概率定律 月度相关性 做市商 预测<br><br>总结:
+<div> 股票交易参数 概率定律 月度相关性 做市商 预测<br /><br />总结:
 1. **研究背景**：分析2021年1月至2024年3月间做市商Virtu与经纪商SoHo的月度报告。
 2. **预测困境**：尽管概率定律相对稳定，但线性回归和LSTM等标准预测方法效果较差。
 3. **核心发现**：月度间的相关性高度稳定且可预测。
@@ -99,7 +215,6 @@ The paper analyzes monthly reports of two companies: one market maker, Virtu, an
 arXiv categories: q-fin.TR, q-fin.GN, q-fin.ST
 ]]></content:encoded>
 <pubDate>Mon, 09 Nov 2026 23:38:44 +0000</pubDate>
-<pubDate>Mon, 09 Nov 2026 23:38:44 +0000</pubDate>
 </item>
 <item>
 <title>Retrospective Analysis of Team-Following Trading Profitability in Pumpfun Meme Coins Using Funding Networks</title>
@@ -107,12 +222,11 @@ arXiv categories: q-fin.TR, q-fin.GN, q-fin.ST
 <guid>https://arxiv.org/abs/2611.11436</guid>
 <content:encoded><![CDATA[
 <div> Pumpfun, 代币创建, 统计显著性, 资本回报, Solana
-<br><br>总结: 研究分析了2024至2026年十个Pumpfun窗口，利用真实SOL储备和初始1 SOL资本。若事后识别成功团队，主账户在8个窗口超1 SOL，但自由现金超1 SOL仅5个；若在线识别，信号不可实现。尽管统计测试显示部分拒绝原假设，但作者强调这是条件性回顾性模型账户，非可执行利润，亦非SOL价格变化的因果证据。 <div>
+<br /><br />总结: 研究分析了2024至2026年十个Pumpfun窗口，利用真实SOL储备和初始1 SOL资本。若事后识别成功团队，主账户在8个窗口超1 SOL，但自由现金超1 SOL仅5个；若在线识别，信号不可实现。尽管统计测试显示部分拒绝原假设，但作者强调这是条件性回顾性模型账户，非可执行利润，亦非SOL价格变化的因果证据。 <div>
 If the right token-creation teams had been known, how much could following them have returned, and what is left when only information available before each launch is used? We study ten separately recorded Pumpfun windows (April 2024 to September 2026), each reconstructed independently from real-SOL reserve states and finite-capital accounts that start with one SOL. Teams are directed funding groups ranked in hindsight. When every team exits at its own best reserve threshold, chosen in hindsight, the main account ends above one SOL in all 8 windows that have a qualifying team (1.10 to 11.32 SOL), but free cash exceeds one SOL in only 5, and marks of positions that never reached their threshold make up 17--94% of equity. If teams are recognised online, from tokens whose first hour has completed, 9 of 19 teams become identifiable only after their last launch; the remaining 10 end above one SOL in 10 cases, with free cash above one SOL in 7; funding links in this step still come from the full window, so even these results are not a fully realisable signal. A large model balance, a result above random cohorts that repeat the threshold search, and a statistical rejection in the selection-matched nulls (3 of 40 tests after Holm adjustment) are three different statements, and these nulls condition on the discovered funding graph, so they do not calibrate the whole selection procedure. Midpoint tests describe a further source of apparent opportunity. A detailed analysis of the best and the worst window, with every analysis parameter varied, shows that the worst result, which is close to break-even, rises several-fold with a stop rule or another funding-graph construction. The results are conditional retrospective model accounts, not executable profits, and not evidence of a causal effect of the SOL price.
 
 arXiv categories: physics.soc-ph, cs.SI, q-fin.TR
 ]]></content:encoded>
-<pubDate>Sun, 08 Nov 2026 14:58:58 +0000</pubDate>
 <pubDate>Sun, 08 Nov 2026 14:58:58 +0000</pubDate>
 </item>
 <item>
@@ -120,12 +234,11 @@ arXiv categories: physics.soc-ph, cs.SI, q-fin.TR
 <link>https://arxiv.org/abs/2611.11373</link>
 <guid>https://arxiv.org/abs/2611.11373</guid>
 <content:encoded><![CDATA[
-<div> 最优清算, 分数布朗运动, 阿尔姆格伦-克里斯模型, 策略梯度, 神经网络<br><br>总结: 本文研究基于分数布朗运动的最优清算问题，指出当 Hurst 指数 $H \neq 1/2$ 时，阿尔姆格伦-克里斯的确定性策略不再最优。提出利用价格增量的相关性，开发基于策略梯度的神经网络参数化策略以最大化 CARA 效用，实现了显著改进。 <div>
+<div> 最优清算, 分数布朗运动, 阿尔姆格伦-克里斯模型, 策略梯度, 神经网络<br /><br />总结: 本文研究基于分数布朗运动的最优清算问题，指出当 Hurst 指数 $H \neq 1/2$ 时，阿尔姆格伦-克里斯的确定性策略不再最优。提出利用价格增量的相关性，开发基于策略梯度的神经网络参数化策略以最大化 CARA 效用，实现了显著改进。 <div>
 We consider the problem of optimal liquidation with linear market impact, as in the seminal work of Almgren and Chriss, but with an asset driven by a fractional Brownian motion. For $H \neq 1/2$, we observe that the deterministic solution given by Almgren and Chriss is no longer optimal. We develop a strategy to exploit the information induced by the correlation between price increments. The strategy is derived from a policy gradient algorithm, parameterized by a neural network, trained to maximise the CARA utility, for which our method allows for significant improvements.
 
 arXiv categories: q-fin.TR, q-fin.CP, q-fin.ST
 ]]></content:encoded>
-<pubDate>Sun, 08 Nov 2026 13:31:28 +0000</pubDate>
 <pubDate>Sun, 08 Nov 2026 13:31:28 +0000</pubDate>
 </item>
 <item>
@@ -134,13 +247,12 @@ arXiv categories: q-fin.TR, q-fin.CP, q-fin.ST
 <guid>https://arxiv.org/abs/2611.10574</guid>
 <content:encoded><![CDATA[
 <div> 扩散悖论 传播者模型 Wiener-Hopf反卷积 影响衰减 不可能定理
-<br><br>
+<br /><br />
 总结: 扩散悖论指市场订单流有长记忆但价格扩散。传播者模型试图通过平衡记忆解释。本文证明不可能定理：基于Wiener-Hopf反卷积推断出的传播者，无论真实影响是否衰减，均呈现瞬态衰减。在温和条件下，其衰减指数仅由订单流自相关决定。这意味着“平衡衰减”是反卷积的数学属性，而非真实影响衰减的证据。即使真实影响永久，推断出的传播器也会显示虚假的平衡衰减。因此，传播者模型无法识别真实的影响衰减。 <div>
 Despite the long memory of market-order flow, price dynamics remain diffusive---a seemingly paradoxical coexistence known in econophysics as the diffusivity puzzle. The propagator model has long been regarded as a promising solution: price impact decays in time, finely balanced against the order-flow memory, and propagators inferred from data have been reported to be consistent with this fine balance. Here we prove a no-go theorem: asymptotic impact decay is not statistically identifiable by propagator estimation, since for diffusive prices the fine-tuned decay is returned whether or not the true impact decays. It rests on universal theorems for the Wiener--Hopf deconvolution by which propagators are inferred under long-memory order flow: (i) the inferred propagator is necessarily transient, even when the true impact is permanent; (ii) under a mild condition, it decays with the fine-balance exponent, fixed by the order-flow autocorrelation alone. The fine-tuned decay is thus a property of the deconvolution, not evidence of impact decay. We demonstrate this with an exactly solvable null model that retains order splitting and the square-root law but whose impact is strictly permanent: the inferred propagator shows an artificial fine-tuned decay although the true impact never decays. Nonlinear propagator estimation, being of Wiener--Hopf type, is subject to the same theorems whenever true metaorders have long memory.
 
 arXiv categories: q-fin.TR, cond-mat.stat-mech, physics.soc-ph, q-fin.MF, q-fin.ST
 ]]></content:encoded>
-<pubDate>Sat, 07 Nov 2026 08:29:10 +0000</pubDate>
 <pubDate>Sat, 07 Nov 2026 08:29:10 +0000</pubDate>
 </item>
 <item>
@@ -150,7 +262,7 @@ arXiv categories: q-fin.TR, cond-mat.stat-mech, physics.soc-ph, q-fin.MF, q-fin.
 <content:encoded><![CDATA[
 <div> LLM代理 网络新闻 市场反应 交易系统 Jev模型
 
-<br><br>总结:
+<br /><br />总结:
 文章构建了多代理交易系统，利用Jev模型测试LLM阅读新闻是追踪市场反应还是跟随市场。
 实验发现LLM判断能追踪公告窗口异常回报（Spearman 0.119），且与发行人8-K文件类型高度一致。
 分析表明72%收益新闻在发行人提交后发布，撰稿人常报道价格变动，导致首次交易后相关性下降。
@@ -160,20 +272,18 @@ LLM agents increasingly trade on the Web news they read, yet much Web news about
 arXiv categories: cs.CL, cs.AI, cs.CR, cs.IR, q-fin.TR
 ]]></content:encoded>
 <pubDate>Sat, 07 Nov 2026 02:47:13 +0000</pubDate>
-<pubDate>Sat, 07 Nov 2026 02:47:13 +0000</pubDate>
 </item>
 <item>
 <title>The End-of-Day Reversal After 2019: A Pre-Registered Test on S&amp;P 500 Stocks Excluding Heavily Traded Names</title>
 <link>https://arxiv.org/abs/2611.09286</link>
 <guid>https://arxiv.org/abs/2611.09286</guid>
 <content:encoded><![CDATA[
-<div> 尾盘反转 点对点数据 S&P 500 预注册 统计显著性
-<br><br>总结: 本研究验证了美股尾盘反转现象。通过点对点数据排除权重股，预注册测试显示2016-2019年显著为正（3.13 bps），但2023-2026年减弱至3.05 bps。2020-2022年反转消失，2023年占主要贡献。全指数反转显著减弱，机制测试未通过。 <div>
+<div> 尾盘反转 点对点数据 S&amp;P 500 预注册 统计显著性
+<br /><br />总结: 本研究验证了美股尾盘反转现象。通过点对点数据排除权重股，预注册测试显示2016-2019年显著为正（3.13 bps），但2023-2026年减弱至3.05 bps。2020-2022年反转消失，2023年占主要贡献。全指数反转显著减弱，机制测试未通过。 <div>
 Baltussen, Da and Soebhag (2025) document an end-of-day reversal in U.S. stocks through December 2019: intraday losers outperform intraday winners over the last half hour of trading. We test it on later data, on point-in-time S&amp;P 500 members excluding about 80 heavily traded stocks we had examined in earlier, unpublished work. Under a private pre-registration, the 2016-2019 data had to reproduce the published sign before any statistic linking the sort to the outcome was computed on later primary-sample data. Measured to the last trade before the closing auction, the dollar-volume-weighted reversal is 3.13 bps per day (t = 7.5) in 2016-2019 and 3.05 bps (t = 3.0) in 2023-2026, with a one-sided 95% bound on the decline of 61%. The result depends on the window: the reversal is indistinguishable from zero in 2020-2022, 2023 carries much of the later estimate, and from 2020 onward it is 1.69 bps (t = 2.3), with a bound of 91%. A proxy sample, added after the run, gives 2.81 and 3.86 bps. On the full index the reversal falls from 3.40 to 0.74 bps (t of the change -1.83, short of the registered bar of -3); descriptive comparisons concentrate this weakness in the very largest stocks. No pre-registered mechanism test passes.
 
 arXiv categories: q-fin.ST, q-fin.TR
 ]]></content:encoded>
-<pubDate>Fri, 06 Nov 2026 10:40:26 +0000</pubDate>
 <pubDate>Fri, 06 Nov 2026 10:40:26 +0000</pubDate>
 </item>
 <item>
@@ -183,12 +293,11 @@ arXiv categories: q-fin.ST, q-fin.TR
 <content:encoded><![CDATA[
 <div> 市场做市, 强化学习, 损失函数, 风险管理, 风险规避
 
-<br><br>总结: 本文探讨强化学习在市场做市中的应用，重点研究不同损失函数对风险管理的具体影响。研究对比了利润最大化策略与风险规避方法，发现对库存和现金管理施加惩罚能有效提升策略的韧性与适应性。结果强调了算法交易中需在盈利与风险控制间寻求平衡，为实际策略优化提供了指导。 <div>
+<br /><br />总结: 本文探讨强化学习在市场做市中的应用，重点研究不同损失函数对风险管理的具体影响。研究对比了利润最大化策略与风险规避方法，发现对库存和现金管理施加惩罚能有效提升策略的韧性与适应性。结果强调了算法交易中需在盈利与风险控制间寻求平衡，为实际策略优化提供了指导。 <div>
 Market makers play a vital role in ensuring efficient trade within financial markets. Recent literature has delved into training market-making systems using reinforcement learning. This paper delves into the impact of various loss function formulations on risk management behavior within reinforcement-based market making. Through empirical evaluation, we contrast profit-maximizing strategies with risk-averse approaches, finding that penalties for inventory and cash management foster more resilient and adaptable market-making strategies. Our results underscore the significance of striking a balance between profit maximization and risk management in algorithmic trading, providing actionable insights for refining strategies in practical settings.
 
 arXiv categories: cs.LG, q-fin.CP, q-fin.TR
 ]]></content:encoded>
-<pubDate>Fri, 06 Nov 2026 05:42:17 +0000</pubDate>
 <pubDate>Fri, 06 Nov 2026 05:42:17 +0000</pubDate>
 </item>
 <item>
@@ -196,12 +305,10 @@ arXiv categories: cs.LG, q-fin.CP, q-fin.TR
 <link>https://arxiv.org/abs/2611.08701</link>
 <guid>https://arxiv.org/abs/2611.08701</guid>
 <content:encoded><![CDATA[
-
 Execution algorithms are calibrated asset by asset, because the queues, trade rates and bid-ask spreads they face differ by orders of magnitude across assets. For reinforcement learning this is zero-shot generalisation across contexts of very different scales, and microstructure invariance proposes a normalisation fixed by theory: measured in each asset's own units of time, size and price, markets look alike. In an exact order-by-order replay of public Nasdaq data, we train policies once, on 954 stocks in 2019, to choose between waiting in the queue and crossing the spread, and evaluate them unchanged on 1,964 unseen stocks in 2020-21, 2,629 stocks in 2025-26, crypto pairs and a second exchange. First, a policy that sees a stock only through its recent trade rate, trade size, spread and price increment (tick) costs within 0.015 spreads per share (a fifth of what learning saves) of a policy whose training data included the stock, and the stock's own history does not help it; it comes within a similar margin of policies trained on the second exchange when every episode counts equally, and within a wider one on crypto. Second, in mean cost before fees, invariant units beat raw units, z-scores and asset descriptors, but by under a basis point: most of their advantage is information and a common cost scale that a learner can also take as plain inputs, and none of the representations tested extrapolates to unseen spread regimes. Third, a near-zero transfer gap to a pooled comparator is weak evidence that a representation is right: we show that such a comparator detects only a small share of what a poor representation loses, and confirm it in synthetic markets and on pendulums.
 
 arXiv categories: cs.LG, cs.CE, q-fin.TR
 ]]></content:encoded>
-<pubDate>Thu, 05 Nov 2026 21:00:31 +0000</pubDate>
 <pubDate>Thu, 05 Nov 2026 21:00:31 +0000</pubDate>
 </item>
 <item>
@@ -209,15 +316,12 @@ arXiv categories: cs.LG, cs.CE, q-fin.TR
 <link>https://arxiv.org/abs/2611.08528</link>
 <guid>https://arxiv.org/abs/2611.08528</guid>
 <content:encoded><![CDATA[
-
 We argue that the use of the empirical time series of values, volumes, and prices of consecutive trades made during the averaging interval to calculate the price-volume correlation in a way that follows the definition of correlation always gives zero correlation. We show that the usual expression for the empirical calculation of the correlation misleads the researchers and doesn't fulfill the definition of price-volume correlation. The mistake has its origin in the dependence of volume weighted average price on the mean values and volumes of trades during the averaging interval but not on time series of prices only. The true sense of the declared positive or negative results of the empirical calculations of price-volume correlations made by numerous researchers in reality is determined by the difference between the volume weighted average price and its limiting expression of average price, which is correct only when all volumes of consecutive trades are constant, and multiplication of this difference by the mean trade volume. To empirically determine the statistical dependence between time series of prices and trade volumes, one should calculate the correlations between prices and squares of trade volumes or correlations between squares of prices and squares of volumes. We derive the expressions for empirical calculations of these correlations.
 
 arXiv categories: econ.EM, q-fin.PM, q-fin.PR, q-fin.ST, q-fin.TR
 ]]></content:encoded>
 <pubDate>Wed, 04 Nov 2026 10:08:04 +0000</pubDate>
-<pubDate>Wed, 04 Nov 2026 10:08:04 +0000</pubDate>
 </item>
-
 <item>
 <title>Hard to Fool: A Bounded LLM Research Loop for Quantitative Finance, and What Two Dozen Campaigns Found</title>
 <link>https://arxiv.org/abs/2611.06607</link>

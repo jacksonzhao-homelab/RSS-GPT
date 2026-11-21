@@ -5,12 +5,68 @@
 <link>https://arxiv.org/list/q-fin.PM/recent</link>
 
 <item>
+<title>Revisiting Equity-Bond Diversification under Tail Risk and Structural Market Change: Evidence from Global ETFs and Model-Implied Option Prices</title>
+<link>https://arxiv.org/abs/2611.21897</link>
+<guid>https://arxiv.org/abs/2611.21897</guid>
+<content:encoded><![CDATA[
+<div> ETF、CVaR、风险优化、GARCH、风险调整收益
+
+<br><br>总结:
+1. **研究范围**：分析了2020-2024年间美加澳三国30个ETF，对比了最小方差、CVaR及等权重策略。
+2. **风险控制**：优化组合显著降低了VaR和CVaR，长空策略在下行风险控制上表现更优。
+3. **基准表现**：尽管风险较高，等权重基准却实现了最高的Sharpe、Sortino及Rachev比率。
+4. **模型比较**：GARCH模型优于FIGARCH，并用于NIG模型的期权定价与波动率曲面。
+5. **结论**：研究揭示了风险降低与风险调整收益及实施成本之间的权衡。 <div>
+This study examines thirty equity--bond and multi-asset exchange-traded funds (ETFs) listed in the United States, Canada, and Australia using daily U.S.-dollar returns over 2020--2024. A rolling-window framework compares minimum-variance and Conditional Value-at-Risk (CVaR) portfolio optimization under long-only and long--short constraints against an equally weighted benchmark. Performance is assessed using risk-adjusted measures, downside risk, extreme-tail estimation, and conditional volatility models. Optimized portfolios exhibit lower empirical VaR and CVaR than the benchmark, with long--short strategies generally providing greater downside-risk reduction. However, the equally weighted benchmark achieves the highest reported Sharpe, Sortino, and Rachev ratios. GARCH and FIGARCH comparisons favor GARCH based on information criteria. A historically estimated Normal Inverse Gaussian model further generates European option prices and model-implied volatility surfaces under a martingale-corrected pricing specification. The findings highlight trade-offs between risk reduction, risk-adjusted performance, and practical implementation costs.
+
+arXiv categories: q-fin.PM
+]]></content:encoded>
+<pubDate>Mon, 16 Nov 2026 21:09:18 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 21:09:18 +0000</pubDate>
+</item>
+<item>
+<title>A Second Order Transport Scheme for Dynamic Portfolio Subspaces under a Varying Risk Metric</title>
+<link>https://arxiv.org/abs/2611.20911</link>
+<guid>https://arxiv.org/abs/2611.20911</guid>
+<content:encoded><![CDATA[
+<div> 移动子空间, 风险度量, 普罗克汝斯忒斯分析, 几何平均对齐, 误差分析
+
+<br><br>总结:
+1. 研究分析了在变动风险度量下，投资组合敞口在移动子空间间的传输。
+2. 识别出风险加权普罗克汝斯忒斯分析中的主要误差，该误差耦合了度量变形与协变运动，导致全局精度降为一阶。
+3. 通过几何平均对齐和对称普罗克汝斯忒斯构造抵消了该误差，实现了二阶全局精度。
+4. 建立了非均匀划分下的误差界，区分了离散误差与几何估计误差。
+5. 历史几何压力测试表明，该缺陷能预测风险加权普罗克汝斯忒斯与二阶更新的分离。 <div>
+We analyze the transport of portfolio exposures between moving subspaces under a varying positive definite risk metric. The reference evolution is the induced connection obtained from the ambient connection of minimum norm in fixed asset coordinates. An explicit expansion of risk weighted Procrustes identifies a leading local error that couples metric deformation with covariant motion normal to the subspace. A rank two construction with an exact continuous solution shows that this term can reduce global accuracy to first order even when the metric commutes with its derivative. Geometric mean alignment and a symmetric Procrustes construction cancel the term and yield reversible updates with second order global accuracy. We establish uniform error bounds on nonuniform partitions, characterize the cases in which the Procrustes defect vanishes, and distinguish discretization error from errors in estimated geometry. We also characterize the connection induced by principal square root whitening and its relation to the selected transport. Manufactured examples confirm the predicted defect and convergence rates. A historical geometry stress test then estimates the defect from preceding observations and finds that it predicts the subsequent separation between risk weighted Procrustes and both second order updates, while the two second order schemes remain much closer to each other. Portfolio comparisons separately evaluate target persistence, turnover, and economic implementation.
+
+arXiv categories: q-fin.PM
+]]></content:encoded>
+<pubDate>Mon, 16 Nov 2026 11:21:06 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 11:21:06 +0000</pubDate>
+</item>
+<item>
+<title>Dynamic Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization for Multi-Asset Portfolios</title>
+<link>https://arxiv.org/abs/2611.19903</link>
+<guid>https://arxiv.org/abs/2611.19903</guid>
+<content:encoded><![CDATA[
+<div> ST-GAT-NCO, 图注意力网络, 嵌套聚类优化, 下行风险, 多资产组合
+<br><br>总结:
+本文提出ST-GAT-NCO框架，利用因果扩张卷积提取时序动量，结合多头图注意力网络学习动态拓扑下的空间表示，以解决静态聚类无法捕捉下行风险传染的问题。基于73个月（2020-2026）的全球13类资产测试，该策略在扣除成本后年化收益达5.32%，超额夏普0.30，最大回撤仅-13.07%。相比传统方法，其表现显著优异，且在COVID、紧缩及通缩期间均能实现资本保增值。 <div>
+Nested Clustered Optimization (NCO) insulates asset allocation from Markowitz covariance ill-conditioning. However, classical tree clustering relies on static pairwise Pearson correlation, failing to capture time-varying, asymmetric downside risk contagion across multi-asset markets. We propose a unified deep graph machine learning architecture: Dynamic Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization (ST-GAT-NCO) for multi-asset tactical allocation. The framework extracts temporal momentum and downside risk dynamics via causal dilated 1D-convolutions, then deploys a multi-head Graph Attention Network (GAT) over dynamic market topologies to learn latent spatial node representations. These learned embeddings define an angular metric distance space that guides two-stage downside NCO optimization under institutional constraints and turnover smoothing. Evaluated over a 73-month non-anticipative walk-forward out-of-sample window (January 2020 to January 2026) across 13 global asset classes net of 10 bps transaction costs, ST-GAT-NCO achieves a 5.32% CAGR and 37.06% cumulative net return, delivering an excess Sharpe ratio of 0.30 and a Sortino ratio of 0.48. This substantially outperforms classical Minimum Variance (3.68% CAGR, 0.08 Sharpe), Hierarchical Risk Parity (2.65% CAGR), and Plain Symmetric NCO (4.11% CAGR, 0.15 Sharpe), while restricting maximum drawdown to -13.07% (versus -19.44% for Equal-Weight and -16.36% for Downside NCO) under a controlled one-way turnover of 15.31%/month. Regime analysis confirms active capital preservation across the 2020 COVID-19 crash, 2022 monetary tightening, and 2023-2026 disinflation rallies.
+
+arXiv categories: q-fin.PM, cs.LG
+]]></content:encoded>
+<pubDate>Sun, 15 Nov 2026 09:31:57 +0000</pubDate>
+<pubDate>Sun, 15 Nov 2026 09:31:57 +0000</pubDate>
+</item>
+
+<item>
 <title>Dynamic Scenario-Based Portfolio Optimization for Multi-Asset ETFs</title>
 <link>https://arxiv.org/abs/2611.16540</link>
 <guid>https://arxiv.org/abs/2611.16540</guid>
 <content:encoded><![CDATA[
 <div> ETF ARMA-GARCH Student-t copula Portfolio constraints Downside risk
-<br><br>总结:
+<br /><br />总结:
 研究对比了30只美国ETF的历史回报与ARMA-GARCH及学生-t联合分布的情景。
 1. 历史投资组合风险调整回报较高，但无显著差异；假设情景未显著降低下行风险。
 2. 区分了目标权重调整与市场波动导致的再平衡交易。
@@ -21,7 +77,6 @@ Portfolio outcomes may depend as much on trading restrictions as on how returns 
 arXiv categories: q-fin.RM, q-fin.PM
 ]]></content:encoded>
 <pubDate>Thu, 12 Nov 2026 09:34:35 +0000</pubDate>
-<pubDate>Thu, 12 Nov 2026 09:34:35 +0000</pubDate>
 </item>
 <item>
 <title>Global Seasonality Factor Investing</title>
@@ -29,12 +84,11 @@ arXiv categories: q-fin.RM, q-fin.PM
 <guid>https://arxiv.org/abs/2611.15657</guid>
 <content:encoded><![CDATA[
 <div> 季节性, 期货市场, 异常收益, 统计学习, 夏普比率
-<br><br>总结: 研究发现五个季节性异常在债券、商品和股票中普遍存在，无法被现有全球因子解释。通过统计学习模型分析，快速季节性（日/周/月）因高换手率导致负净收益，而慢速季节性（季度/半年/年）产生正净收益。均值加权模型具有竞争力且不相关的夏普比率。实证显示，加入季节性因子能使全球组合的样本外夏普比率提高约30%。 <div>
+<br /><br />总结: 研究发现五个季节性异常在债券、商品和股票中普遍存在，无法被现有全球因子解释。通过统计学习模型分析，快速季节性（日/周/月）因高换手率导致负净收益，而慢速季节性（季度/半年/年）产生正净收益。均值加权模型具有竞争力且不相关的夏普比率。实证显示，加入季节性因子能使全球组合的样本外夏普比率提高约30%。 <div>
 We study seasonality as a factor for predicting risk-adjusted returns across global futures markets. We document five seasonality anomalies that, in aggregate, are pervasive across bond, commodity and equity markets. We demonstrate that each seasonality factor produces excess returns that are not reasonably explained by established global time series carry, momentum and skewness factors. We apply recent innovations in statistical learning and fit nonlinear seasonality models at the individual market level, thereby allowing each feature-market pair to express its unique seasonal prediction pattern. We discuss candidate economic rationales for the existence and persistence of each seasonality anomaly. Walk-forward out-of-sample testing demonstrates that fast-moving seasonal patterns, such as day-of-week and day-of-month, produce strong gross performance but with extremely high turnover, resulting in negative performance net of transaction costs. In contrast, slower-moving seasonal patterns, such as day-of-quarter, day-of-half-year and day-of-year, produce positive gross performance and, with the exception of day-of-quarter, positive net performance. An equal-weight ensemble of seasonality models produces an out-of-sample Sharpe ratio that is competitive with, and uncorrelated to, established global time series factor portfolios. Empirical results demonstrate that adding seasonality to a global factor portfolio increases the out-of-sample Sharpe ratio by approximately $30\%$ over the full evaluation period.
 
 arXiv categories: q-fin.MF, q-fin.PM, q-fin.ST
 ]]></content:encoded>
-<pubDate>Wed, 11 Nov 2026 16:06:34 +0000</pubDate>
 <pubDate>Wed, 11 Nov 2026 16:06:34 +0000</pubDate>
 </item>
 <item>
@@ -44,7 +98,7 @@ arXiv categories: q-fin.MF, q-fin.PM, q-fin.ST
 <content:encoded><![CDATA[
 <div> 时间序列动量, 非线性模型, 异质性, 统计学习, 样本外表现
 
-<br><br>总结:
+<br /><br />总结:
 1. 本文扩展了非线性模型在时间序列动量中的应用，超越了传统的线性定义。
 2. 研究发现个体市场的响应曲线与全球非线性因子模型不同，揭示了向前回报的异质性。
 3. 提供了框架使每个特征-市场对能表达独特的预测行为。
@@ -54,15 +108,14 @@ Time series momentum is a pervasive explanatory factor in financial markets wher
 arXiv categories: q-fin.MF, q-fin.PM, q-fin.ST
 ]]></content:encoded>
 <pubDate>Wed, 11 Nov 2026 15:56:37 +0000</pubDate>
-<pubDate>Wed, 11 Nov 2026 15:56:37 +0000</pubDate>
 </item>
 <item>
 <title>Conformal Risk Certificates for Portfolio Optimization Under Uncertainty: A Gated Reinforcement-Learning Approach</title>
 <link>https://arxiv.org/abs/2611.14699</link>
 <guid>https://arxiv.org/abs/2611.14699</guid>
 <content:encoded><![CDATA[
-<div> <br><br>总结: 强化学习, 投资组合管理, 语义风险, 符合预测, 门控控制
-<br>
+<div> <br /><br />总结: 强化学习, 投资组合管理, 语义风险, 符合预测, 门控控制
+<br />
 *   **核心方法**：提出Gated Conformal Semantic Risk Control (Gated-CSRC)，利用指令微调语言模型将披露映射为语义风险状态，并通过符合预测校准不确定性集。
 *   **风险控制**：采用不对称二阶锥门控机制，在执行前严格验证提案是否超出认证的语义损失预算。
 *   **实证结果**：在9只美国行业ETF的测试中，该方法完全消除了语义违规，保留11.7%年化收益，获得100个基点的可审计安全溢价，且统计显著。 <div>
@@ -70,7 +123,6 @@ Reinforcement-learning portfolio policies can optimize allocations from prices, 
 
 arXiv categories: q-fin.PM, cs.LG, math.OC, q-fin.RM
 ]]></content:encoded>
-<pubDate>Tue, 10 Nov 2026 20:07:06 +0000</pubDate>
 <pubDate>Tue, 10 Nov 2026 20:07:06 +0000</pubDate>
 </item>
 <item>
@@ -80,12 +132,11 @@ arXiv categories: q-fin.PM, cs.LG, math.OC, q-fin.RM
 <content:encoded><![CDATA[
 <div> 沃尔什分解, 交互项, 持久性, 换手率, 交易成本
 
-<br><br>总结: 1. 沃尔什分解将规则回报拆分为信号及交互项暴露。2. 交互项持久性低于组件且阈值规则丢弃信息，导致高频交易。3. 实证显示预测与实际高度吻合，交互项在阈值规则下更不稳定。4. 单信号组合回报覆盖成本比例最高（58%），三信号最低（6%）。5. 交互项组合能提高夏普比率并成功拒绝六因子模型。 <div>
+<br /><br />总结: 1. 沃尔什分解将规则回报拆分为信号及交互项暴露。2. 交互项持久性低于组件且阈值规则丢弃信息，导致高频交易。3. 实证显示预测与实际高度吻合，交互项在阈值规则下更不稳定。4. 单信号组合回报覆盖成本比例最高（58%），三信号最低（6%）。5. 交互项组合能提高夏普比率并成功拒绝六因子模型。 <div>
 Investors turn signals into holdings through decision rules: buy the top decile, hold stocks with high momentum and low volatility, exclude stocks that fail a screen. Many such rules are Boolean functions of threshold statements about signal ranks, and writing them this way shows both what a rule holds and how often it trades. A Walsh decomposition splits the return of any rule into exposures to individual signals and to interactions among signals; an intersection and a union of the same two screens, for example, have opposite interaction exposures. The same coefficients, together with the persistence of the underlying statements, determine turnover. Interactions are less persistent than their components, so rules that load on higher-order interactions trade more, and thresholds discard information, so at equal risk threshold implementations of interactions trade more than smooth ones. In U.S. stocks from 1973 to 2024, these predictions hold closely: predicted and realized persistence have correlations of at least 0.999, predicted turnover matches realized turnover with a slope of 1.02, and the same interactions are more persistent as products of ranks than as threshold rules. Trading costs rise with order, and because premia fall with order, 58% of single-signal portfolios have absolute premia above their quoted-spread costs over 1995-2024, against 24% of two-signal and 6% of three-signal interaction portfolios. Out of sample, interaction portfolios raise the Sharpe ratio of single-signal tangency portfolios, and over 1995-2024 they reject a six-factor model that conventional sorts on the same signals do not reject.
 
 arXiv categories: q-fin.PM, q-fin.GN
 ]]></content:encoded>
-<pubDate>Fri, 06 Nov 2026 18:17:58 +0000</pubDate>
 <pubDate>Fri, 06 Nov 2026 18:17:58 +0000</pubDate>
 </item>
 <item>
@@ -93,15 +144,13 @@ arXiv categories: q-fin.PM, q-fin.GN
 <link>https://arxiv.org/abs/2611.08528</link>
 <guid>https://arxiv.org/abs/2611.08528</guid>
 <content:encoded><![CDATA[
-<div> 价格-成交量相关性 VWAP 计算方法 统计误判 价格与成交量<br><br>总结:文章指出利用标准公式计算价格-成交量相关性总是为零。这是因为公式中的VWAP依赖成交量而不仅是价格，导致结果被误导。现有研究的正负结果实际由VWAP与平均价格的差值及平均成交量决定。正确做法是计算价格与成交量平方的相关性，或价格平方与成交量平方的相关性。 <div>
+<div> 价格-成交量相关性 VWAP 计算方法 统计误判 价格与成交量<br /><br />总结:文章指出利用标准公式计算价格-成交量相关性总是为零。这是因为公式中的VWAP依赖成交量而不仅是价格，导致结果被误导。现有研究的正负结果实际由VWAP与平均价格的差值及平均成交量决定。正确做法是计算价格与成交量平方的相关性，或价格平方与成交量平方的相关性。 <div>
 We argue that the use of the empirical time series of values, volumes, and prices of consecutive trades made during the averaging interval to calculate the price-volume correlation in a way that follows the definition of correlation always gives zero correlation. We show that the usual expression for the empirical calculation of the correlation misleads the researchers and doesn't fulfill the definition of price-volume correlation. The mistake has its origin in the dependence of volume weighted average price on the mean values and volumes of trades during the averaging interval but not on time series of prices only. The true sense of the declared positive or negative results of the empirical calculations of price-volume correlations made by numerous researchers in reality is determined by the difference between the volume weighted average price and its limiting expression of average price, which is correct only when all volumes of consecutive trades are constant, and multiplication of this difference by the mean trade volume. To empirically determine the statistical dependence between time series of prices and trade volumes, one should calculate the correlations between prices and squares of trade volumes or correlations between squares of prices and squares of volumes. We derive the expressions for empirical calculations of these correlations.
 
 arXiv categories: econ.EM, q-fin.PM, q-fin.PR, q-fin.ST, q-fin.TR
 ]]></content:encoded>
 <pubDate>Wed, 04 Nov 2026 10:08:04 +0000</pubDate>
-<pubDate>Wed, 04 Nov 2026 10:08:04 +0000</pubDate>
 </item>
-
 <item>
 <title>Constrained defined-contribution pension management: A reparameterized neural network approach</title>
 <link>https://arxiv.org/abs/2611.06495</link>

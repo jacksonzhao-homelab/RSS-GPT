@@ -220,3 +220,12 @@ Existing_entries: 148
 Fetching from https://www.quantconnect.com/research.posts.sitemap.xml
 append_entries: 0
 Finish: 2026-11-14 02:19:10.523333
+------------------------------------------------------
+Started: 2026-11-21 03:05:24.585696
+Existing_entries: 148
+Fetching from https://www.quantconnect.com/research.posts.sitemap.xml
+Token length: 49
+Summarized using glm-4.7-flash
+Append: [regime switching pairs trading in the s amp p 500](https://www.quantconnect.com/research/21678/regime-switching-pairs-trading-in-the-s-amp-p-500/)
+append_entries: 1
+Finish: 2026-11-21 03:05:51.986704

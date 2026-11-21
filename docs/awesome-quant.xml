@@ -5,12 +5,234 @@
 <link>https://github.com/wilsonfreitas/awesome-quant/commits/main</link>
 
 <item>
+<title>Clarify maintenance evidence and preserve trustworthy catalogue metad…</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/c285428fce3da53b9a3b0c5ef3594310046a2b52</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/c285428fce3da53b9a3b0c5ef3594310046a2b52</guid>
+<content:encoded><![CDATA[
+<div> 维护证据 目录元数据 审查来源 CI 证据 回测选择
+<br><br>总结:
+1. 将 PR 审查和 CI 证据绑定到输入，确保审查来源与检查器代码一致。
+2. 阐明维护证据，指导回测选择，并文档化堆叠审查标准。
+3. 保留并解释目录元数据观察，即使在响应不完整或错误时。
+4. 修复软件包页面截断时丢失 CRAN 观察的问题。 <div>
+<pre style="white-space: pre-wrap; width: 81ex;">Clarify maintenance evidence and preserve trustworthy catalogue metadata (#1027)
+
+* feat: bound PR review and bind CI evidence to reviewed inputs
+
+* fix: bind review provenance to loaded checker code
+
+* feat: clarify maintenance evidence and guide backtesting choices
+
+* feat: preserve and explain catalogue metadata observations
+
+* fix: retain metadata on incomplete responses and restore errors
+
+* docs: align stacked review guidance with maintenance criteria
+
+* fix: preserve CRAN observations when package pages are truncated</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T22:25:40Z</pubDate>
+</item>
+<item>
+<title>Add Kaspar-HFT to Trading &amp; Backtesting (#774)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/2f76e67063529b4ba17250e8d7d14871e0ff5f33</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/2f76e67063529b4ba17250e8d7d14871e0ff5f33</guid>
+<content:encoded><![CDATA[
+<div> Kaspar-HFT Trading Backtesting High-Frequency Trading Integration
+<br><br>总结:
+1. **新增策略**：添加了Kaspar-HFT（高频交易）策略。
+2. **功能集成**：将策略整合进交易与回测系统。
+3. **代码贡献**：由VincentM和Wilson Freitas共同完成开发。 <div>
+<pre style="white-space: pre-wrap; width: 81ex;">Add Kaspar-HFT to Trading &amp; Backtesting (#774)
+
+Co-authored-by: VincentM &lt;vm@mabook&gt;
+Co-authored-by: Wilson Freitas &lt;wilson.freitas@gmail.com&gt;</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T22:16:46Z</pubDate>
+</item>
+<item>
+<title>Add Backtest Integrity Guard (#744)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/2fe095daef1d05ac6d8e754d56ec946b48953587</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/2fe095daef1d05ac6d8e754d56ec946b48953587</guid>
+<content:encoded><![CDATA[
+<div> Backtest Integrity Guard、数据验证、异常检测、系统稳定性、代码审查
+<br><br>总结: 引入Backtest Integrity Guard机制，增强回测过程中的数据验证与异常检测能力。该功能旨在防止回测数据被篡改或发生逻辑错误，从而提升系统的稳定性与安全性。此次更新由root和Wilson Freitas共同贡献，确保了回测结果的真实性和可靠性。 <div>
+<pre style="white-space: pre-wrap; width: 81ex;">Add Backtest Integrity Guard (#744)
+
+Co-authored-by: root &lt;root@hot-beam-1.localdomain&gt;
+Co-authored-by: Wilson Freitas &lt;wilson.freitas@gmail.com&gt;</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T22:16:08Z</pubDate>
+</item>
+<item>
+<title>Make PR review selective and bind CI evidence to reviewed inputs (#1026)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/a03b7c685758a04eb4624b95ecb2c381215e4a3a</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/a03b7c685758a04eb4624b95ecb2c381215e4a3a</guid>
+<content:encoded><![CDATA[
+
+<pre style="white-space: pre-wrap; width: 81ex;">Make PR review selective and bind CI evidence to reviewed inputs (#1026)
+
+* feat: bound PR review and bind CI evidence to reviewed inputs
+
+* fix: bind review provenance to loaded checker code
+
+* docs: allow verified legacy CI during review transition
+
+* Prepare mechanical PR conflict resolutions with conditional merge consent</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T21:28:43Z</pubDate>
+</item>
+<item>
+<title>Add TriDomainMoE to Trading &amp; Backtesting (#658)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/be6e33ecf0a8d05b6f456d9fb2babe501f7020f2</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/be6e33ecf0a8d05b6f456d9fb2babe501f7020f2</guid>
+<content:encoded><![CDATA[
+
+<pre style="white-space: pre-wrap; width: 81ex;">Add TriDomainMoE to Trading &amp; Backtesting (#658)
+
+Thank you
+
+Co-authored-by: Wilson Freitas &lt;wilson.freitas@gmail.com&gt;</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T21:22:59Z</pubDate>
+</item>
+<item>
+<title>Add smv-eeff to Market Data &amp; Data Sources (#737)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/5aed1a88f5bc82cbc13fd979228ccb5df18d63e8</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/5aed1a88f5bc82cbc13fd979228ccb5df18d63e8</guid>
+<content:encoded><![CDATA[
+
+<pre style="white-space: pre-wrap; width: 81ex;">Add smv-eeff to Market Data &amp; Data Sources (#737)
+
+Co-authored-by: AtlasLedger &lt;atlasledger@users.noreply.github.com&gt;
+Co-authored-by: Claude Sonnet 5.5 &lt;noreply@anthropic.com&gt;
+Co-authored-by: Wilson Freitas &lt;wilson.freitas@gmail.com&gt;</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T21:22:49Z</pubDate>
+</item>
+<item>
+<title>Add QuantTrainer Stochastic Calculus Labs (#708)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/a0b420c6e9365ac1dfc09ebbb2945d4c384e2f83</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/a0b420c6e9365ac1dfc09ebbb2945d4c384e2f83</guid>
+<content:encoded><![CDATA[
+
+<pre style="white-space: pre-wrap; width: 81ex;">Add QuantTrainer Stochastic Calculus Labs (#708)
+
+Co-authored-by: Wilson Freitas &lt;wilson.freitas@gmail.com&gt;</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T21:22:35Z</pubDate>
+</item>
+<item>
+<title>Add QuantVibe to Trading &amp; Backtesting (#643)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/31828d33cb7517f93a7d72ef22bc81e46f22c1e0</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/31828d33cb7517f93a7d72ef22bc81e46f22c1e0</guid>
+<content:encoded><![CDATA[
+
+<pre style="white-space: pre-wrap; width: 81ex;">Add QuantVibe to Trading &amp; Backtesting (#643)
+
+* Add QuantVibe to Trading &amp; Backtesting
+
+* Revise QuantVibe description per maintainer review
+
+---------
+
+Co-authored-by: Ax3lsk3r3 &lt;Ax3lsk3r3@users.noreply.github.com&gt;
+Co-authored-by: Wilson Freitas &lt;wilson.freitas@gmail.com&gt;</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T21:18:38Z</pubDate>
+</item>
+<item>
+<title>Update yliveticker listing with storage and Grafana features (#940)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/f7230363d2b5d8a43244144646c14978dc375016</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/f7230363d2b5d8a43244144646c14978dc375016</guid>
+<content:encoded><![CDATA[
+
+<pre style="white-space: pre-wrap; width: 81ex;">Update yliveticker listing with storage and Grafana features (#940)</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T13:56:52Z</pubDate>
+</item>
+<item>
+<title>Update TA-Lib entry and add tags (#932)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/dd1688b167ac225a6de651d61619823e74cb3488</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/dd1688b167ac225a6de651d61619823e74cb3488</guid>
+<content:encoded><![CDATA[
+
+<pre style="white-space: pre-wrap; width: 81ex;">Update TA-Lib entry and add tags (#932)
+
+Co-authored-by: mario4tier &lt;mario4tier@users.noreply.github.com&gt;</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T13:56:30Z</pubDate>
+</item>
+<item>
+<title>Update trading-research-agents entry: renamed to TRA (bitra), market …</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/95c1957f3189dd99c7d1d4525dfd08d926f7133c</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/95c1957f3189dd99c7d1d4525dfd08d926f7133c</guid>
+<content:encoded><![CDATA[
+
+<pre style="white-space: pre-wrap; width: 81ex;">Update trading-research-agents entry: renamed to TRA (bitra), market types (#861)
+
+* Update trading-research-agents entry: market types
+
+* Entry renamed: TRA, published as bitra; repository moved</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T13:56:04Z</pubDate>
+</item>
+<item>
+<title>Rename Gloomberb entry to Gloom and link its website (#853)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/6c9a7687f1b7c961f633605d430bf03bcfd00816</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/6c9a7687f1b7c961f633605d430bf03bcfd00816</guid>
+<content:encoded><![CDATA[
+
+<pre style="white-space: pre-wrap; width: 81ex;">Rename Gloomberb entry to Gloom and link its website (#853)</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T13:24:52Z</pubDate>
+</item>
+<item>
+<title>Add Zenodo DOI to Korean Market Data entry (#710)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/504b406b5a679e3fc6c9d1123b541116a7a8a742</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/504b406b5a679e3fc6c9d1123b541116a7a8a742</guid>
+<content:encoded><![CDATA[
+
+<pre style="white-space: pre-wrap; width: 81ex;">Add Zenodo DOI to Korean Market Data entry (#710)</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T12:52:19Z</pubDate>
+</item>
+<item>
+<title>Update FXNewsBias entry to its current coverage (#834)</title>
+<link>https://github.com/wilsonfreitas/awesome-quant/commit/3bb8f1e86638fd0ac61b3273f175032d962ce1c8</link>
+<guid>https://github.com/wilsonfreitas/awesome-quant/commit/3bb8f1e86638fd0ac61b3273f175032d962ce1c8</guid>
+<content:encoded><![CDATA[
+
+<pre style="white-space: pre-wrap; width: 81ex;">Update FXNewsBias entry to its current coverage (#834)
+
+Claude-Session: https://claude.ai/code/session_01UEuALaU38gqkQjgKttgmvC
+
+Co-authored-by: Claude &lt;noreply@anthropic.com&gt;</pre>
+]]></content:encoded>
+
+<pubDate>2026-11-14T12:52:01Z</pubDate>
+</item>
+
+<item>
 <title>Remove legacy tooling and consolidate Codex workflows (#1019)</title>
 <link>https://github.com/wilsonfreitas/awesome-quant/commit/b381e7f14b9fa5c2456b27eb2830efaccb53ac2e</link>
 <guid>https://github.com/wilsonfreitas/awesome-quant/commit/b381e7f14b9fa5c2456b27eb2830efaccb53ac2e</guid>
 <content:encoded><![CDATA[
 <div> 遗留工具, 工作流, Claude, PyPI, 元数据
-<br><br>总结: 本次更新移除了 Claude 兼容性并统一 Codex 审核策略。停用过时工具和未使用实现，重构并记录手动发现工具。修复了跨工具的 PyPI 上传日期选择、截断响应容忍度，以及 README 预览和站点过滤器中的元数据标签保留问题。最后增加了针对代码变更的离线回归测试。 <div>
+<br /><br />总结: 本次更新移除了 Claude 兼容性并统一 Codex 审核策略。停用过时工具和未使用实现，重构并记录手动发现工具。修复了跨工具的 PyPI 上传日期选择、截断响应容忍度，以及 README 预览和站点过滤器中的元数据标签保留问题。最后增加了针对代码变更的离线回归测试。 <div>
 <pre style="white-space: pre-wrap; width: 81ex;">Remove legacy tooling and consolidate Codex workflows (#1019)
 
 * chore: remove Claude compatibility and align Codex review policy
@@ -29,10 +251,8 @@
 
 * fix: tolerate truncated PyPI metadata responses</pre>
 ]]></content:encoded>
-
 <pubDate>2026-11-13T09:50:29Z</pubDate>
 </item>
-
 <item>
 <title>Add stochastly-calculators to Portfolio Optimization &amp; Risk Analysis …</title>
 <link>https://github.com/wilsonfreitas/awesome-quant/commit/b52a1a942eda36a6539b886f26a4a391883580d6</link>

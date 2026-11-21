@@ -143,3 +143,33 @@ Append: [Does a Trading Policy Need to Know What It Trades? Microstructure Invar
 Append: [Price-Volume Correlations Are Always Zero](https://arxiv.org/abs/2611.08528)
 append_entries: 14
 Finish: 2026-11-14 02:33:16.246864
+------------------------------------------------------
+Started: 2026-11-21 03:08:08.757051
+Existing_entries: 34
+Fetching from file://docs/arxiv-qfin-tr-raw.xml
+Token length: 1469
+Summarized using glm-4.7-flash
+Append: [Trading Before a Committed Rebalance](https://arxiv.org/abs/2611.25762)
+Token length: 286
+Summarized using glm-4.7-flash
+Append: [Stock bubbles in limited participation models with power utilities](https://arxiv.org/abs/2611.24912)
+Token length: 1488
+Summarized using glm-4.7-flash
+Append: [Vibe-Trading: Towards Agent-Native Trading](https://arxiv.org/abs/2611.24845)
+Token length: 1653
+Summarized using glm-4.7-flash
+Append: [Algorithmic Market Making Can Lead to Rough Volatility Through the Order Book](https://arxiv.org/abs/2611.24028)
+Token length: 1579
+Summarized using glm-4.7-flash
+Append: [AllocFlow: End-to-End Portfolio Trading Action Generation from Raw Market Data](https://arxiv.org/abs/2611.19937)
+Token length: 1677
+Summarized using glm-4.7-flash
+Append: [Short Windows, Unmodelled Costs, Unknown Cutoffs: A Pre-Registered Evidence Audit of 91 LLM Trading Papers](https://arxiv.org/abs/2611.18934)
+Token length: 1779
+Summarized using glm-4.7-flash
+Append: [Who Should Be on the Panel? Task-Conditioned Persona Selection for LLM Trading Agents](https://arxiv.org/abs/2611.18150)
+Token length: 1560
+Summarized using glm-4.7-flash
+Append: [A Push Down the Mountain: Framing Effects and Internal State Interventions on Collusive Behavior in a Long-Horizon LLM Agent](https://arxiv.org/abs/2611.17515)
+append_entries: 8
+Finish: 2026-11-21 03:12:39.401364
