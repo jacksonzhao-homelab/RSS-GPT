@@ -229,3 +229,9 @@ Summarized using glm-4.7-flash
 Append: [regime switching pairs trading in the s amp p 500](https://www.quantconnect.com/research/21678/regime-switching-pairs-trading-in-the-s-amp-p-500/)
 append_entries: 1
 Finish: 2026-11-21 03:05:51.986704
+------------------------------------------------------
+Started: 2026-11-28 03:51:15.435627
+Existing_entries: 149
+Fetching from https://www.quantconnect.com/research.posts.sitemap.xml
+append_entries: 0
+Finish: 2026-11-28 03:51:15.890928

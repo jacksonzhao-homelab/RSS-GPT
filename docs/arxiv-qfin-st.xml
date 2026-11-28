@@ -5,16 +5,66 @@
 <link>https://arxiv.org/list/q-fin.ST/recent</link>
 
 <item>
+<title>Graph-Informed Deep Factor Model for Statistical Arbitrage</title>
+<link>https://arxiv.org/abs/2611.34209</link>
+<guid>https://arxiv.org/abs/2611.34209</guid>
+<content:encoded><![CDATA[
+<div> 统计套利、GIDF模型、图注意力、因子模型、FADE方法<br><br>总结: 本文针对统计套利中利用资产定价偏差的需求，提出了一种非线性单因子模型Graph-Informed Deep Factor (GIDF)。该模型利用FADE方法重建潜在网络，捕捉去除主导特征模态后的截面相关性，并通过带有符号边的图注意力机制结合网络与外生变量。实证表明，在2015至2024年美股数据中，GIDF优于经典因子模型和深度学习，实现了1.78的夏普比率。 <div>
+Statistical arbitrage exploits temporary mispricings between similar assets in the cross-section of daily equity returns. We propose a nonlinear single-factor model, called a Graph-Informed Deep Factor (GIDF) model, whose per-stock loadings have cross-sectional dependence conditional on a latent network. The network captures cross-sectional return dependencies that remain after removing the dominant eigenmodes of the return correlation matrix, thereby providing a complementary representation of inter-asset relationships beyond the leading sources of systematic variation. It is reconstructed from data using a novel method that we call the Factor-Adjusted Dynamic EWMA (FADE). A signed-edge graph attention mechanism then combines the reconstructed network with exogenous firm characteristics and macroeconomic variables. This graph-informed specification is designed to produce residuals that more effectively separate idiosyncratic mean-reverting dynamics from cross-sectional co-movements, yielding economically useful signals for daily statistical arbitrage. In a comprehensive empirical study on daily U.S. equities from 2015 to 2024, GIDF outperforms classical factor models and state-of-the-art deep learning methods, achieving an out-of-sample Sharpe ratio of 1.78 under the canonical Avellaneda--Lee rule.
+
+arXiv categories: q-fin.ST
+]]></content:encoded>
+<pubDate>Wed, 25 Nov 2026 11:32:29 +0000</pubDate>
+<pubDate>Wed, 25 Nov 2026 11:32:29 +0000</pubDate>
+</item>
+<item>
+<title>Nonlinear Shrinkage for Higher Moments Estimation in Large Portfolios</title>
+<link>https://arxiv.org/abs/2611.27274</link>
+<guid>https://arxiv.org/abs/2611.27274</guid>
+<content:encoded><![CDATA[
+<div> 张量分解 高阶矩 投资组合风险 估计精度 协方差清洗<br><br>总结:
+1. 投资组合风险不仅限于方差，还依赖高阶矩（如峰度），但现有估计在大规模组合中噪声极大。
+2. 文章提出基于张量分解的过滤方法，扩展了交叉验证协方差清洗和平均Oracle技术。
+3. 研究利用罗素1000数据验证，该方法显著提高了相关张量和峰度张量的样本外估计精度。
+4. 实际应用中，该改进降低了投资组合的样本外波动率和峰度，优化了风险控制。 <div>
+Portfolio risk is not limited to the variance of returns. The moments of portfolio returns depend directly on the covariance matrix and higher-order co-dependences (coskewness, cokurtosis, etc.). In practice, however, these objects are extremely noisy, especially for large portfolios. Here we introduce filtering methods based on tensor decompositions that extend cross-validated covariance cleaning and the Average Oracle methodology to even-order co-moment tensors. Using returns on historical Russell 1000 constituents, we find that the proposed filters improve out-of-sample estimation accuracy relative to sample estimators, both for correlation and cokurtosis tensors, as measured by relative squared Frobenius errors. These improvements translate into lower relative errors on portfolio volatility and kurtosis, and into lower out-of-sample volatility and kurtosis when the portfolio objective penalizes both variance and the fourth moment.
+
+arXiv categories: q-fin.PM, q-fin.RM, q-fin.ST
+]]></content:encoded>
+<pubDate>Fri, 20 Nov 2026 08:15:49 +0000</pubDate>
+<pubDate>Fri, 20 Nov 2026 08:15:49 +0000</pubDate>
+</item>
+<item>
+<title>Are Calibrated Decision Models Calibrated on Markets? Geolocated News, Markov Switching and a System One Model for Nasdaq-100 Allocation</title>
+<link>https://arxiv.org/abs/2611.26716</link>
+<guid>https://arxiv.org/abs/2611.26716</guid>
+<content:encoded><![CDATA[
+<div> Jev模型, 校准偏差, 基准率, 投资组合配置, Markov-switching模型
+
+<br><br>总结:
+1. 本文对比了Jev模型、马尔可夫切换模型及其组合在预测Nasdaq-100下跌概率上的表现。
+2. 原始Jev模型严重高估了下跌概率（均值0.48 vs 实际0.38），校准误差大。
+3. 将概率锚定至历史基准率可显著提高校准度（ECE降至0.015）。
+4. 优化技术如Platt scaling反而降低了表现，调整后的Jev策略年化回报3.1%，而买入持有为15.3%。
+5. 结论是决策模型概率必须锚定基准率才能用于仓位管理，Markov模型在预测大跌方面表现优异。 <div>
+Portfolio allocation is driven by probabilities of losses, not only by forecasts of the direction (up/down) of the market. A decision model such as Jev returns a probability for a yes/no question and has been reported to be well calibrated on a set of benchmarks. However, the model's calibration against realised market outcomes has not been tested. In this study, every Friday we ask whether the Nasdaq-100 will close lower four weeks later and compare a two-regime Markov-switching model estimated on data from 1990 to 2026, Jev reading weekly headlines and geolocated news features computed with spatial queries in PostGIS, and their combination. A knowledge probe shows that Jev knows events up to late 2024, so we evaluate it on 88 weeks from January 2025 onwards. None of the models predicts the direction better than the historical base rate. A key finding is that raw Jev overestimates the probability of a decline: its mean forecast is 0.48 against an observed frequency of 0.38, and its ECE is 0.10. A prior shift to the historical base rate, which uses no outcomes from the test period, lowers the ECE to 0.015. In contrast, Platt scaling, isotonic regression and the combination with the Markov model all make the forecasts worse. In a half-Kelly allocation, the raw Jev strategy returns 3.1% per year, whereas after the prior shift it returns 14.5%; a simple buy-and-hold strategy in QQQ returns 15.3% per year. The Markov model forecasts large declines (more than 10%) well, with an AUC of 0.81, and its strategy has the highest Sharpe ratio over 1999-2026. Asked about such a large decline (base rate 4%), raw Jev forecasts 16-24% on average, and the same prior shift removes this offset. The practical lesson is that decision-model probabilities must be anchored to the base rate of the market event before they are used to size positions.
+
+arXiv categories: q-fin.ST, q-fin.PM
+]]></content:encoded>
+<pubDate>Thu, 19 Nov 2026 19:15:23 +0000</pubDate>
+<pubDate>Thu, 19 Nov 2026 19:15:23 +0000</pubDate>
+</item>
+
+<item>
 <title>Bond yield dynamics: a multi-country multi-horizon string model</title>
 <link>https://arxiv.org/abs/2611.26466</link>
 <guid>https://arxiv.org/abs/2611.26466</guid>
 <content:encoded><![CDATA[
-<div> 远期利率曲线模型 多国债券市场 期限结构 微观时间尺度 相关性矩阵<br><br>总结:本文将远期利率曲线模型扩展至多国政府债券市场。研究发现跨国收益率变化的相关性矩阵存在显著的期限不对称性。模型通过引入各国独特的“微观时间尺度”来解释这一现象，即各国对未来的感知时间不同。这些尺度的差异构建了曲线间的相互作用，并成功重现了不对称性。该模型能同时捕捉日间和日内频率下的所有跨国相关性，在9个欧元区国家的校准中，典型重建误差仅为1.7%。 <div>
+<div> 远期利率曲线模型 多国债券市场 期限结构 微观时间尺度 相关性矩阵<br /><br />总结:本文将远期利率曲线模型扩展至多国政府债券市场。研究发现跨国收益率变化的相关性矩阵存在显著的期限不对称性。模型通过引入各国独特的“微观时间尺度”来解释这一现象，即各国对未来的感知时间不同。这些尺度的差异构建了曲线间的相互作用，并成功重现了不对称性。该模型能同时捕捉日间和日内频率下的所有跨国相关性，在9个欧元区国家的校准中，典型重建误差仅为1.7%。 <div>
 This article extends the forward rate curve model of Baaquie and Bouchaud (2004) and Le Coz and Bouchaud (2024) to the multi-country setting of government bond markets. Cross-country blocks of correlation matrices of realized yield changes are found to display significant asymmetry between maturities. In the framework of the proposed model, this amounts to give to each country an idiosyncratic time scale. Each time scale describes how the perceived time between future dates depends on the dates themselves. The differences between these time scales structure the interactions between curves and reproduce the characteristic asymmetry of cross-country correlation matrices. The proposed model captures the full set of cross-curve correlations simultaneously at both daily and intra-day frequencies. When calibrated on government bonds issued by nine countries of the euro-zone, the typical reconstruction error is 1.7%.
 
 arXiv categories: q-fin.ST
 ]]></content:encoded>
-<pubDate>Thu, 19 Nov 2026 17:27:41 +0000</pubDate>
 <pubDate>Thu, 19 Nov 2026 17:27:41 +0000</pubDate>
 </item>
 <item>
@@ -22,12 +72,11 @@ arXiv categories: q-fin.ST
 <link>https://arxiv.org/abs/2611.25860</link>
 <guid>https://arxiv.org/abs/2611.25860</guid>
 <content:encoded><![CDATA[
-<div> Nikkei-225, Ollivier-Ricci Curvature, Ricci Flow, ARCUS, Discrete Geometry<br><br>总结: 本文基于2020-2026年日经225数据，利用离散Ollivier-Ricci曲率分析其内在几何结构。初始图呈球面，经固定迭代Ricci流后曲率极化，切低曲率边分为184和42节点。ARCUS算法在特定参数下执行28次手术，最终形成29个终端集群，多为单一行业（如银行、钢铁），且集群内部相关性显著强于外部。 <div>
+<div> Nikkei-225, Ollivier-Ricci Curvature, Ricci Flow, ARCUS, Discrete Geometry<br /><br />总结: 本文基于2020-2026年日经225数据，利用离散Ollivier-Ricci曲率分析其内在几何结构。初始图呈球面，经固定迭代Ricci流后曲率极化，切低曲率边分为184和42节点。ARCUS算法在特定参数下执行28次手术，最终形成29个终端集群，多为单一行业（如银行、钢铁），且集群内部相关性显著强于外部。 <div>
 We study the intrinsic geometry of the Nikkei-225 through the discrete Ollivier-Ricci curvature (ORC) of its empirical correlation graph, using the graph Ricci flow and surgery methodology of arXiv:2510.15942. The 226-node correlation graph, built from daily returns between January 2020 and June 2026, is ORC-spherical: every edge has strictly positive curvature before any flow, close to the equal-weight value $κ\approx0.502$. Under a fixed 20-iteration Ricci flow the curvature distribution polarises into a high-curvature bulk and a low-curvature minority, and cutting the low-curvature edges splits the graph into components of 184 and 42 nodes. The recursive ARCUS procedure (Adaptive Ricci Curvature Unsupervised Surgery) stops the flow at each node once a curvature gap ratio $G$ exceeds $G_{\min}$ and the surgery set is stable. With $G_{\min}=10$ and a minimum cluster size of 15, ARCUS performs 28 surgeries over 13 levels and ends in 29 terminal clusters of 2-14 nodes. The stopping rule fires at every node, with $G$ between 10.0 and 92.4, and the top-level split reproduces the fixed-schedule 184/42 partition exactly. Eight small subgraphs stop with $G<15$, so the deeper levels are conditional on $G_{\min}$. Many terminal clusters are single industries by inspection, among them nine banks, five insurers, five general trading companies, three steelmakers and three shipping lines. Two delisted stocks without price data enter as zero-correlation placeholders; with them excluded, every terminal cluster is more strongly correlated internally than with the rest of the index.
 
 arXiv categories: q-fin.ST, cs.SI, physics.soc-ph
 ]]></content:encoded>
-<pubDate>Thu, 19 Nov 2026 10:10:48 +0000</pubDate>
 <pubDate>Thu, 19 Nov 2026 10:10:48 +0000</pubDate>
 </item>
 <item>
@@ -36,7 +85,7 @@ arXiv categories: q-fin.ST, cs.SI, physics.soc-ph
 <guid>https://arxiv.org/abs/2611.23723</guid>
 <content:encoded><![CDATA[
 <div> 股票价格, 视觉相似性, 收益预测, 机器学习, 套利限制
-<br><br>总结:
+<br /><br />总结:
 1. **核心发现**：视觉相似的股价走势能预测未来收益，仅用自然图像预训练的模型即可实现。
 2. **策略表现**：对齐表示后策略夏普比率翻倍，优于CNN，且集中在套利限制高的股票。
 3. **市场机制**：信号识别暂时性抛售压力，并伴随收益和订单失衡的回撤。
@@ -47,7 +96,6 @@ We study whether visually similar price histories predict similar future returns
 arXiv categories: q-fin.ST, q-fin.CP
 ]]></content:encoded>
 <pubDate>Wed, 18 Nov 2026 02:27:12 +0000</pubDate>
-<pubDate>Wed, 18 Nov 2026 02:27:12 +0000</pubDate>
 </item>
 <item>
 <title>Which Past Matters? Training History and Multi-Forecast Horizon in Equity Transformers</title>
@@ -55,7 +103,7 @@ arXiv categories: q-fin.ST, q-fin.CP
 <guid>https://arxiv.org/abs/2611.23126</guid>
 <content:encoded><![CDATA[
 <div> 日内权益预测, 历史选择, 预测时长, 训练量, Transformer模型
-<br><br>总结:
+<br /><br />总结:
 *   研究训练量与历史选择对5-120分钟日内权益预测的影响。
 *   配置12种模型，对比6/12/24个月训练量及不同采样策略。
 *   结果显示近期采样在5-15分钟、多近期采样在20-30分钟、均匀采样在60-120分钟表现最佳，增加训练量并不总是提升准确率。
@@ -66,7 +114,6 @@ More historical data can improve estimation while introducing relationships that
 arXiv categories: q-fin.ST, cs.LG, q-fin.CP
 ]]></content:encoded>
 <pubDate>Tue, 17 Nov 2026 17:44:41 +0000</pubDate>
-<pubDate>Tue, 17 Nov 2026 17:44:41 +0000</pubDate>
 </item>
 <item>
 <title>Covariate-Indexed Inclusion Probabilities on Unbalanced Panels</title>
@@ -74,12 +121,11 @@ arXiv categories: q-fin.ST, cs.LG, q-fin.CP
 <guid>https://arxiv.org/abs/2611.22730</guid>
 <content:encoded><![CDATA[
 <div> 概率估计, 依赖性, 凸模型, 一致性, 罕见事件
-<br><br>总结: 针对随时间变化的横截面和依赖性，本文提出两个非负凸模型，建立了其一致性、有限样本界限及极限分布。模型分别适用于中高概率和罕见事件，且两者差异估计了误设误差下界。在美股违约预测中，罕见事件模型优于普通及经典对数模型，增益主要源于秩角基函数。 <div>
+<br /><br />总结: 针对随时间变化的横截面和依赖性，本文提出两个非负凸模型，建立了其一致性、有限样本界限及极限分布。模型分别适用于中高概率和罕见事件，且两者差异估计了误设误差下界。在美股违约预测中，罕见事件模型优于普通及经典对数模型，增益主要源于秩角基函数。 <div>
 We estimate the probability that an item with given covariates belongs to a set when the cross-section changes over time and items and periods are dependent. We propose two convex models whose fitted probabilities are nonnegative by construction and remain valid whatever the dependence between items, for which we establish consistency, finite-sample bounds and limit distributions for serially dependent panels. One suits events of moderate or high probability, the other rare events, and half the disagreement between their fits estimates a lower bound on the misspecification error of the worse fit, without knowledge of the true probabilities. On monthly US stock failures, the rare-event model predicts better than the ordinary logit and the classical failure logit. With the eight classical predictors, most of the gain comes from basis functions of the rank angle of each predictor and summary.
 
 arXiv categories: math.ST, q-fin.ST
 ]]></content:encoded>
-<pubDate>Tue, 17 Nov 2026 13:02:42 +0000</pubDate>
 <pubDate>Tue, 17 Nov 2026 13:02:42 +0000</pubDate>
 </item>
 <item>
@@ -88,7 +134,7 @@ arXiv categories: math.ST, q-fin.ST
 <guid>https://arxiv.org/abs/2611.20363</guid>
 <content:encoded><![CDATA[
 <div> 主成分投资组合, 权益贝塔对冲, 方差缩减, EWMA-PC1, 市场基准
-<br><br>总结:
+<br /><br />总结:
 *   本文研究自适应主成分投资组合在权益贝塔对冲中的表现，对比标普500的市值加权（SPY）和等权加权（RSP）基准。
 *   研究基于波动率标准化回报的指数加权移动平均（EWMA）矩阵构建EWMA-PC1。
 *   结果显示，EWMA-PC1在所有配置下均实现比SPY更高的均值方差缩减和更低的残差相关性。
@@ -99,9 +145,7 @@ This study examines whether an adaptively estimated principal eigenportfolio imp
 arXiv categories: q-fin.ST
 ]]></content:encoded>
 <pubDate>Mon, 16 Nov 2026 00:43:49 +0000</pubDate>
-<pubDate>Mon, 16 Nov 2026 00:43:49 +0000</pubDate>
 </item>
-
 <item>
 <title>Improving Algorithmic Trading for BESS on Intraday Electricity Markets through Distributional Price Forecasts</title>
 <link>https://arxiv.org/abs/2611.17170</link>

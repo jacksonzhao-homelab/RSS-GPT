@@ -173,3 +173,18 @@ Summarized using glm-4.7-flash
 Append: [A Push Down the Mountain: Framing Effects and Internal State Interventions on Collusive Behavior in a Long-Horizon LLM Agent](https://arxiv.org/abs/2611.17515)
 append_entries: 8
 Finish: 2026-11-21 03:12:39.401364
+------------------------------------------------------
+Started: 2026-11-28 03:53:13.780356
+Existing_entries: 42
+Fetching from file://docs/arxiv-qfin-tr-raw.xml
+Token length: 1824
+Summarized using glm-4.7-flash
+Append: [Do Candlestick Charts Suffice? The Incremental Economic Value of Technical Indicators in Stock Return Prediction](https://arxiv.org/abs/2611.30584)
+Token length: 1707
+Summarized using glm-4.7-flash
+Append: [Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge](https://arxiv.org/abs/2611.29576)
+Token length: 1049
+Summarized using glm-4.7-flash
+Append: [Marked INAR model and the rough Hawkes--Heston limit](https://arxiv.org/abs/2611.29565)
+append_entries: 3
+Finish: 2026-11-28 03:57:38.423776

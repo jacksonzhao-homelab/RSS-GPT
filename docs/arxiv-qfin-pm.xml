@@ -5,13 +5,166 @@
 <link>https://arxiv.org/list/q-fin.PM/recent</link>
 
 <item>
+<title>Rank-size analysis of optimal portfolio weights with a reverse-engineering application</title>
+<link>https://arxiv.org/abs/2611.34171</link>
+<guid>https://arxiv.org/abs/2611.34171</guid>
+<content:encoded><![CDATA[
+<div> 秩-大小分析, 投资组合选择模型, 二阶随机占优, 随机森林, 最优投资组合权重
+<br><br>总结:
+1. 研究四种投资组合模型（GMV、最小CVaR、RP、MDP）的权重形状。
+2. 采用累积二阶$\varepsilon$-随机占优评估拟合优度。
+3. 利用随机森林分类器从权重结构识别生成模型。
+4. 结果表明秩-大小参数能有效区分风险分散策略与最小风险策略。 <div>
+This paper investigates the shape of optimal portfolio weights using rank-size analysis. We consider four portfolio selection models: Global Minimum-Variance (GMV), minimum-CVaR, Risk Parity (RP), and the Most Diversified Portfolio (MDP). For each model, we fit seven rank-size specifications to the sorted portfolio weights generated over rolling windows. To compare the fitted specifications, we combine standard goodness-of-fit measures with Cumulative Second-order $\varepsilon$-Stochastic Dominance, an $\varepsilon$-parameterized generalization of Second-order Stochastic Dominance that quantifies the extent to which the exact dominance conditions are satisfied or violated. Empirically applied to major equity indices, this approach provides a systematic criterion for identifying the optimal functional form across diverse market compositions. Furthermore, we address the inverse problem of identifying the generating model from the observed weight structure. We use the calibrated rank-size parameters as inputs to a Random Forest classifier, evaluated by a blocked cross-validation that accounts for the overlap between estimation windows. The parameters separate minimum-risk from risk-diversification strategies and identify the RP and MDP portfolios, whereas the GMV and minimum-CVaR portfolios are difficult to distinguish. These results indicate that rank-size parameters provide a compact and informative description of portfolio allocation geometries.
+
+arXiv categories: q-fin.PM
+]]></content:encoded>
+<pubDate>Wed, 25 Nov 2026 11:02:16 +0000</pubDate>
+<pubDate>Wed, 25 Nov 2026 11:02:16 +0000</pubDate>
+</item>
+<item>
+<title>Large-Scale Streaming Portfolio Optimization with Pauli Correlation Encoding</title>
+<link>https://arxiv.org/abs/2611.32769</link>
+<guid>https://arxiv.org/abs/2611.32769</guid>
+<content:encoded><![CDATA[
+<div> 量子计算, PCE算法, 投资组合构建, 流式部署, dPCE
+<br><br>总结:
+本文针对大规模组合选择难题，提出PCE和dPCE量子算法。研究从静态测试转向流式部署，证实两者均优于买入并持有策略，且PCE在大规模下资源消耗更低。市场下跌时PCE损失更小。文章还指出重新平衡频率、测量预算和交易成本对实际部署至关重要。 <div>
+Classical portfolio construction over large asset universes is a combinatorial selection problem that existing heuristics do not solve well at scale. Pauli Correlation Encoding (PCE) addresses this by representing the underlying clustering problem with far fewer qubits than one per asset, and a prior study showed it is competitive with classical methods on a single historical snapshot. This paper moves beyond that static test to a streaming deployment, in which the correlation structure and the portfolio are both re-estimated on a rolling basis, as a live rebalancing system would actually operate. We introduce two streaming variants -- PCE itself and a joint multi-cut variant, dPCE -- and evaluate both against a Buy & Hold baseline across window lengths, portfolio sizes up to several thousand assets, risk-aversion and transaction-cost settings, and measurement-shot budgets. Streaming PCE and dPCE consistently outperform the passive baseline, including during a market downturn where both lose money but PCE loses markedly less -- evidence that the method's value is not confined to rising markets. PCE also proves the more practical choice at scale, since dPCE's resource requirements and its sensitivity to rebalancing frequency both grow faster with portfolio size. We further report which operational choices -- rebalancing cadence, shot budget, and transaction-cost awareness -- matter most for a real deployment, and which matter less than commonly assumed.
+
+arXiv categories: quant-ph, cs.CE, q-fin.PM
+]]></content:encoded>
+<pubDate>Tue, 24 Nov 2026 15:05:47 +0000</pubDate>
+<pubDate>Tue, 24 Nov 2026 15:05:47 +0000</pubDate>
+</item>
+<item>
+<title>Semivariance and Semivolatility in Portfolio Selection: A Unified Framework for Downside-Risk Portfolio Models</title>
+<link>https://arxiv.org/abs/2611.32638</link>
+<guid>https://arxiv.org/abs/2611.32638</guid>
+<content:encoded><![CDATA[
+<div> 下行风险, 半方差, 投资组合选择, 风险平价, 凸优化
+<br><br>总结: 本文研究下行风险在投资组合选择中的应用，指出半方差与半波动性结果相同。按风险度量的正齐次性对模型分类，并定义了长期投资组合下行风险的非退化条件。在此条件下，风险平价、最分散化和索提诺比率问题良好定义，且风险平价和索提诺比率变为凸问题。文章还分析了低于均值的半波动性可加性，并在道琼斯和纳斯达克-100指数上回测了17种长期策略。 <div>
+In this paper, we study downside risk in portfolio selection beyond minimum-risk models, where semivariance and its square root, semivolatility, yield the same portfolio. Downside-risk models are often presented as direct extensions of their variance-based counterparts, although different classes of portfolio problems require different properties of the risk measure. We classify these models by the degree of positive homogeneity of the risk measure in the weights: degree one makes risk contributions add up to the portfolio risk and keeps diversification and reward-to-risk ratios scale invariant. For three thresholds, the portfolio mean, zero and a market-index return, we state a non-degeneracy condition on long-only downside risk under which the risk-parity, most-diversified and Sortino-ratio problems are well posed. Under this condition, the two ratio problems reduce to convex programs, and the differentiability of semivolatility ensures that the risk-budgeting formulation attains the prescribed budgets. We also characterize when below-mean semivolatility is additive. Finally, we provide an out-of-sample analysis on two real-world datasets of total returns, the current constituents of the Dow Jones and Nasdaq-100 indexes. We compare seventeen long-only strategies, covering the minimum-risk, reward-to-risk, risk-parity and most-diversified families, in a rolling-window backtest, and test the differences within each family by block-bootstrap inference.
+
+arXiv categories: q-fin.PM
+]]></content:encoded>
+<pubDate>Tue, 24 Nov 2026 14:00:14 +0000</pubDate>
+<pubDate>Tue, 24 Nov 2026 14:00:14 +0000</pubDate>
+</item>
+<item>
+<title>Cleaning correlation matrices with external information: the Maximum Variance estimator</title>
+<link>https://arxiv.org/abs/2611.30843</link>
+<guid>https://arxiv.org/abs/2611.30843</guid>
+<content:encoded><![CDATA[
+<div> MaxVar估计器, 特征向量修正, 最大方差组合, 风险平价, 正定矩阵<br><br>总结:文章提出利用资产分组信息修正特征向量的MaxVar估计器，解决了旋转不变估计器保留噪声特征向量的问题。该方法将主特征向量限制为组内最大方差组合，并归一化剩余谱，是参数更少的因子模型且始终正定。模拟显示其与参考矩阵距离显著更近，实证中风险平价策略的夏普比率在1993-2018年间达1.28，优于其他方法。 <div>
+Rotationally invariant estimators clean the eigenvalues of an empirical correlation matrix but keep its noisy eigenvectors. We study an estimator that corrects the eigenvectors by using external information, namely a partition of the assets into groups such as asset classes or regions. The Maximum Variance (MaxVar) estimator restricts the leading eigenvectors to linear combinations of the maximum-variance portfolios of the groups and replaces the rest of the spectrum by a single eigenvalue. It is a factor model with about n parameters instead of n2/2, and it is positive de nite even when the number of observations is smaller than the number of assets n. We apply it to the correlation matrix of 47 futures on stock indices, bonds and currencies, with the three asset classes as groups. In an illustrative Monte Carlo test, in which the reference matrix has the structure assumed by the estimator, the distance to the reference is reduced by one third with respect to the empirical matrix, against less than 10% for the rotationally invariant estimator. The decisive test is the performance of a portfolio on real data: over 1993-2018, the Sharpe ratio of the risk parity portfolio, which involves the inverse of the matrix, is 1.28 with the MaxVar estimator, 1.24 with the rotationally invariant estimator and 1.17 with the empirical matrix, and the advantage increases when the estimation window is shortened.
+
+arXiv categories: q-fin.PM
+]]></content:encoded>
+<pubDate>Mon, 23 Nov 2026 15:27:00 +0000</pubDate>
+<pubDate>Mon, 23 Nov 2026 15:27:00 +0000</pubDate>
+</item>
+<item>
+<title>Do Candlestick Charts Suffice? The Incremental Economic Value of Technical Indicators in Stock Return Prediction</title>
+<link>https://arxiv.org/abs/2611.30584</link>
+<guid>https://arxiv.org/abs/2611.30584</guid>
+<content:encoded><![CDATA[
+<div> 关键词：深度学习，技术分析，中国A股，技术指标，独立价值<br><br>总结:
+1. **研究背景**：探讨深度学习下手动构建技术指标及交易量的独立与增量经济价值。
+2. **数据与模型**：利用2013-2025年中国A股数据，将OHLC、交易量及七类指标编码为图像，通过2D CNN、LSTM等模型进行预测。
+3. **独立价值**：单独使用OHLC或指标组均能产生显著正收益和阿尔法，其中OHLC在非线性模型中表现最佳。
+4. **增量价值**：将技术指标加入OHLC图表并未系统提升模型表现。
+5. **主要结论**：提供了中国A股市场技术指标独立及增量价值的首次大规模实证证据。 <div>
+Although technical analysis remains widely used in practice, the need for manually constructed indicators is increasingly questioned as deep learning models can extract features directly from OHLC price data. This paper examines the standalone economic value of trading volume and manually constructed technical-indicator groups and whether adding these groups to OHLC candlestick charts provides incremental economic value. Using daily data for 1,707 Chinese A-share stocks from 2013 to 2025, we construct approximately 3.36 million stock-window samples and encode them as multi-channel images containing candlestick charts, trading volume, and seven widely used manually constructed technical indicators. The primary analysis uses a 2D CNN on these images; complementary tests apply a logistic regression, a 1D CNN, and an LSTM to numerical representations of the same samples. Out-of-sample performance from 2021 to 2025 is evaluated using decile portfolios, Sharpe ratios, Fama--French alphas, and formal pairwise tests. Our empirical results yield two central findings. First, specifications based separately on OHLC, trading volume, and each technical-indicator group produce significantly positive high-minus-low returns and factor-adjusted alphas, together with economically meaningful Sharpe ratios; the OHLC-only specifications generally perform best under the nonlinear models. Second, adding these technical-indicator groups to OHLC does not systematically improve any of these performance measures in our setting. Together, these results provide the first large-scale evidence from the Chinese A-share market on the standalone and incremental economic value of these technical-indicator groups across multiple representations and model architectures.
+
+arXiv categories: econ.GN, cs.CE, cs.LG, q-fin.PM, q-fin.TR
+]]></content:encoded>
+<pubDate>Mon, 23 Nov 2026 12:26:04 +0000</pubDate>
+<pubDate>Mon, 23 Nov 2026 12:26:04 +0000</pubDate>
+</item>
+<item>
+<title>Gated Payoff-Weighted Net Profit Maximization For Online Portfolio Selection With Transaction Costs</title>
+<link>https://arxiv.org/abs/2611.29552</link>
+<guid>https://arxiv.org/abs/2611.29552</guid>
+<content:encoded><![CDATA[
+<div> 在线投资组合选择, AOLMA, 网络门控, 交易成本, 几何均值
+
+<br><br>总结:
+本文针对在线投资组合选择中的AOLNPM策略进行研究。
+1. 发现AOLMA预测模型存在高估实际收益的问题。
+2. 提出一种“门”机制，通过比较预测似然度与中性预测，动态调整预测强度作为资产特定的成本阈值。
+3. 结合加权组合与财富衰减因子，无需学习率。
+4. 实验表明，在九个数据集上，该方法财富是AOLNPM的5.9倍，且优于AOLNPM。 <div>
+In this paper, we study online portfolio selection (OLPS) problems. The net profit maximization (NPM) acting upon Adaptive Online Moving Average (AOLMA), namely the AOLNPM strategy in portfolio selection, trades when forecast gain exceeds the transaction cost. In essence, this method relies heavily on calibrated forecasts. Indeed, we show that AOLMA forecasts overstate the realized relative returns. We therefore design a gate that adjusts how strongly an AOLMA forecast is used; for each asset, it learns the recent mixture proportion assigned to AOLMA from predictive likelihoods against a neutral forecast (no change). The proportion therefore estimates the extent to which the forecast is realized. We then feed the resulting forecast into the NPM portfolio rule, where the gate acts as an asset-specific cost threshold. A payoff-weighted fund combines gated NPM experts with fixed decay factors in proportion to their wealth and needs no learning rate. On nine datasets with a transaction cost rate of 0.1%, our method produces 5.9 times the wealth of AOLNPM in geometric mean and sits above AOLNPM on every dataset, with its preponderance growing with the cost rate.
+
+arXiv categories: q-fin.PM, q-fin.CP, stat.ML
+]]></content:encoded>
+<pubDate>Sun, 22 Nov 2026 15:30:01 +0000</pubDate>
+<pubDate>Sun, 22 Nov 2026 15:30:01 +0000</pubDate>
+</item>
+<item>
+<title>Nonlinear Shrinkage for Higher Moments Estimation in Large Portfolios</title>
+<link>https://arxiv.org/abs/2611.27274</link>
+<guid>https://arxiv.org/abs/2611.27274</guid>
+<content:encoded><![CDATA[
+<div> 张量分解 投资组合风险 高阶矩 协方差张量 过滤方法
+<br><br>总结: 投资组合风险不仅包含方差，还涉及高阶共依赖性（如协偏度、协峰度），但样本估计在高维下极不准确。文章提出基于张量分解的过滤方法，结合交叉验证与平均Oracle技术，对协方差和协峰度张量进行清洗。在罗素1000数据测试中，该方法显著降低了估计误差。这有助于更精准地预测投资组合的波动率和峰度，从而提升风险控制效果。 <div>
+Portfolio risk is not limited to the variance of returns. The moments of portfolio returns depend directly on the covariance matrix and higher-order co-dependences (coskewness, cokurtosis, etc.). In practice, however, these objects are extremely noisy, especially for large portfolios. Here we introduce filtering methods based on tensor decompositions that extend cross-validated covariance cleaning and the Average Oracle methodology to even-order co-moment tensors. Using returns on historical Russell 1000 constituents, we find that the proposed filters improve out-of-sample estimation accuracy relative to sample estimators, both for correlation and cokurtosis tensors, as measured by relative squared Frobenius errors. These improvements translate into lower relative errors on portfolio volatility and kurtosis, and into lower out-of-sample volatility and kurtosis when the portfolio objective penalizes both variance and the fourth moment.
+
+arXiv categories: q-fin.PM, q-fin.RM, q-fin.ST
+]]></content:encoded>
+<pubDate>Fri, 20 Nov 2026 08:15:49 +0000</pubDate>
+<pubDate>Fri, 20 Nov 2026 08:15:49 +0000</pubDate>
+</item>
+<item>
+<title>Trust and Lottery-Related Anomalies</title>
+<link>https://arxiv.org/abs/2611.27020</link>
+<guid>https://arxiv.org/abs/2611.27020</guid>
+<content:encoded><![CDATA[
+<div> 社会信任 彩票型股票 MAX效应 错误定价 社会资本
+
+<br><br>总结:
+1. 文章研究社会信任如何影响彩票型股票定价，认为高信任减少投资者对乐观信息的怀疑。
+2. 基于美国1996-2018年8,875家公司样本，发现MAX效应在信任度高的地区集中。
+3. 这种调节作用在低教育或收入地区更强，表明社会资本在信息有限时更重要。
+4. 结果证实社会信任是彩票股定价的新决定因素，社会资本放大了信念驱动的错误定价。 <div>
+We examine whether social trust shapes the pricing of lottery-like stocks by influencing investors' beliefs regarding optimistic information associated with extreme future payoffs. We argue that higher social trust reduces investors' skepticism toward optimistic information associated with extreme future payoffs, increasing demand for lottery-type stocks and leading to overpricing and lower subsequent returns. Using a sample of 8,875 firms across 49 US states over the period 1996-2018 and MAX as a proxy for lottery-like characteristics, we show that the MAX effect is concentrated in regions with relatively high trust and is weak or absent in regions with relatively low trust. We further find that this trust conditioning is stronger in regions with lower education or income levels, consistent with social trust playing a relatively more important role when investors have more limited access to private information. The results are robust to alternative lottery proxies and a range of robustness checks. Our findings identify social trust as a novel determinant of the pricing of lottery-like stocks and provide evidence that social capital may amplify belief-driven mispricing in assets with highly skewed payoffs.
+
+arXiv categories: q-fin.PR, econ.GN, q-fin.GN, q-fin.PM
+]]></content:encoded>
+<pubDate>Fri, 20 Nov 2026 02:49:54 +0000</pubDate>
+<pubDate>Fri, 20 Nov 2026 02:49:54 +0000</pubDate>
+</item>
+<item>
+<title>Are Calibrated Decision Models Calibrated on Markets? Geolocated News, Markov Switching and a System One Model for Nasdaq-100 Allocation</title>
+<link>https://arxiv.org/abs/2611.26716</link>
+<guid>https://arxiv.org/abs/2611.26716</guid>
+<content:encoded><![CDATA[
+<div> 投资组合配置、马尔可夫转换模型、Jev模型、基准率、校准
+
+<br><br>总结:
+1. 研究对比了马尔可夫转换模型、Jev模型及其组合对纳斯达克-100未来四周走势的预测能力。
+2. 所有模型在预测方向上均未优于历史基准率。
+3. Jev模型存在校准偏差，平均高估下跌概率（预测48% vs 实际38%）。
+4. 通过引入基准率修正Jev，显著提升了预测校准度，并将投资组合年化收益率从3.1%提高到14.5%。
+5. 马尔可夫模型在预测大额下跌（>10%）方面表现最佳（AUC 0.81）。
+6. 结论是决策模型概率必须锚定基准率后再用于仓位管理。 <div>
+Portfolio allocation is driven by probabilities of losses, not only by forecasts of the direction (up/down) of the market. A decision model such as Jev returns a probability for a yes/no question and has been reported to be well calibrated on a set of benchmarks. However, the model's calibration against realised market outcomes has not been tested. In this study, every Friday we ask whether the Nasdaq-100 will close lower four weeks later and compare a two-regime Markov-switching model estimated on data from 1990 to 2026, Jev reading weekly headlines and geolocated news features computed with spatial queries in PostGIS, and their combination. A knowledge probe shows that Jev knows events up to late 2024, so we evaluate it on 88 weeks from January 2025 onwards. None of the models predicts the direction better than the historical base rate. A key finding is that raw Jev overestimates the probability of a decline: its mean forecast is 0.48 against an observed frequency of 0.38, and its ECE is 0.10. A prior shift to the historical base rate, which uses no outcomes from the test period, lowers the ECE to 0.015. In contrast, Platt scaling, isotonic regression and the combination with the Markov model all make the forecasts worse. In a half-Kelly allocation, the raw Jev strategy returns 3.1% per year, whereas after the prior shift it returns 14.5%; a simple buy-and-hold strategy in QQQ returns 15.3% per year. The Markov model forecasts large declines (more than 10%) well, with an AUC of 0.81, and its strategy has the highest Sharpe ratio over 1999-2026. Asked about such a large decline (base rate 4%), raw Jev forecasts 16-24% on average, and the same prior shift removes this offset. The practical lesson is that decision-model probabilities must be anchored to the base rate of the market event before they are used to size positions.
+
+arXiv categories: q-fin.ST, q-fin.PM
+]]></content:encoded>
+<pubDate>Thu, 19 Nov 2026 19:15:23 +0000</pubDate>
+<pubDate>Thu, 19 Nov 2026 19:15:23 +0000</pubDate>
+</item>
+
+<item>
 <title>Revisiting Equity-Bond Diversification under Tail Risk and Structural Market Change: Evidence from Global ETFs and Model-Implied Option Prices</title>
 <link>https://arxiv.org/abs/2611.21897</link>
 <guid>https://arxiv.org/abs/2611.21897</guid>
 <content:encoded><![CDATA[
 <div> ETF、CVaR、风险优化、GARCH、风险调整收益
 
-<br><br>总结:
+<br /><br />总结:
 1. **研究范围**：分析了2020-2024年间美加澳三国30个ETF，对比了最小方差、CVaR及等权重策略。
 2. **风险控制**：优化组合显著降低了VaR和CVaR，长空策略在下行风险控制上表现更优。
 3. **基准表现**：尽管风险较高，等权重基准却实现了最高的Sharpe、Sortino及Rachev比率。
@@ -22,7 +175,6 @@ This study examines thirty equity--bond and multi-asset exchange-traded funds (E
 arXiv categories: q-fin.PM
 ]]></content:encoded>
 <pubDate>Mon, 16 Nov 2026 21:09:18 +0000</pubDate>
-<pubDate>Mon, 16 Nov 2026 21:09:18 +0000</pubDate>
 </item>
 <item>
 <title>A Second Order Transport Scheme for Dynamic Portfolio Subspaces under a Varying Risk Metric</title>
@@ -31,7 +183,7 @@ arXiv categories: q-fin.PM
 <content:encoded><![CDATA[
 <div> 移动子空间, 风险度量, 普罗克汝斯忒斯分析, 几何平均对齐, 误差分析
 
-<br><br>总结:
+<br /><br />总结:
 1. 研究分析了在变动风险度量下，投资组合敞口在移动子空间间的传输。
 2. 识别出风险加权普罗克汝斯忒斯分析中的主要误差，该误差耦合了度量变形与协变运动，导致全局精度降为一阶。
 3. 通过几何平均对齐和对称普罗克汝斯忒斯构造抵消了该误差，实现了二阶全局精度。
@@ -42,7 +194,6 @@ We analyze the transport of portfolio exposures between moving subspaces under a
 arXiv categories: q-fin.PM
 ]]></content:encoded>
 <pubDate>Mon, 16 Nov 2026 11:21:06 +0000</pubDate>
-<pubDate>Mon, 16 Nov 2026 11:21:06 +0000</pubDate>
 </item>
 <item>
 <title>Dynamic Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization for Multi-Asset Portfolios</title>
@@ -50,16 +201,14 @@ arXiv categories: q-fin.PM
 <guid>https://arxiv.org/abs/2611.19903</guid>
 <content:encoded><![CDATA[
 <div> ST-GAT-NCO, 图注意力网络, 嵌套聚类优化, 下行风险, 多资产组合
-<br><br>总结:
+<br /><br />总结:
 本文提出ST-GAT-NCO框架，利用因果扩张卷积提取时序动量，结合多头图注意力网络学习动态拓扑下的空间表示，以解决静态聚类无法捕捉下行风险传染的问题。基于73个月（2020-2026）的全球13类资产测试，该策略在扣除成本后年化收益达5.32%，超额夏普0.30，最大回撤仅-13.07%。相比传统方法，其表现显著优异，且在COVID、紧缩及通缩期间均能实现资本保增值。 <div>
 Nested Clustered Optimization (NCO) insulates asset allocation from Markowitz covariance ill-conditioning. However, classical tree clustering relies on static pairwise Pearson correlation, failing to capture time-varying, asymmetric downside risk contagion across multi-asset markets. We propose a unified deep graph machine learning architecture: Dynamic Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization (ST-GAT-NCO) for multi-asset tactical allocation. The framework extracts temporal momentum and downside risk dynamics via causal dilated 1D-convolutions, then deploys a multi-head Graph Attention Network (GAT) over dynamic market topologies to learn latent spatial node representations. These learned embeddings define an angular metric distance space that guides two-stage downside NCO optimization under institutional constraints and turnover smoothing. Evaluated over a 73-month non-anticipative walk-forward out-of-sample window (January 2020 to January 2026) across 13 global asset classes net of 10 bps transaction costs, ST-GAT-NCO achieves a 5.32% CAGR and 37.06% cumulative net return, delivering an excess Sharpe ratio of 0.30 and a Sortino ratio of 0.48. This substantially outperforms classical Minimum Variance (3.68% CAGR, 0.08 Sharpe), Hierarchical Risk Parity (2.65% CAGR), and Plain Symmetric NCO (4.11% CAGR, 0.15 Sharpe), while restricting maximum drawdown to -13.07% (versus -19.44% for Equal-Weight and -16.36% for Downside NCO) under a controlled one-way turnover of 15.31%/month. Regime analysis confirms active capital preservation across the 2020 COVID-19 crash, 2022 monetary tightening, and 2023-2026 disinflation rallies.
 
 arXiv categories: q-fin.PM, cs.LG
 ]]></content:encoded>
 <pubDate>Sun, 15 Nov 2026 09:31:57 +0000</pubDate>
-<pubDate>Sun, 15 Nov 2026 09:31:57 +0000</pubDate>
 </item>
-
 <item>
 <title>Dynamic Scenario-Based Portfolio Optimization for Multi-Asset ETFs</title>
 <link>https://arxiv.org/abs/2611.16540</link>

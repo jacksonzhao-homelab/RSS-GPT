@@ -213,3 +213,19 @@ Summarized using glm-4.7-flash
 Append: [EWMA Principal Eigenportfolios of Equity Returns: Market Representation and Beta-Hedging Performance](https://arxiv.org/abs/2611.20363)
 append_entries: 6
 Finish: 2026-11-21 03:02:36.310713
+------------------------------------------------------
+Started: 2026-11-28 03:42:47.996459
+Existing_entries: 49
+Fetching from file://docs/arxiv-qfin-st-raw.xml
+Token length: 1348
+Summarized using glm-4.7-flash
+Append: [Graph-Informed Deep Factor Model for Statistical Arbitrage](https://arxiv.org/abs/2611.34209)
+Filter: [Modeling Joint Tail Risk and Dependence for Cryptocurrencies via a Copula-Based Semiparametric Framework](https://arxiv.org/abs/2611.28524)
+Token length: 996
+Summarized using glm-4.7-flash
+Append: [Nonlinear Shrinkage for Higher Moments Estimation in Large Portfolios](https://arxiv.org/abs/2611.27274)
+Token length: 1894
+Summarized using glm-4.7-flash
+Append: [Are Calibrated Decision Models Calibrated on Markets? Geolocated News, Markov Switching and a System One Model for Nasdaq-100 Allocation](https://arxiv.org/abs/2611.26716)
+append_entries: 3
+Finish: 2026-11-28 03:43:57.338959

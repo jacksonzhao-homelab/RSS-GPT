@@ -159,3 +159,36 @@ Summarized using glm-4.7-flash
 Append: [Dynamic Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization for Multi-Asset Portfolios](https://arxiv.org/abs/2611.19903)
 append_entries: 3
 Finish: 2026-11-21 03:03:57.085465
+------------------------------------------------------
+Started: 2026-11-28 03:43:57.352881
+Existing_entries: 31
+Fetching from file://docs/arxiv-qfin-pm-raw.xml
+Token length: 1497
+Summarized using glm-4.7-flash
+Append: [Rank-size analysis of optimal portfolio weights with a reverse-engineering application](https://arxiv.org/abs/2611.34171)
+Token length: 1521
+Summarized using glm-4.7-flash
+Append: [Large-Scale Streaming Portfolio Optimization with Pauli Correlation Encoding](https://arxiv.org/abs/2611.32769)
+Token length: 1503
+Summarized using glm-4.7-flash
+Append: [Semivariance and Semivolatility in Portfolio Selection: A Unified Framework for Downside-Risk Portfolio Models](https://arxiv.org/abs/2611.32638)
+Token length: 1446
+Summarized using glm-4.7-flash
+Append: [Cleaning correlation matrices with external information: the Maximum Variance estimator](https://arxiv.org/abs/2611.30843)
+Token length: 1824
+Summarized using glm-4.7-flash
+Append: [Do Candlestick Charts Suffice? The Incremental Economic Value of Technical Indicators in Stock Return Prediction](https://arxiv.org/abs/2611.30584)
+Token length: 1222
+Summarized using glm-4.7-flash
+Append: [Gated Payoff-Weighted Net Profit Maximization For Online Portfolio Selection With Transaction Costs](https://arxiv.org/abs/2611.29552)
+Token length: 996
+Summarized using glm-4.7-flash
+Append: [Nonlinear Shrinkage for Higher Moments Estimation in Large Portfolios](https://arxiv.org/abs/2611.27274)
+Token length: 1282
+Summarized using glm-4.7-flash
+Append: [Trust and Lottery-Related Anomalies](https://arxiv.org/abs/2611.27020)
+Token length: 1894
+Summarized using glm-4.7-flash
+Append: [Are Calibrated Decision Models Calibrated on Markets? Geolocated News, Markov Switching and a System One Model for Nasdaq-100 Allocation](https://arxiv.org/abs/2611.26716)
+append_entries: 9
+Finish: 2026-11-28 03:51:15.016723
