@@ -229,3 +229,56 @@ Summarized using glm-4.7-flash
 Append: [Are Calibrated Decision Models Calibrated on Markets? Geolocated News, Markov Switching and a System One Model for Nasdaq-100 Allocation](https://arxiv.org/abs/2611.26716)
 append_entries: 3
 Finish: 2026-11-28 03:43:57.338959
+------------------------------------------------------
+Started: 2026-12-05 03:20:44.540095
+Existing_entries: 52
+Fetching from file://docs/arxiv-qfin-st-raw.xml
+Token length: 1702
+Summarized using glm-4.7-flash
+Append: [Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100](https://arxiv.org/abs/2612.04972)
+Token length: 1191
+Summarized using glm-4.7-flash
+Append: [Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts](https://arxiv.org/abs/2612.04031)
+Filter: [From Forecast Error to Trading Outcomes: A Chronological Decision-Layer Evaluation of Frozen Models in Hourly Bitcoin](https://arxiv.org/abs/2612.03609)
+Token length: 1888
+Summarized using glm-4.7-flash
+Append: [Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization](https://arxiv.org/abs/2612.02996)
+Filter: [Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test](https://arxiv.org/abs/2612.02319)
+Token length: 1602
+Summarized using glm-4.7-flash
+Append: [Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration](https://arxiv.org/abs/2612.02302)
+Token length: 1958
+Summarized using glm-4.7-flash
+Append: [Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?](https://arxiv.org/abs/2612.02021)
+Token length: 1789
+Summarized using glm-4.7-flash
+Append: [Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry](https://arxiv.org/abs/2612.01061)
+Token length: 1407
+Summarized using glm-4.7-flash
+Append: [Volatility of volatility and leverage under infinite-variation jumps: a square-root law](https://arxiv.org/abs/2612.00542)
+Token length: 1544
+Summarized using glm-4.7-flash
+Append: [Two Faces of Financial Chaos](https://arxiv.org/abs/2611.41833)
+Token length: 1155
+Summarized using glm-4.7-flash
+Append: [NoLBERT Calls It: What Managers Will Say, and When the Market Knows It](https://arxiv.org/abs/2611.41813)
+Token length: 1370
+Summarized using glm-4.7-flash
+Append: [Random Basket Quotes: Minimax Distributional Recovery and Price Estimation](https://arxiv.org/abs/2611.41688)
+Token length: 1741
+Summarized using glm-4.7-flash
+Append: [Portfolio Optimisation with Causal Networks](https://arxiv.org/abs/2611.39911)
+Token length: 1635
+Summarized using glm-4.7-flash
+Append: [Earnings Price Discovery Outside Regular Hours: Evidence from S&P 1500 Releases, 2016-2026](https://arxiv.org/abs/2611.39750)
+Append: [When Does Learning Improve Correlation Mixtures for Value-at-Risk and Expected Shortfall?](https://arxiv.org/abs/2611.39301)
+Append: [QuantCortex: Auditing Financial ML Backtests with Evaluation Contracts and Executable Checks](https://arxiv.org/abs/2611.39297)
+Append: [Constructing Multiscale Pattern Dictionaries for Financial Time Series with a Regularized Procrustes -- DTW Divergence](https://arxiv.org/abs/2611.39245)
+Append: [FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification](https://arxiv.org/abs/2611.39172)
+Append: [High-Frequency Financial Data for Public Randomness](https://arxiv.org/abs/2611.38999)
+Append: [Conditional Extreme Market Risk Forecasting from Intraday Return Curves](https://arxiv.org/abs/2611.38974)
+Append: [Consumption and Wealth Tails in Heterogeneous-Agent Models: The Pareto Trap](https://arxiv.org/abs/2611.38845)
+Append: [Estimation History and Retransformation in Machine-Learning Range-Variance Forecasting](https://arxiv.org/abs/2611.38494)
+Append: [Model Order Selection for Overparameterized Hidden Markov Models](https://arxiv.org/abs/2611.38469)
+append_entries: 21
+Finish: 2026-12-05 03:25:26.020295

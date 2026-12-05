@@ -5,16 +5,230 @@
 <link>https://arxiv.org/list/q-fin.TR/recent</link>
 
 <item>
+<title>The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets</title>
+<link>https://arxiv.org/abs/2612.05866</link>
+<guid>https://arxiv.org/abs/2612.05866</guid>
+<content:encoded><![CDATA[
+<div> 基础大语言模型, 数字资产市场, 算法拥挤, 闪崩, 系统脆弱性<br><br>总结:1. 研究利用GPT-4发布作为外生冲击，通过三重差分设计分析基础大模型在24/7数字资产市场的影响。2. LLMs虽提升价格发现效率，却导致闪崩尾部风险激增48.30%。3. 机器学习分析揭示，非线性跨资产算法拥挤度是风险激增的主要中介。4. AI同步增加了市场传染风险和跨资产崩溃范围。5. 基于拥挤度信号的做市商策略可有效缓解闪崩损失。 <div>
+Institutional traders increasingly deploy foundation large language models (LLMs) to parse real-time news and execute low-latency algorithmic strategies, yet shared model architectures risk synchronizing order flows across the market. Exploiting the public launch of GPT4 as an exogenous shock in a 24/7 digital asset market free of trading halts, we employ a triple-difference (DDD) design across 20 major digital assets, comparing news-intensive to news-sparse digital assets during acute information arrivals. We uncover a fundamental efficiency-fragility trade-off: while foundation LLMs compress effective bid-ask spreads and accelerate intraday price discovery during news shocks, they simultaneously trigger a 48.30% surge in intraday flash crash tail risk. Using explainable machine learning, including Extreme Gradient Boosting (XGBoost) and Shapley Additive Explanations (SHAP), along with non-parametric bootstrap mediation, we show that non-linear cross-asset algorithmic crowding mediates 47.22% of the tail-risk amplification, whereas granular order splitting acts as a benign liquidity-provision mechanism. At the systemic level, unsupervised regime-switching and network structure analyses reveal that AI-driven synchronization increases latent contagion-regime occupancy, intensifies cross-group return co-movement, and expands multi-asset co-crash breadth by 54.57%. These findings remain robust to macroeconomic confounders, placebo falsifications, and alternative microstructure specifications. Finally, a friction-adjusted out-of-sample backtest demonstrates that conditioning market-making exposure on real-time crowding signals substantially mitigates flash-crash drawdowns. Overall, model homogeneity in AI trading acts as a novel channel of endogenous systemic fragility, underscoring the need for crowding-aware risk controls.
+
+arXiv categories: stat.AP, q-fin.TR
+]]></content:encoded>
+<pubDate>Thu, 03 Dec 2026 15:04:17 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 15:04:17 +0000</pubDate>
+</item>
+<item>
+<title>Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test</title>
+<link>https://arxiv.org/abs/2612.02319</link>
+<guid>https://arxiv.org/abs/2612.02319</guid>
+<content:encoded><![CDATA[
+<div> Bitcoin ETF Options flow Weekend crypto Prediction Hypothesis generation<br><br>总结:研究测试了ETF期权交易量是否预测周末加密货币走势。首先直接预测测试显示无显著相关性，准确率仅50%。其次，滚动窗口分析发现大部分信号反直觉且主要是趋势而非预测。仅发现一个异常：20天ETHETF组合看涨率与两周后ETH回报呈负相关且稳健，但未通过多重检验校正。最终，研究将其作为假设生成，冻结规则等待两年验证。模拟显示在零假设下通过概率低于2%。 <div>
+Spot bitcoin and ether ETFs trade options during US market hours, while the coins they hold trade all weekend. Does Friday's options flow in these ETFs predict the weekend crypto move? We test this with the printed flow that retail traders see: notable prints recorded by a commercial flow provider on IBIT, ETHA, FBTC, GBTC, ARKB and BITO, labelled bullish or bearish by the usual aggressor and type rules. A pre-specified grid of 12 Friday signals against seven weekend targets, on 60 weekends from July 2025 to September 2026, finds nothing: the lowest p-value among 84 cells is 0.011 against a Bonferroni bar of 0.0006, the flow's direction call is right 50% of the time at 48 hours, and the lowest raw p-values belong to two naive baselines. Sixty weekends can only detect a rank correlation above about 0.43, so this rules out a large effect, not a moderate one. A second grid, written after the first was read, pools flow over 1 to 20 days and looks up to two weeks ahead. The sign is contrarian almost everywhere, but most of the apparent strength is a regime: the 20-day call share trends strongly over the sample, and its predictive correlation shrinks from -0.26 to about -0.11 once both series are detrended. One cell stands out: 20-day basket bull share against the two-week ETH return (Spearman -0.42, -0.41 detrended, present in both halves). It does not clear the grid's bar (Bonferroni-adjusted p about 0.3), though robust to overlapping two-week returns (Hansen-Hodrick t = -3.3; -0.46 and -0.37 on two non-overlapping halves). Found in-sample, on one asset, with no known mechanism, it is hypothesis generation. We froze it as a rule with fixed acceptance criteria, judged once after 25 resolved non-overlapping Friday calls from 9 October 2026. That takes about two years. By simulation the criteria pass a null signal in under 2% of paths and a signal half the in-sample size in about a third.
+
+arXiv categories: q-fin.TR, q-fin.ST
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 17:52:04 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 17:52:04 +0000</pubDate>
+</item>
+<item>
+<title>Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration</title>
+<link>https://arxiv.org/abs/2612.02302</link>
+<guid>https://arxiv.org/abs/2612.02302</guid>
+<content:encoded><![CDATA[
+<div> 技术分析, 回归通道, 策略失效, 回测验证, 预注册
+<br><br>总结: 本文对零售图表平台的流行脚本及多种策略进行了大规模预注册回测。研究测试了教科书振荡器、波动率挤压、锚定通道、232个单条件规则及HMM系统。结果显示几乎所有策略均不支持，仅有“回归通道下轨买入”通过发现阶段但验证期亏损22个基点。在验证中，所有绘制构造均劣于单纯做多，斐波那契回撤、波动率挤压及通道突破均未发现有效信号。规则网格中的通过者亦属特定窗口的偶然产物。 <div>
+The most popular technical-analysis scripts on retail charting platforms are not textbook indicators but drawn constructs: Fibonacci retracements, regression channels, moving-average ribbons, recency-weighted support levels and pivot-anchored channels. Testing each script would test its author. We instead extract the small number of falsifiable premises the scripts share and test each one, at its conventional parameters, with one frozen rule and no parameter search. We add eight textbook oscillator claims, the volatility-squeeze premise, five pivot-anchored channel claims at a published script's defaults, a 232-cell grid of single-condition daily rules, and a hidden-Markov-model (HMM) regime trading system. Every test was pre-registered, run through one open-source engine with a fixed battery of nine gates, judged on a session-weighted portfolio mean, and compared with simply being long. Nothing is supported. One premise, a rising regression channel bought at its lower band, passed all nine discovery gates and then lost 22 bps per session in validation. In validation every drawn-construct premise did worse than being long, the 0.618 Fibonacci decile was beaten by both of its neighbours in both windows, the squeeze preceded moves half the size of an ordinary session, and channel breakouts reverted on both sides at once. All four discovery passers in the rule grid were one feature in both directions, an artifact of a window in which being invested paid. We report every rule, and we explain why several holdouts were deliberately left unread.
+
+arXiv categories: q-fin.TR, q-fin.ST
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 17:45:44 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 17:45:44 +0000</pubDate>
+</item>
+<item>
+<title>Augmenting LSTM performance on financial time series forecasting via architecture search</title>
+<link>https://arxiv.org/abs/2612.01811</link>
+<guid>https://arxiv.org/abs/2612.01811</guid>
+<content:encoded><![CDATA[
+<div> 金融时间序列, LSTM, 神经架构搜索 (NAS), 订单簿, 分类-拒绝<br><br>总结: 本文针对金融时间序列预测中传统模型需定制架构的问题，提出利用神经架构搜索（NAS）技术优化LSTM模型，使其无需调整即可处理多种数据类型。同时，引入分类-拒绝作为基准测试方法，构建了高效通用的机器学习框架。 <div>
+Modern machine learning models for financial time series forecasting, e.g. DeepLOB, leverage ad hoc architectures, characterized by strong inductive biases, to achieve state-of-the-art performance. We show that the architectural tailoring can be avoided, with minimal performance losses, by deploying appropriate NAS (Neural Architecture Search) techniques on LSTM (Long Short-Term Memory) models. The result of this novel paradigm is a machine learning framework capable of working on diverse kinds of financial time series data (e.g. top-of-the-book data, full LOB, etc.) without any adjustments. Furthermore, our benchmarking efforts employ the lens of classification-with-rejection, that to the best of the authors' knowledge has not been used before in this context, despite its relevance for it.
+
+arXiv categories: cs.LG, q-fin.TR
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 13:43:11 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 13:43:11 +0000</pubDate>
+</item>
+<item>
+<title>The critical transaction cost in market impact games: a proof for convex decay kernels, and counterexamples</title>
+<link>https://arxiv.org/abs/2612.01403</link>
+<guid>https://arxiv.org/abs/2612.01403</guid>
+<content:encoded><![CDATA[
+<div> 离散时间市场影响 二次交易成本 均衡策略 基向量 非负性<br><br>总结: 1. 研究离散时间市场影响博弈中的临界二次交易成本，均衡策略由两个基向量的线性组合构成。 2. 证明在通用成本水平以上，非负凸非增核下两个基向量均非负，解决了相关猜想。 3. 若核在原点连续，水平是精确的；否则网格步长过小时会出现负分量。 4. 共同库存向量适用于多交易者与凸方差风险厌恶；差异向量仅需单调衰减与非减方差。 5. 证明单纯正定性或单调性不足，并刻画了非负向量下的单向交易与买回行为。 6. 利用二阶差分算子与形式化验证进行论证。 <div>
+We study critical quadratic transaction costs in discrete-time market impact games with transient price impact. Equilibrium strategies are linear combinations of two basis vectors, one for the common part of the traders' inventories and one for their differences, and for small costs these vectors can contain trades of opposite signs. For nonnegative, convex, nonincreasing, nonconstant decay kernels we prove that both vectors are nonnegative on arbitrary trading grids at and above universal cost levels, which settles conjectures of Schied and Zhang and of Luo and Schied for such kernels. If the kernel is continuous at the origin, the levels are sharp: below them, negative components appear on grids with a sufficiently short first or last step. The result for the common-inventory vector allows several traders and a common risk aversion with a convex variance function. For the other vector a backward recursion needs only monotone decay and a nondecreasing variance function, and it gives the exact level of a fixed grid when the last step is binding. Rational counterexamples show that positive definiteness alone does not ensure nonnegativity, and that monotonicity alone does not suffice for the common-inventory vector. We characterise when nonnegative basis vectors produce one-directional individual trades and exhibit buy-backs above the universal level. The proof applies the second-difference operator of the grid and a nonnegative null-vector argument. Exact-arithmetic checks and a documented Lean formalisation support specified parts of the analysis; analytic inputs and the limits of the verification are stated separately.
+
+arXiv categories: q-fin.TR, q-fin.MF
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 09:42:03 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 09:42:03 +0000</pubDate>
+</item>
+<item>
+<title>Settlement Observability under CFTC Section 16.03: Part I: What the Disclosure Record Can Identify</title>
+<link>https://arxiv.org/abs/2612.01108</link>
+<guid>https://arxiv.org/abs/2612.01108</guid>
+<content:encoded><![CDATA[
+<div> 商品期货交易委员会 第16.03节 时间推理 约束满足 CPI合约<br><br>总结: 本文针对商品期货交易委员会（CFTC）第16.03节报告要求进行审计。针对新增结算项目缺少时间戳无法直接评估持续时间的问题，文章采用逻辑推理和约束满足方法计算兼容时间范围，处理时钟误差、精度及证据不一致等问题。通过精确算术和采样系统验证，并提出未注册的CPI合约协议作为案例研究。其贡献在于将既定的识别与时序推理方法应用于披露制度，并测试其实际信息内容。 <div>
+The Commodity Futures Trading Commission (CFTC) has adopted new reporting requirements for certain event contracts. We audit Section 16.03 against three duration targets: source publication to exchange determination, its collector-relative counterpart, and determination to a venue settlement state. The settlement items added by Section 16.03(b)(2) name the event's time and date, conditional on occurrence, and a determining source. They do not themselves supply the source-publication, determination, or settlement-state timestamps needed for these targets. The mandate therefore does not guarantee direct evaluation. Identification depends on additional records and their semantic binding. We bind endpoints to predicates, retain precision and observation assumptions, and compute compatible duration ranges using classical difference constraints. Outputs distinguish points, finite intervals, one-sided bounds, unbounded ranges, and targets that cannot yet be evaluated. Observationally equivalent histories show why public records need not identify account cash availability without an additional link. Constructed examples address stale negative observations, shared clock error, reduced timestamp precision, and inconsistent evidence. Exact-arithmetic calculations are checked by exhaustive assignment enumeration within 120 sampled closed systems and 2,300 sampled strict systems. No venue latency is estimated. A proposed, unregistered protocol specifies a small Consumer Price Index (CPI) contract case series after 29 January 2027. The contribution is an auditable application of established identification and temporal-reasoning methods to the disclosure regime, with a prospective test of its practical information content.
+
+arXiv categories: q-fin.TR
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 06:49:25 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 06:49:25 +0000</pubDate>
+</item>
+<item>
+<title>NoLBERT Calls It: What Managers Will Say, and When the Market Knows It</title>
+<link>https://arxiv.org/abs/2611.41813</link>
+<guid>https://arxiv.org/abs/2611.41813</guid>
+<content:encoded><![CDATA[
+<div> Kalshi, NoLBERT-Mentions, Earnings Call, Forecasting, Brier Score
+<br><br>总结:
+1. **模型构建**：NoLBERT-Mentions利用预训练的NoLBERT-Calls（1976-1995年文本）结合词汇历史记录，预测高管在财报电话会议中提及特定词汇。
+2. **预测精度**：在70,231个合约测试中，相比历史模型，Brier分数提升2.7%，性能达到使用现代金融数据的模型水平。
+3. **市场修正**：加入模型预测后，能显著降低市场价格一周后的Brier分数，使价格向真实结果收敛。
+4. **交易收益**：利用模型与市场价格分歧的交易策略每份合约盈利5.4美分，远高于仅交易价格的0.3美分。 <div>
+Kalshi sells contracts that pay a dollar if a company's executives say a given word on their next earnings call. We show that a language model with no view of the future can forecast these words, and that a week before the call it knows something the market does not. NoLBERT-Mentions reads a firm's two previous calls through NoLBERT-Calls, an encoder pretrained on text from 1976 to 1995 and adapted to calls up to 2023, and adds the word's mention history. On 70,231 contracts from 2025-26 calls it improves on a history-only model by 2.7% in Brier score, level with encoders pretrained on modern financial and web text. Added to the Kalshi price a week before the call, it cuts the price's Brier score by 2.3%; the price then moves a third of the way toward the model, as far as the outcomes justify, and has caught up by the hour of the call. Trading on the disagreement earns +5.4 cents per contract after fees on later calls (t = 3.7), against +0.3 cents for the same rule on the price alone. Backtests on the years an encoder has read flatter FinBERT-Calls 5.5 times as much as NoLBERT-Calls.
+
+arXiv categories: q-fin.GN, cs.CL, q-fin.ST, q-fin.TR
+]]></content:encoded>
+<pubDate>Mon, 30 Nov 2026 18:25:55 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 18:25:55 +0000</pubDate>
+</item>
+<item>
+<title>A Portfolio Underwriting AMM for Tail Liquidity in Rare-Event Prediction Markets</title>
+<link>https://arxiv.org/abs/2611.41626</link>
+<guid>https://arxiv.org/abs/2611.41626</guid>
+<content:encoded><![CDATA[
+<div> puAMM, 预测市场, 稀有事件, CVaR, 资金效率
+<br><br>总结: 针对稀有事件预测市场因全额抵押导致资金利用率低的难题，本文提出puAMM机制。该机制利用共享储备金和联合分布处理多个市场，基于双CVaR保护设定保费规则，确保覆盖极端损失。实验证明其能支持$\Omega(\sqrt{n})K$名义价值，且规模越大成本越低。数据显示资金效率提升54倍，在Polymarket低流动性市场表现更优，模拟验证无破产风险。 <div>
+Prediction market prices are read as probability forecasts, but for rare events they are expensive to back: selling a claim on a low-probability outcome locks nearly its full payout as collateral, so block-sized depth is scarce. Pooling the capital alone does not solve this: a price-bounded, never-default provider serves at most $O(K)$ claims per reserve $K$. To lift this ceiling, we introduce puAMM, an AMM that sells rare-event claims on $n$ markets and underwrites their aggregate liability with one shared reserve, given a joint distribution of outcomes. Two CVaR protections define the mechanism: premiums must cover the average payout over the worst $σ_2$-fraction of outcomes, and premiums plus reserve must cover it over the rarer $σ_1$-fraction, while traders bear a proportional haircut with probability at most $σ_1$. It is provably the frontier of the two protections, and it certifies $Ω(\sqrt{n})K$ notional per reserve $K$ across $n$ independent rare-event markets, with markup vanishing as $n$ grows. Numerical experiments show that at $(n,p)=(100,0.02)$ one reserve dollar backs 55.34 dollars of claims, 54.2 times the full-collateral ceiling, and that leverage tracks how rarely rare events coincide, not merely how rare they are. On Polymarket order books outside the most liquid quartile, where 10K shares cost 6.6 times the mid, puAMM is the cheaper or only venue in 64% of markets at 10K shares and in nearly every market at 100K. A replay on 907 rare-event markets is consistent with independence and shows no insolvency.
+
+arXiv categories: cs.GT, cs.CR, q-fin.RM, q-fin.TR
+]]></content:encoded>
+<pubDate>Mon, 30 Nov 2026 16:57:59 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 16:57:59 +0000</pubDate>
+</item>
+<item>
+<title>The Pairing Bias: Pricing and Liquidity Distortions in Graph-Structured Markets</title>
+<link>https://arxiv.org/abs/2611.41622</link>
+<guid>https://arxiv.org/abs/2611.41622</guid>
+<content:encoded><![CDATA[
+<div> AMM, Pairing Bias, Topology-aware Valuation, Exit Sharing, Risk Import
+<br><br>总结: 链上AMM市场具有图结构，其代币配对方式导致“配对偏差”，包含风险导入、退出共享和价值回流三种形式。发行方常利用这些偏差操纵估值。以太坊数据显示，76.3%的市值通过非美元枢纽定价，ETH价格主导了相关代币市值波动，且共享退出机制可使收益减少高达44.3%。文章提出拓扑感知估值法，以修正当前市场数据的扭曲，准确衡量代币的真实价值和风险敞口。 <div>
+Unlike stock markets, where every asset is quoted in the local currency, on-chain AMM markets are graph-structured. A token can be paired with any other token, and its USD price is derived through intermediate tokens (its hubs, such as ETH). Market-data platforms and traders still rely on standard metrics such as market cap, which ignore how tokens are paired and thus distort measured value and risk. We call this distortion the pairing bias, which takes three forms. (1) Risk import: a token imports its hub's volatility. (2) Exit sharing: tokens that share a hub compete for its liquidity when sold. (3) Value backflow: buying a token raises its hub's price. Issuers and platforms, who choose the pairings, can exploit these biases. We quantify the pairing bias on Ethereum, Base and BSC. On Ethereum, 76.3% of float market cap outside ETH, BTC and stablecoins is priced through a non-USD hub, and ETH's price accounts for 77.1% of the daily variation in the market cap of ETH-paired tokens. When a hub's holders sell alongside its paired tokens, shared exits cut the tokens' proceeds by up to a further 44.3%. On two platform hubs priced on chain, purchases of their paired tokens came with rises in the hubs' prices. We propose topology-aware valuation, which bounds realizable value and reports hub exposures.
+
+arXiv categories: q-fin.TR, cs.CE, q-fin.PR
+]]></content:encoded>
+<pubDate>Mon, 30 Nov 2026 16:55:52 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 16:55:52 +0000</pubDate>
+</item>
+<item>
+<title>Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels</title>
+<link>https://arxiv.org/abs/2611.40394</link>
+<guid>https://arxiv.org/abs/2611.40394</guid>
+<content:encoded><![CDATA[
+<div> 新闻情绪, 股票收益预测, 随机游走, 岭回归, 零收益
+<br><br>总结:
+本文基于2019-2020年NVDA与JPM数据，测试了因果性标题情绪信号对股票收益预测的提升作用。
+1. 总体预测效果：严格出站测试显示，无模型能以统计置信度击败零收益，情绪对均方误差的影响小于0.6%。
+2. 特殊表现：仅在NVDA的线性模型中，于2020年崩盘期间击败了随机游走。
+3. 策略结果：NVDA的岭回归做多/做空策略在短期内收益巨大，JPM则亏损；分类任务显示准确率具有误导性。 <div>
+Does news sentiment help predict stock returns? This paper tests a simple idea on market data: add a causal headline-sentiment signal to a standard set of price-based features and check, under strict out-of-sample rules, whether next-day return forecasts improve. Sentiment is zero when there is no news and otherwise carried forward with exponential decay after a one-day publication lag, so it never uses future information. Using 4,843 headlines and daily prices for NVIDIA (NVDA) and JPMorgan Chase (JPM), every threshold, scaler and hyperparameter is fitted on training data only, and models are evaluated on expanding walk-forward windows against a random-walk forecast, a historical mean, AR(1), ridge regression and LightGBM. Over 476 out-of-sample days in 2019-2020, no model beats the zero-return forecast with statistical confidence on the pooled sample, and adding sentiment changes mean squared error by less than 0.6% in either direction (all p-values above 0.6). The only significant gain over the random walk is for NVDA with linear models, concentrated in the 2020 market crash. A long/short rule on the ridge forecasts earns a large return for NVDA over a short, unusual period but loses money for JPM. On a three-class market-impact label, a majority-class rule reaches 74% accuracy but only 0.33 balanced accuracy, showing why accuracy alone is misleading. The pipeline is short, fully reproducible, and ends with concrete extensions.
+
+arXiv categories: q-fin.TR, q-fin.RM
+]]></content:encoded>
+<pubDate>Mon, 30 Nov 2026 04:15:32 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 04:15:32 +0000</pubDate>
+</item>
+<item>
+<title>Earnings Price Discovery Outside Regular Hours: Evidence from S&amp;P 1500 Releases, 2016-2026</title>
+<link>https://arxiv.org/abs/2611.39750</link>
+<guid>https://arxiv.org/abs/2611.39750</guid>
+<content:encoded><![CDATA[
+<div> 盘后交易, 盈利公告, 价格反应, 交易时段, 统计显著性
+<br><br>总结:
+1. 盘后交易占事件回报的42%，十年变化微弱且不显著。
+2. 盘后交易量份额稳定，但交易份额翻倍。
+3. 增长部分源于盘前价格滞后。
+4. 官方开盘价包含的份额在2024年后回升。
+5. 结论：未发现显著增加，测试仅能检测较大变化。 <div>
+Trading outside regular hours has grown over the past decade. We test whether it now accounts for a larger share of the price response to earnings news. The sample contains 29,907 earnings releases by S&amp;P 1500 firms from December 2016 to September 2026, measured with 1-minute bars from a free data source and with official opening prices. For releases after the close, the after-hours session accounts for 0.42 of the event return. Its trend is +0.0007 per year (standard error 0.0052). The implied change over the decade, +0.04, is not statistically significant; the upper bound of its 95% confidence interval is 0.10, or 0.13 under alternative benchmarks. In the data, the after-hours share of event volume remains between 7 and 10%, while its share of trades nearly doubles. The intraday bars alone indicate that the next-morning share of the response doubled, and this increase passes every check based on the bars. Half of it, however, reflects stale pre-market prices in the early years: measured to the official open, the increase is 0.02 and not significant. For releases after the close, the share of the response priced by the official open fell in 2020-2023 and then recovered. In 2024-2026 it exceeds its 2016-2019 level by 0.05 to 0.07, close to the increase in the same share on days without earnings news. Small firms show the same trend as large firms, and the opening price predicts the next close as well in 2026 as in 2017. None of the three hypotheses is supported as stated. The tests can detect an increase of about 0.1 over the decade, but not a much smaller one.
+
+arXiv categories: q-fin.TR, q-fin.PM, q-fin.ST
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 15:13:32 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:13:32 +0000</pubDate>
+</item>
+<item>
+<title>High-Frequency Financial Data for Public Randomness</title>
+<link>https://arxiv.org/abs/2611.38999</link>
+<guid>https://arxiv.org/abs/2611.38999</guid>
+<content:encoded><![CDATA[
+<div> <br><br>Randomness Beacon, Cryptocurrency Trading, Entropy Source, Circuit Breaker, Financial Data<br><br>总结: 本文提出利用金融交易数据构建随机性信标。方法包括使用可配置时间窗口，每笔交易价格变动贡献一个比特，并采用基于熵的断路器在熵不足时失败。研究量化了熵下界以防范数据操纵，并适配了现有协议的安全分析。实验表明，Binance市场在2025年全年可实现每5分钟一次的信标生成，无一失败。 <div>
+A randomness beacon provides cryptographic protocols with a publicly verifiable source of unbiased randomness for tasks such as selection, challenge generation, and auditing. Financial data is an attractive entropy source for such beacons because it is publicly observable, difficult to predict, and, in some markets, generated continuously. Prior work has characterized the entropy in daily stock closing prices, limiting beacon production to once per trading day. We introduce a beacon that draws entropy from trading data across a configurable window of time, and uses an entropy-based circuit breaker to fail when entropy is insufficient. Each trade-to-trade price change contributes one bit, its sign, and we quantify the entropy of each window with a conservative lower bound, keeping a margin against manipulation of the market data. We demonstrate that Binance cryptocurrency trading markets could have enabled a beacon every 5 minutes without failing once across the entire year 2025. Finally, we adapt the security analysis of an existing delay-based beacon protocol to our use case.
+
+arXiv categories: cs.CR, q-fin.ST, q-fin.TR
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 17:38:15 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 17:38:15 +0000</pubDate>
+</item>
+<item>
+<title>Unanimously Bullish: Correlated Bias Among Independent LLM Trading Signals, and Why Per-Call and Portfolio Scoring Disagree</title>
+<link>https://arxiv.org/abs/2611.38503</link>
+<guid>https://arxiv.org/abs/2611.38503</guid>
+<content:encoded><![CDATA[
+
+Trading systems that combine several large language models assume the models err independently. We test this on a live ledger of daily calls from Claude, Gemini and DeepSeek on large US-listed stocks. When all three call the same stock, 97.0 % of calls in calm markets and 95.6 % after a fall are unanimous Buys. Their errors are highly correlated (rho = 0.96), so they act as 1.03 effective voters, and their majority is right 59.9 % of the time against 64.9 % for independent voters. A correlated-jury proposition gives this loss in closed form. The dominant all-Buy outcome is right a few points more often than the market rises, and a simple model shows that a strong shared bias drives that gap to zero. We then ask where the edge of a role-split policy comes from; the policy buys on a game-theoretic combination of the models and exits on the one model that dissents. The answer depends on how it is scored. Per call, it has the lowest market beta (0.69, because its Sells enter with negative beta), its exits cannot be told apart from random exits on the same dates (p = 0.16), and whether its alpha excludes zero depends on the interval method. As the dollar portfolio its trades imply, its invested dollars have a beta of 1.63 and an alpha against the Nasdaq-100 of +51 % a year (t = +2.00, not deflated), equal to that of its entry source; no difference in alpha per dollar from the exits is detectable, though they limit the capital at risk, and most of the edge comes from two stocks. All results are in sample, since the rules were developed on the same data. Per-call and portfolio scoring can thus give different verdicts on the same policy. For production, position limits help every signal source as risk control, and DeepSeek's share of Sells is a borderline signal of the market's next move.
+
+arXiv categories: cs.AI, cs.LG, q-fin.TR
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 04:21:20 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 04:21:20 +0000</pubDate>
+</item>
+<item>
+<title>Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation</title>
+<link>https://arxiv.org/abs/2611.37390</link>
+<guid>https://arxiv.org/abs/2611.37390</guid>
+<content:encoded><![CDATA[
+
+To date, there is limited theoretical justification to show that there exists any reliable way to reason over market information to forecast asset prices. In this work, we propose a new paradigm by forecasting prices by modeling investor behavior in response to market information. RoleCast represents the market as investor archetypes, trains an LLM agent to simulate each archetype's portfolio actions from real-life 13F disclosures, and aggregates these actions into simulated market demand that can yield price forecasts through a closed-form equation. Imitating real investors poses two challenges: investor mandates are private, leaving no direct supervision for specifying agent roles, and the reasoning behind disclosed actions is unobservable, leaving only a sparse reward per decision. RoleCast tackles these in two stages: it searches generated candidate role personas for the one whose optimized agent best reproduces the archetype's disclosed decisions, then uses this agent as a teacher that grades every token of a student's own reasoning traces, providing dense feedback on its thinking process. Experiments on U.S. equities show that RoleCast outperforms state-of-the-art reasoning LLMs that forecast prices directly.
+
+arXiv categories: cs.AI, cs.LG, q-fin.CP, q-fin.TR
+]]></content:encoded>
+<pubDate>Fri, 27 Nov 2026 12:55:44 +0000</pubDate>
+<pubDate>Fri, 27 Nov 2026 12:55:44 +0000</pubDate>
+</item>
+<item>
+<title>The Graded Kilobyte: Assembling a Commodity Market for AI Inference</title>
+<link>https://arxiv.org/abs/2611.35740</link>
+<guid>https://arxiv.org/abs/2611.35740</guid>
+<content:encoded><![CDATA[
+
+Today AI inference is sold in heterogeneous, hard-to-compare units that are not well aligned with buyers' incentives. It is also largely a credence good: buyers cannot reliably judge quality even after the answer arrives. We argue that solving these two problems is enough for a commodity market in AI inference to assemble itself. For measurement, we propose a meter: a price per kilobyte of zstd-compressed output, with input and reasoning unmetered. Anyone can reproduce the measurement, and padding discounts itself. The meter counts volume but never judges, because a meter that judges is a meter that can be argued with. For quality, we propose an expert: an institution that grades models and sellers through procedurally generated benchmarks with no fixed test set that can leak, live probes with known answers mixed into production traffic, and routing informed by both. On this foundation, a market assembles itself. The product is the Graded Kilobyte: output certified statistically rather than by inspection, like a tanker of tested milk, and sold in grades (100, 97, 85) that are re-marked as the frontier moves. On top of that: a live, quality-adjusted index. Forwards and full-requirements service. Then auctions, speculation, and finally an exchange whose forward curve prices the pace of AI progress. Safety is the same credence problem, worse: the public debates it without hard measurements to check. The expert publishes third-party safety measurements. Finally, this new market can inherit a century of commodity regulation rather than wait for new law.
+
+arXiv categories: econ.GN, cs.GT, q-fin.TR
+]]></content:encoded>
+<pubDate>Thu, 26 Nov 2026 08:20:01 +0000</pubDate>
+<pubDate>Thu, 26 Nov 2026 08:20:01 +0000</pubDate>
+</item>
+
+<item>
 <title>Do Candlestick Charts Suffice? The Incremental Economic Value of Technical Indicators in Stock Return Prediction</title>
 <link>https://arxiv.org/abs/2611.30584</link>
 <guid>https://arxiv.org/abs/2611.30584</guid>
 <content:encoded><![CDATA[
-<div> 2D CNN, 技术指标, 中国A股, 独立价值, 增量价值<br><br>总结: 1. 研究方法：利用2D CNN等模型分析336万个中国A股样本，包含OHLC、交易量及七种技术指标。 2. 独立价值：单独使用OHLC、交易量或技术指标均能产生显著的正收益和阿尔法，其中OHLC在非线性模型中表现最佳。 3. 增量价值：将技术指标加入OHLC并未系统性地提高任何绩效指标。 4. 结论：技术指标具有独立价值，但作为OHLC的补充，其增量价值有限。 <div>
+<div> 2D CNN, 技术指标, 中国A股, 独立价值, 增量价值<br /><br />总结: 1. 研究方法：利用2D CNN等模型分析336万个中国A股样本，包含OHLC、交易量及七种技术指标。 2. 独立价值：单独使用OHLC、交易量或技术指标均能产生显著的正收益和阿尔法，其中OHLC在非线性模型中表现最佳。 3. 增量价值：将技术指标加入OHLC并未系统性地提高任何绩效指标。 4. 结论：技术指标具有独立价值，但作为OHLC的补充，其增量价值有限。 <div>
 Although technical analysis remains widely used in practice, the need for manually constructed indicators is increasingly questioned as deep learning models can extract features directly from OHLC price data. This paper examines the standalone economic value of trading volume and manually constructed technical-indicator groups and whether adding these groups to OHLC candlestick charts provides incremental economic value. Using daily data for 1,707 Chinese A-share stocks from 2013 to 2025, we construct approximately 3.36 million stock-window samples and encode them as multi-channel images containing candlestick charts, trading volume, and seven widely used manually constructed technical indicators. The primary analysis uses a 2D CNN on these images; complementary tests apply a logistic regression, a 1D CNN, and an LSTM to numerical representations of the same samples. Out-of-sample performance from 2021 to 2025 is evaluated using decile portfolios, Sharpe ratios, Fama--French alphas, and formal pairwise tests. Our empirical results yield two central findings. First, specifications based separately on OHLC, trading volume, and each technical-indicator group produce significantly positive high-minus-low returns and factor-adjusted alphas, together with economically meaningful Sharpe ratios; the OHLC-only specifications generally perform best under the nonlinear models. Second, adding these technical-indicator groups to OHLC does not systematically improve any of these performance measures in our setting. Together, these results provide the first large-scale evidence from the Chinese A-share market on the standalone and incremental economic value of these technical-indicator groups across multiple representations and model architectures.
 
 arXiv categories: econ.GN, cs.CE, cs.LG, q-fin.PM, q-fin.TR
 ]]></content:encoded>
-<pubDate>Mon, 23 Nov 2026 12:26:04 +0000</pubDate>
 <pubDate>Mon, 23 Nov 2026 12:26:04 +0000</pubDate>
 </item>
 <item>
@@ -23,12 +237,11 @@ arXiv categories: econ.GN, cs.CE, cs.LG, q-fin.PM, q-fin.TR
 <guid>https://arxiv.org/abs/2611.29576</guid>
 <content:encoded><![CDATA[
 <div> 预测市场 复杂网络 投资集中度 Polymarket 政治倾向
-<br><br>总结:利用约1.14亿条交易记录，通过复杂网络方法分析Polymarket，发现投资高度集中：1%的事件占64%的交易量，1%的钱包占79.2%的参与度。针对2024年大选，比较特朗普与哈里斯支持者，发现大投资者在跨主题资本分配上更相似，而小投资者差异更大。该结果经6种网络表示和4种统计检验支持。 <div>
+<br /><br />总结:利用约1.14亿条交易记录，通过复杂网络方法分析Polymarket，发现投资高度集中：1%的事件占64%的交易量，1%的钱包占79.2%的参与度。针对2024年大选，比较特朗普与哈里斯支持者，发现大投资者在跨主题资本分配上更相似，而小投资者差异更大。该结果经6种网络表示和4种统计检验支持。 <div>
 Prediction markets offer a way to study collective expectations and beliefs: people express their views on various events and, by putting money behind their predictions, take on the risks of their judgments. As a result, the scale of investment can reveal additional dimensions of individual behavior and beliefs. In this study, we use a complex network approach to examine the structure of user participation, drawing on roughly 1.14 billion transaction records from the Polymarket platform, covering more than 3.1 million wallet addresses and 764,000 prediction events. To do this, we build a bipartite network of users and events and analyze patterns of investment concentration, connections between topics, and the network's community structure. Our findings show a highly skewed distribution of financial participation: 1\% of events account for 64\% of total transaction volume, while 1\% of wallets account for 79.2\% of total financial participation. We also examine how investment scale and political orientation shape user participation patterns. Focusing on the 2024 U.S. presidential election, we compare users who invested exclusively in a Trump victory or exclusively in a Harris victory, grouping wallets by purchase size rather than by retail or institutional status. The results show that among large-scale investors, capital allocation patterns across topics are more similar between the two political groups; in contrast, these patterns diverge more and vary more among small-scale investors. This result holds across six different ways of representing and comparing the networks, and four of these differences are also statistically supported.
 
 arXiv categories: physics.soc-ph, q-fin.TR
 ]]></content:encoded>
-<pubDate>Sun, 22 Nov 2026 15:55:42 +0000</pubDate>
 <pubDate>Sun, 22 Nov 2026 15:55:42 +0000</pubDate>
 </item>
 <item>
@@ -37,15 +250,13 @@ arXiv categories: physics.soc-ph, q-fin.TR
 <guid>https://arxiv.org/abs/2611.29565</guid>
 <content:encoded><![CDATA[
 <div> Rough Hawkes-Heston 模型, M-INAR 过程, 块 FFT, 期权定价, 蒙特卡洛算法
-<br><br>总结: 本文开发了基于近不稳定有标记 INAR (M-INAR) 过程的粗糙 Hawkes-Heston 模型离散时间蒙特卡洛算法，利用块 FFT 将卷积计算复杂度降至 $O(N\log^2 N)$。文章证明了标的方差、对数价格及点测度的联合依概率收敛，并验证了欧式、亚式及障碍期权定价的收敛性。结果显示隐含波动率 smiles 逼近连续参考值，蒙特卡洛实验证实了算法的高效性。 <div>
+<br /><br />总结: 本文开发了基于近不稳定有标记 INAR (M-INAR) 过程的粗糙 Hawkes-Heston 模型离散时间蒙特卡洛算法，利用块 FFT 将卷积计算复杂度降至 $O(N\log^2 N)$。文章证明了标的方差、对数价格及点测度的联合依概率收敛，并验证了欧式、亚式及障碍期权定价的收敛性。结果显示隐含波动率 smiles 逼近连续参考值，蒙特卡洛实验证实了算法的高效性。 <div>
 We develop a discrete-time Monte Carlo algorithm for the rough Hawkes-Heston model based on a nearly unstable marked integer-valued autoregressive (INAR) process. We implement the algorithm with a block fast Fourier transform (FFT) scheme that evaluates the excitation convolution in $O(N\log^2 N)$ operations per path on an $N$-bin grid. We prove joint convergence in law of the spot variance, log price and common marked point measure to their rough Hawkes-Heston limits. We prove convergence of European call and put option prices, as well as convergence of arithmetic Asian and down-and-out put option prices to their continuously monitored values. For European options, the one-year implied volatility smiles computed from the grid transform approach the continuous affine reference across four roughness levels. Monte Carlo experiments on the same three grids compare arithmetic Asian and down-and-out put option prices with a finer-grid reference and demonstrate the efficiency of the proposed algorithm.
 
 arXiv categories: q-fin.CP, q-fin.TR
 ]]></content:encoded>
 <pubDate>Sun, 22 Nov 2026 15:43:19 +0000</pubDate>
-<pubDate>Sun, 22 Nov 2026 15:43:19 +0000</pubDate>
 </item>
-
 <item>
 <title>Trading Before a Committed Rebalance</title>
 <link>https://arxiv.org/abs/2611.25762</link>

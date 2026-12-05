@@ -192,3 +192,47 @@ Summarized using glm-4.7-flash
 Append: [Are Calibrated Decision Models Calibrated on Markets? Geolocated News, Markov Switching and a System One Model for Nasdaq-100 Allocation](https://arxiv.org/abs/2611.26716)
 append_entries: 9
 Finish: 2026-11-28 03:51:15.016723
+------------------------------------------------------
+Started: 2026-12-05 03:25:26.046346
+Existing_entries: 40
+Fetching from file://docs/arxiv-qfin-pm-raw.xml
+Token length: 1507
+Summarized using glm-4.7-flash
+Append: [Reinforcement Learning of Active Weights for Portfolio Optimization](https://arxiv.org/abs/2612.04137)
+Token length: 1272
+Summarized using glm-4.7-flash
+Append: [Diffusion of the correlation matrix of stock returns: empirical patterns and a model driven by the volatility of risk factors](https://arxiv.org/abs/2612.04096)
+Token length: 939
+Summarized using glm-4.7-flash
+Append: [Scaling Past Memorization](https://arxiv.org/abs/2612.03106)
+Token length: 1958
+Summarized using glm-4.7-flash
+Append: [Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?](https://arxiv.org/abs/2612.02021)
+Token length: 683
+Summarized using glm-4.7-flash
+Append: [The construction premium](https://arxiv.org/abs/2612.01559)
+Token length: 1789
+Summarized using glm-4.7-flash
+Append: [Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry](https://arxiv.org/abs/2612.01061)
+Token length: 1221
+Summarized using glm-4.7-flash
+Append: [Anchored Identification of Market Regimes for Dynamic Asset Allocation](https://arxiv.org/abs/2611.41189)
+Token length: 1770
+Summarized using glm-4.7-flash
+Append: [When the Benchmark Is the Decision: A Construction Audit for Matched-Benchmark Evaluation of Regularised Allocation Rules](https://arxiv.org/abs/2611.40781)
+Token length: 1741
+Summarized using glm-4.7-flash
+Append: [Portfolio Optimisation with Causal Networks](https://arxiv.org/abs/2611.39911)
+Token length: 1635
+Summarized using glm-4.7-flash
+Append: [Earnings Price Discovery Outside Regular Hours: Evidence from S&P 1500 Releases, 2016-2026](https://arxiv.org/abs/2611.39750)
+Token length: 1340
+Summarized using glm-4.7-flash
+Append: [QuantCortex: Auditing Financial ML Backtests with Evaluation Contracts and Executable Checks](https://arxiv.org/abs/2611.39297)
+Token length: 1711
+Summarized using glm-4.7-flash
+Append: [Exact Quantum Search for Standard Quadratic Programming: Explicit Reversible Oracles and Resource Counts](https://arxiv.org/abs/2611.37725)
+Append: [Generalised Market Impact for Equities and Derivatives](https://arxiv.org/abs/2611.37685)
+Append: [Robust Nash Equilibria in Competitive Investment and Consumption Games with Relative Performance](https://arxiv.org/abs/2611.36589)
+append_entries: 14
+Finish: 2026-12-05 03:40:58.784003

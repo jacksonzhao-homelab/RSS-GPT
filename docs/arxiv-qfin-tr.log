@@ -188,3 +188,48 @@ Summarized using glm-4.7-flash
 Append: [Marked INAR model and the rough Hawkes--Heston limit](https://arxiv.org/abs/2611.29565)
 append_entries: 3
 Finish: 2026-11-28 03:57:38.423776
+------------------------------------------------------
+Started: 2026-12-05 03:41:58.659093
+Existing_entries: 45
+Fetching from file://docs/arxiv-qfin-tr-raw.xml
+Token length: 1889
+Summarized using glm-4.7-flash
+Append: [The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets](https://arxiv.org/abs/2612.05866)
+Token length: 1952
+Summarized using glm-4.7-flash
+Append: [Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test](https://arxiv.org/abs/2612.02319)
+Token length: 1602
+Summarized using glm-4.7-flash
+Append: [Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration](https://arxiv.org/abs/2612.02302)
+Token length: 836
+Summarized using glm-4.7-flash
+Append: [Augmenting LSTM performance on financial time series forecasting via architecture search](https://arxiv.org/abs/2612.01811)
+Token length: 1685
+Summarized using glm-4.7-flash
+Append: [The critical transaction cost in market impact games: a proof for convex decay kernels, and counterexamples](https://arxiv.org/abs/2612.01403)
+Token length: 1765
+Summarized using glm-4.7-flash
+Append: [Settlement Observability under CFTC Section 16.03: Part I: What the Disclosure Record Can Identify](https://arxiv.org/abs/2612.01108)
+Token length: 1155
+Summarized using glm-4.7-flash
+Append: [NoLBERT Calls It: What Managers Will Say, and When the Market Knows It](https://arxiv.org/abs/2611.41813)
+Token length: 1599
+Summarized using glm-4.7-flash
+Append: [A Portfolio Underwriting AMM for Tail Liquidity in Rare-Event Prediction Markets](https://arxiv.org/abs/2611.41626)
+Token length: 1362
+Summarized using glm-4.7-flash
+Append: [The Pairing Bias: Pricing and Liquidity Distortions in Graph-Structured Markets](https://arxiv.org/abs/2611.41622)
+Token length: 1492
+Summarized using glm-4.7-flash
+Append: [Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels](https://arxiv.org/abs/2611.40394)
+Token length: 1635
+Summarized using glm-4.7-flash
+Append: [Earnings Price Discovery Outside Regular Hours: Evidence from S&P 1500 Releases, 2016-2026](https://arxiv.org/abs/2611.39750)
+Token length: 1138
+Summarized using glm-4.7-flash
+Append: [High-Frequency Financial Data for Public Randomness](https://arxiv.org/abs/2611.38999)
+Append: [Unanimously Bullish: Correlated Bias Among Independent LLM Trading Signals, and Why Per-Call and Portfolio Scoring Disagree](https://arxiv.org/abs/2611.38503)
+Append: [Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation](https://arxiv.org/abs/2611.37390)
+Append: [The Graded Kilobyte: Assembling a Commodity Market for AI Inference](https://arxiv.org/abs/2611.35740)
+append_entries: 15
+Finish: 2026-12-05 03:46:01.541962
