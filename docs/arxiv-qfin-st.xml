@@ -5,12 +5,155 @@
 <link>https://arxiv.org/list/q-fin.ST/recent</link>
 
 <item>
+<title>Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach</title>
+<link>https://arxiv.org/abs/2612.16128</link>
+<guid>https://arxiv.org/abs/2612.16128</guid>
+<content:encoded><![CDATA[
+<div> 知情交易 信息传输框架 买入卖出订单 信息事件 信息不对称
+<br><br>总结: 知情交易（PIN）缺乏对每日事件的详细分析。本文提出信息传输框架，以信息事件状态为输入，买卖订单为输出。定义了新参数：信息事件估计概率及从订单推断信息的程度。基于500多只美国股票17年数据计算并分析其与PIN的关系。结果表明，该框架补充并扩展了现有方法，有助于更深入理解信息不对称。 <div>
+Informed trading, where some participants act on private information unavailable to others, creates information asymmetries that undermine fairness in financial markets. Several models have been developed to estimate the probability of informed trading (PIN) from trading data. While PIN quantifies the fraction of trades based on private information, it does not offer detailed insights on daily information events. In this paper, we introduce an information transmission framework to model and analyze informed trading. Within this framework, the transmission channel inputs are the underlying states of information events on trading days, while its outputs are the number of buy and sell orders. We define and calculate two parameters that shed more light on informed trading: the probability of correct estimation of various information event types and the amount of information about the event types that can be inferred from the number of buy and sell orders. Using seventeen years of trading history of over five hundred US stocks, we calculate these parameters and explore their trends, as well as their possible relations with PIN. The results demonstrate that the introduced approach complements and expands the existing methods for better understanding and characterizing information asymmetry and informed trades in financial markets.
+
+arXiv categories: eess.SP, q-fin.ST, q-fin.TR
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 04:57:58 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 04:57:58 +0000</pubDate>
+</item>
+<item>
+<title>When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions</title>
+<link>https://arxiv.org/abs/2612.14486</link>
+<guid>https://arxiv.org/abs/2612.14486</guid>
+<content:encoded><![CDATA[
+<div> 事后教师, 潜在因子, 时间序列预测, 大宗商品期货, 预言家幻觉
+
+<br><br>总结: 该研究利用事后教师从未来目标完善稀疏潜在代码。理论上重构误差降低，但出样本因子审计失败。在部署和转移市场中，模型未击败持久性基准，交易优势消失。模型架构比较显示结果敏感，复杂模型增益易受幅度匹配影响。最终结论认为改进源于低信噪比下的“预言家幻觉”。 <div>
+Training a neural forecaster with a hindsight teacher -- refining a sparse latent code from realized future targets while an amortized encoder predicts it from history -- instantiates privileged-information learning in time series. We test whether this improves deployed commodity futures forecasts or yields valid latent factors across 15 public daily futures markets (2007-2026; 3 development, 12 transfer) using purged splits, matched direct controls, and exact diagnostics. On copper, WTI, and gold, revealing targets cuts reconstruction RMSE by 67.6-74.8% (within 1.22-1.47% of the convex optimum). At deployment, matched direct supervision beats the compact teacher in 8/9 historical cells, persistence beats both in all 18 historical and 2026 cells, and zeroing the code lowers error in 7/9 historical and 9/9 later cells. Benchmark choices reverse rankings: the teacher beats joint-channel patch attention in 9/9 cells but loses to channel-independent patches in 9/9, and expanding the Ridge grid flips wins from 4/9 to 0/9. Factor audits fail out of sample (axis r=0.166-0.189; WTI inventory r=0.079, [-0.033, 0.191]; sign flips across refits). Across 12 transfer markets (756 fits), a +0.25% edge vanishes under shrinkage (-0.004%), trailing persistence by 6.16%. In a 421,075-parameter dual-LSTM, a +22.22% WTI gain flips to -4.71% under amplitude matching; joint calibration leaves +8.30% in WTI but -0.31% across 216 transfer fits. On 5,472 protected 2026 outcomes, a pooled model (+0.19% excess RMSE) and Chronos-Bolt-Tiny (+8.22%) trail persistence, and Hansen's MCS eliminates both compact arms and Chronos-Bolt-Tiny (p=0.0070). A synthetic experiment reconciles these results via SNR reversal below R^2_true approx 0.01 and parallel-bypass starvation alongside a 75-89% oracle mirage.
+
+arXiv categories: cs.CE, cs.LG, econ.EM, q-fin.ST, stat.AP
+]]></content:encoded>
+<pubDate>Wed, 09 Dec 2026 07:22:23 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 07:22:23 +0000</pubDate>
+</item>
+<item>
+<title>Semantic Dispersion in Earnings Conference Calls and Stock Market Reactions</title>
+<link>https://arxiv.org/abs/2612.14020</link>
+<guid>https://arxiv.org/abs/2612.14020</guid>
+<content:encoded><![CDATA[
+<div> 财报电话会议 语义分散 信息不对称 股票回报 余弦相似度
+
+<br><br>总结:
+1. 研究背景：财报电话会议是减少信息不对称的重要渠道，但管理者可能通过模糊沟通掩盖不利消息。
+2. 研究方法：利用句子间余弦相似度来测量财报电话会议中的语义分散程度。
+3. 研究结果：发现高水平的语义分散会预测随后的30个交易日内有较低的累积异常股票回报。 <div>
+Earnings conference calls are an important channel through which firms can reduce information asymmetry between managers and investors. However, managers may not always use these calls to provide a clear and transparent representation of the firm's current situation, particularly when disclosing unfavorable news. In this context, not only the content of the information disclosed matters, but also the way in which such information is communicated to the market. Ambiguous or opaque messages may impair investors' ability to correctly interpret the underlying information. In this paper, we examine the relationship between semantic dispersion in earnings conference calls and subsequent cumulative abnormal stock returns over 1, 30, and 60 trading-day horizons. Semantic dispersion is measured using cosine similarity across sentences within each call. We find that higher levels of semantic dispersion predict lower cumulative abnormal stock returns over the subsequent 30 trading days.
+
+arXiv categories: q-fin.ST
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 21:54:47 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 21:54:47 +0000</pubDate>
+</item>
+<item>
+<title>Performance as a Path: Function-on-Scalar and Scalar-on-Function Regression for Comparing Trading-Strategy Backtest Paths</title>
+<link>https://arxiv.org/abs/2612.13072</link>
+<guid>https://arxiv.org/abs/2612.13072</guid>
+<content:encoded><![CDATA[
+<div> 功能数据分析, 策略评估, 路径比较, 函数对标量回归, 最大回撤<br><br>总结: 传统策略评估仅用标量统计量，忽略了性能轨迹与路径间的条件关系。本文引入基于功能数据分析（FDA）的路径比较框架，通过函数对标量回归（FoSR）和标量对函数回归（SoFR）方法，在S&P 500回测中对比了模型驱动、随机和买入持有策略。结果显示，随机策略对参考路径条件的反应是模型驱动策略的2.4-3.0倍，这是标量统计量无法揭示的。本文旨在展示这种新颖的路径评估方法，而非验证交易技能。 <div>
+Standard - or more modern, probabilistic - strategy evaluation compresses an entire backtest into a handful of scalar statistics (performance measures), or random variables built around them, discarding information about a strategy's own performance trajectory, and about how two strategies' performance paths co-evolve conditionally on a scalar- or path-valued regressor. This paper introduces a path-based framework for comparing trading-strategy performance using functional data analysis (FDA), implemented through function-on-scalar regression (FoSR) and scalar-on-function regression (SoFR). We demonstrate it on the reference-relative performance paths of three illustrative long/flat strategies - a model-driven entry rule, an uninformed random baseline, and a buy-and-hold reference - simulated over a five-year S&amp;P 500/SPY holdout and cut into 62 non-overlapping windows. FoSR regresses each window's whole reference-relative performance curve on the reference's own within-window maximum drawdown; SoFR regresses each window's end-of-window performance on the reference's own within-window cumulative-return curve. Across both regressions and two complementary path-summary statistics (signed mean and root-mean-square), the uninformed single-seed random strategy is consistently 2.4-3.0x more reactive to reference-path conditions than the model-driven strategy - a contrast invisible to endpoint statistics alone. The exercise is offered as a demonstration of a novel path-based strategy-assessment methodology, not as a claim of validated trading skill.
+
+arXiv categories: q-fin.ST
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 12:30:47 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 12:30:47 +0000</pubDate>
+</item>
+<item>
+<title>Invisible Hand Theorem at Walras's Bourse</title>
+<link>https://arxiv.org/abs/2612.12276</link>
+<guid>https://arxiv.org/abs/2612.12276</guid>
+<content:encoded><![CDATA[
+<div> 瓦拉斯拍卖师, 频率学派, 摸索规则, 看不见的手定理, 自由处置均衡
+
+<br>本文建立了基于瓦拉斯交易所的纯粹频率学派模型，模拟拍卖师的摸索行为。<br>统计学家使用单一频率学派估计量拟合观察数据。<br>主要证明了“看不见的手”定理：在价格变化充分时，观察价格与预测具有相同的连通极限价格集。<br>这些极限价格是所有符合预期经济的自由处置均衡价格。<br>此外，建立了频率学派不可见性：均衡集外的价格几乎必然只被有限访问。 <div>
+We present and study a model that gives a purely frequentist formulation of groping by Walras's auctioneer and applies to every aggregate economy of Debreu~(1959, §§~5.6--5.7). The sole primitive is Walras's bourse, a stochastic process of prices and reported imbalances satisfying Walras's law in expectation. The auctioneer's distribution-free groping rule determines which prices and reports the statistician observes. The statistician fits an economy to these observations using a single frequentist estimator that averages reported imbalances at nearby prices. We prove in the \emph{Invisible Hand} theorem of the paper that, for every groping rule and every bourse with sufficient variation in prices (a \emph{study}), the observed prices and the predictions have, almost surely, the same nonempty connected set of limit prices. Each limit price is a free-disposal equilibrium price of every aggregate economy consistent in expectation with either the original or the observed bourse. We also establish \emph{frequentist invisibility}. Every price outside the common equilibrium set has a neighbourhood which, almost surely, the observed prices visit only finitely often. Every aggregate economy is consistent in expectation with some study, and every bourse admits infinitely many consistent aggregate economies.
+
+arXiv categories: math.ST, econ.TH, math.PR, q-fin.ST
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 01:09:11 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 01:09:11 +0000</pubDate>
+</item>
+<item>
+<title>Fractional distributions and polynomially tilted stable law</title>
+<link>https://arxiv.org/abs/2612.12082</link>
+<guid>https://arxiv.org/abs/2612.12082</guid>
+<content:encoded><![CDATA[
+<div> 分数分布, 广义对称稳定分布, 中心极限, 金融应用, 参数映射
+<br><br>总结: 文章围绕多项式倾斜正稳定变量组织分数分布族，给出了分数伽马和卡方参数映射。通过倒变换可得负自由度分支。在特定极限下，中心对数收敛为正态变量，并产生指数一的古典 tempered-stable 近似。分数卡方精度混合产生广义对称稳定分布，包含多种特定分布。利用密度矩坐标描述形状，应用于金融资产和SPX指数拟合，具有 lognormal-normal 极限边界。 <div>
+Fractional distribution families can be organized around the polynomially tilted positive stable variable. We give an explicit parameter mapping for fractional gamma and fractional chi variables, relating degrees of freedom to the polynomial tilt exponent. A reciprocal transformation yields the characteristic branch with negative degrees of freedom. Under a joint parameter limit in which the magnitude of the degrees of freedom tends to infinity and the logarithmic variance converges to a positive finite limit, the centered logarithm of fractional chi converges to a normal variable. Its infinitely divisible representation also yields a classical tempered-stable approximation of index one. A Gaussian scale mixture with fractional-chi precision produces the generalized symmetric $α$-stable law (GSaS), with stability index $α$ and degrees-of-freedom parameter $k$. It includes symmetric $α$-stable (SaS), Student's $t$, and exponential-power laws. In the continuous domain of finite excess kurtosis $γ_2$ and central density, we describe the GSaS shape using the density-moment coordinates $v_1 = \tfrac14\log(1+γ_2/3)$ and $v_2 = \tfrac23\log(\sqrt{2π}\,\operatorname{SPD})$, where $\operatorname{SPD}$ is the peak density multiplied by the standard deviation. Both $\pm k$ branches lie in the first quadrant of this diagram and share a lognormal-normal limiting boundary on the diagonal $v_1=v_2$. We use this diagram to fit symmetric approximations to return distributions for several financial assets and the bull and bear regimes of the the S\&amp;P 500 index (SPX). These examples illustrate GSaS calibration for synthetic return generation across assets and regimes with high excess kurtosis, pronounced central peaks, or large fitted $|k|$.
+
+arXiv categories: q-fin.ST
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 21:04:58 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 21:04:58 +0000</pubDate>
+</item>
+<item>
+<title>Common shock multivariate Hawkes processes and multiscale statistical calibration</title>
+<link>https://arxiv.org/abs/2612.11615</link>
+<guid>https://arxiv.org/abs/2612.11615</guid>
+<content:encoded><![CDATA[
+<div> 多变量点过程, 随机跳跃, 延迟冲击, 经验协变阵, 电力价格
+
+<br><br>总结:
+1. 提出结合外部延迟冲击和内部Hawkes激发的多变量点过程模型。
+2. 证明了局部平稳性下经验协变阵的收敛性，极限显式分离了个体跳跃与延迟冲击的贡献。
+3. 提出了方法-矩估计器以同时拟合签名图和跨尺度Epps效应。
+4. 应用于德国日内电力价格，证实依赖主要由延迟冲击驱动。 <div>
+We introduce a multivariate point process model with random jump sizes that combines two sources of dependence: an exogenous one, generated by Poisson-like common shocks whose effects reach the different components with random delays, and an endogenous one, generated by Hawkes excitation. In a locally stationary regime with time-varying baseline, we establish a law of large numbers and the convergence of the empirical covariation matrix computed at any sampling scale and lag that are small compared with the observation horizon. The limit is explicit and separates the contributions of individual jumps and of delayed common shocks. This yields a method-of-moments estimator that fits simultaneously signature plots and the Epps effect across time scales. As an application, we consider German intraday electricity prices of consecutive delivery hours. We establish that their dependence is primarily driven by delayed common shocks rather than cross-excitation.
+
+arXiv categories: math.ST, q-fin.ST, q-fin.TR
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 18:18:59 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 18:18:59 +0000</pubDate>
+</item>
+<item>
+<title>Structural Attention and Sentiment</title>
+<link>https://arxiv.org/abs/2612.09376</link>
+<guid>https://arxiv.org/abs/2612.09376</guid>
+<content:encoded><![CDATA[
+<div> 投资者平台 注意力 情绪 特征解释 资产定价
+
+<br><br>总结: 基于Guba和Xueqiu平台数据，将注意力和情绪分解为特征解释和残差。
+1. 注意力高度相关，情绪相关性低。
+2. 特征解释了近半注意力，但仅解释了不到十分之一情绪。
+3. 特征解释的注意力对回报预测力弱；特征解释的情绪对回报有预测力（Guba负向，Xueqiu正向）。
+4. 残差情绪在两个平台均能预测更高回报。
+结论：情绪的资产定价内容取决于投资者如何解读特征权重，而非仅是表达。 <div>
+Using more than 500 million posts from Guba and Xueqiu, two major Chinese investor platforms, we decompose attention and sentiment into characteristic-explained and residual components. Attention is strongly correlated across platforms, both across firms and within firms over time, whereas sentiment exhibits nearly zero correlations. A set of 415 firm characteristics and estimated firm fixed effects explains nearly half of attention variation but less than one-tenth of sentiment variation out of sample, a contrast that holds across machine-learning models. Yet explained variation and incremental return predictability diverge. Characteristic-explained attention adds little predictive power beyond characteristic-based return forecasts. By contrast, although the models explain little of sentiment variation, characteristic-explained sentiment remains strongly predictive of future returns, negatively on Guba and positively on Xueqiu. Residual sentiment predicts higher returns on both platforms. The opposing return implications of characteristic-explained sentiment are associated with differences in how investor communities weight firm characteristics, particularly profitability and investment. These findings suggest that sentiment's asset-pricing content depends on how investor communities interpret observable firm information: similar expressed evaluations can embed different characteristic weights and carry different implications for subsequent returns.
+
+arXiv categories: q-fin.ST, q-fin.GN
+]]></content:encoded>
+<pubDate>Sun, 06 Dec 2026 04:14:41 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 04:14:41 +0000</pubDate>
+</item>
+<item>
+<title>Beyond classical diffusion: Do quantum walks improve the characterization of option prices?</title>
+<link>https://arxiv.org/abs/2612.07502</link>
+<guid>https://arxiv.org/abs/2612.07502</guid>
+<content:encoded><![CDATA[
+<div> 离散时间量子行走, 期权定价, 长期预测, 纠缠熵, 高斯动力学
+<br><br>总结:文章将离散时间量子行走模型应用于49种资产1至920天的期权数据。短期（<200天）定价中两者无显著差异。但在长期（>200天）中，量子行走模型在67.72%的案例中优于经典高斯模型。随着时间延长，纠缠熵增加，表明改进源于更强的相关性。这表明量子行走为长期期权定价提供了有前景的框架。 <div>
+Accurate long-term option pricing is crucial for the reliable valuation and risk management of options with extended times to expiration spanning several months or years. It is commonly assumed that option prices can be modeled using classical Gaussian dynamics for the temporal evolution of the underlying asset price. In a detailed data analysis, we explore whether discrete-time quantum walks can improve the modeling of option pricing curves. To this end, the quantum walk model is fitted to 612 option pricing curves across 49 assets, with times to expiration ranging from 1 to 920 days. For times to expiration exceeding 200 days, the quantum walk model outperforms its classical counterpart in 67.72% of the analyzed cases. At shorter times to expiration, quantum walks do not provide a substantially improved framework over their classical counterpart. The increasing entropy of entanglement at longer times to expiration further suggests that the improved performance may be associated with stronger correlations between the modeled price dynamics and the internal coin dynamics. These results indicate that discrete-time quantum walks provide a promising framework for long-term option pricing and motivate further investigation of their use in financial modeling.
+
+arXiv categories: q-fin.ST, q-fin.GN, quant-ph
+]]></content:encoded>
+<pubDate>Fri, 04 Dec 2026 13:55:09 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 13:55:09 +0000</pubDate>
+</item>
+
+<item>
 <title>Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100</title>
 <link>https://arxiv.org/abs/2612.04972</link>
 <guid>https://arxiv.org/abs/2612.04972</guid>
 <content:encoded><![CDATA[
 <div> 大型语言模型 市场预测 前瞻性测试 外推行为 无预测能力
-<br><br>总结:
+<br /><br />总结:
 1. 研究对5个LLM进行了前瞻性测试，发现模型主要基于最新日收益率进行外推，而非学习历史模式。
 2. 历史信息权重衰减极快（半衰期约1.8天），增加历史窗口反而稀释了最新信息。
 3. 80%置信区间覆盖率低于理论值，未优于零中心区间。
@@ -20,7 +163,6 @@ Large language models (LLMs) are increasingly asked to read and forecast markets
 arXiv categories: cs.LG, cs.CL, q-fin.ST
 ]]></content:encoded>
 <pubDate>Thu, 03 Dec 2026 04:43:31 +0000</pubDate>
-<pubDate>Thu, 03 Dec 2026 04:43:31 +0000</pubDate>
 </item>
 <item>
 <title>Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts</title>
@@ -29,7 +171,7 @@ arXiv categories: cs.LG, cs.CL, q-fin.ST
 <content:encoded><![CDATA[
 <div> 期货预测, 合约选择, 展期, RMSE, 基准测试
 
-<br><br>总结:
+<br /><br />总结:
 1. 研究基于2021-2023年17个市场数据，对比跨合约预测与原始报价预测。
 2. 通过池化回归和展期贡献估计，总体RMSE降低1.59%。
 3. 在可标记窗口中，跨合约预测比原始报价预测多降1.01个百分点。
@@ -40,14 +182,13 @@ A forecast of a published commodity futures quote may be scored against a differ
 arXiv categories: cs.CE, econ.EM, q-fin.ST, stat.AP
 ]]></content:encoded>
 <pubDate>Wed, 02 Dec 2026 15:41:26 +0000</pubDate>
-<pubDate>Wed, 02 Dec 2026 15:41:26 +0000</pubDate>
 </item>
 <item>
 <title>Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization</title>
 <link>https://arxiv.org/abs/2612.02996</link>
 <guid>https://arxiv.org/abs/2612.02996</guid>
 <content:encoded><![CDATA[
-<div> 语言模型, 估计器, 面板数据, 偏差校准, 交叉拟合<br><br>总结:
+<div> 语言模型, 估计器, 面板数据, 偏差校准, 交叉拟合<br /><br />总结:
 *   研究了在短面板中修正AI生成协变量的有效性。
 *   设计感知的交叉拟合（反概率加权）能有效消除选择偏差，效率优于仅用设计加权的方法。
 *   时间污染会导致内生性，回归校准失效，而标签锚定整流器能保持估计中心化。
@@ -58,14 +199,13 @@ Language models turn corporate filings, earnings-call transcripts and news into 
 arXiv categories: cs.LG, q-fin.ST
 ]]></content:encoded>
 <pubDate>Wed, 02 Dec 2026 02:09:18 +0000</pubDate>
-<pubDate>Wed, 02 Dec 2026 02:09:18 +0000</pubDate>
 </item>
 <item>
 <title>Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration</title>
 <link>https://arxiv.org/abs/2612.02302</link>
 <guid>https://arxiv.org/abs/2612.02302</guid>
 <content:encoded><![CDATA[
-<div> 技术分析、策略测试、回归通道、无盈利、验证失败<br><br>总结:
+<div> 技术分析、策略测试、回归通道、无盈利、验证失败<br /><br />总结:
 1. 测试了零售平台流行的技术分析脚本与假设。
 2. 采用固定参数与标准对多种策略进行验证。
 3. 结果显示无任何策略支持盈利。
@@ -77,7 +217,6 @@ The most popular technical-analysis scripts on retail charting platforms are not
 arXiv categories: q-fin.TR, q-fin.ST
 ]]></content:encoded>
 <pubDate>Tue, 01 Dec 2026 17:45:44 +0000</pubDate>
-<pubDate>Tue, 01 Dec 2026 17:45:44 +0000</pubDate>
 </item>
 <item>
 <title>Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?</title>
@@ -85,12 +224,11 @@ arXiv categories: q-fin.TR, q-fin.ST
 <guid>https://arxiv.org/abs/2612.02021</guid>
 <content:encoded><![CDATA[
 <div> 端到端学习, 协方差模型, 长期约束, 投资组合优化, 做空暴露
-<br><br>总结: 研究发现长期约束导致协方差矩阵梯度稀疏，且长期训练会扭曲对市场风险的定价。实验显示，长期投资组合上无约束与长期训练风险相近；但长期训练在做空投资组合上表现差，仅允许少量做空即可消除一半额外风险。结论是使用简单无约束公式训练单一网络更优，无需约束层。 <div>
+<br /><br />总结: 研究发现长期约束导致协方差矩阵梯度稀疏，且长期训练会扭曲对市场风险的定价。实验显示，长期投资组合上无约束与长期训练风险相近；但长期训练在做空投资组合上表现差，仅允许少量做空即可消除一半额外风险。结论是使用简单无约束公式训练单一网络更优，无需约束层。 <div>
 End-to-end portfolio learning trains a covariance model directly on the realized risk of the portfolio it produces. When an investor cannot sell short, it feels natural to train with the same long-only optimizer used in practice. We test whether this alignment actually helps or whether forbidding short sales instead blocks the learning signal. Because a long-only minimum-variance portfolio holds only a small fraction of the stocks in a large market, small changes to the predicted risk or correlations of excluded stocks do not move the weights; as a result, most entries of the covariance matrix receive zero direct gradient during training. We test this effect over 26 years of US equities (2000-2025, 1,000 stocks per rebalance), comparing identical covariance networks trained under three rules: unconstrained (allowing short sales), long-only, and an intermediate limit allowing short exposure of up to 5% of capital. When tested on long-only portfolios, all three networks achieve nearly the same risk, with unconstrained and long-only training differing by less than 1% in variance. When tested on long-short portfolios, however, the long-only-trained network performs poorly, increasing realized variance by about 30% and trailing in 24 of 26 years. Allowing a total short exposure of up to 5% of capital during just ten additional training epochs removes approximately half of this excess variance, with little change in long-only risk. Comparing the learned matrices on simple long-short stock spreads shows that long-only training distorts how the model prices market risk (high- versus low-beta stocks), an error that stays hidden while constraints clamp the weights and surfaces as soon as short sales are allowed. Training a single covariance network using the simple unconstrained formula therefore works across mandates without the extra cost or blind spots of constrained-optimization layers.
 
 arXiv categories: q-fin.PM, cs.LG, q-fin.ST
 ]]></content:encoded>
-<pubDate>Tue, 01 Dec 2026 15:23:33 +0000</pubDate>
 <pubDate>Tue, 01 Dec 2026 15:23:33 +0000</pubDate>
 </item>
 <item>
@@ -99,12 +237,11 @@ arXiv categories: q-fin.PM, cs.LG, q-fin.ST
 <guid>https://arxiv.org/abs/2612.01061</guid>
 <content:encoded><![CDATA[
 <div> 第四矩估计, 极小极大, 偶核估计, 因子模型, 8阶矩界
-<br><br>总结: 针对资产组合第四矩无结构下极小极大速率难达的问题，分析偶核估计量。在已知基下，通过归一化利用中位数均值估计器实现统一相对误差控制。在因子模型中，仅需估计因子方向，误差与协方差估计误差和特征间隙相关。推导了HOSVD的期望Gram矩阵，给出与有效秩相关的1因子高斯下界。模拟表明非平稳性和极端日子使得高斯模型在中等样本量下仍具竞争力。 <div>
+<br /><br />总结: 针对资产组合第四矩无结构下极小极大速率难达的问题，分析偶核估计量。在已知基下，通过归一化利用中位数均值估计器实现统一相对误差控制。在因子模型中，仅需估计因子方向，误差与协方差估计误差和特征间隙相关。推导了HOSVD的期望Gram矩阵，给出与有效秩相关的1因子高斯下界。模拟表明非平稳性和极端日子使得高斯模型在中等样本量下仍具竞争力。 <div>
 We study uniform estimation of the portfolio fourth moment $m_4(w) = \mathbb{E}\langle w,x\rangle^4$ over weights $w\in\mathbb{R}^n$ of $n$ assets from $T$ i.i.d. observations. Without structure, the minimax rate $\sqrt{n/T}$ is attained only by exponential-time estimators, the sample cokurtosis tensor needs $T$ of order $n^2$ (sub-Gaussian case), and no polynomial-time procedure is known to succeed when $T$ is of order $n$. Motivated by even-core estimators, we analyze laws sign-symmetric in an orthogonal basis. In a known basis, normalizing $m_4(w)$ by the squared variance gives a quadratic form on the probability simplex, reducing uniform tensor control to entrywise matrix control: an $O(n^2T)$ median-of-means estimator attains uniform relative error $\sqrt{μ\log n/T}$ under eighth moments bounded by $μ$, matched by minimax lower bounds in $(n,T)$ for fixed $μ$ and jointly in $(n,μ,T)$ for $T\geμ\log n$. For an eigenbasis of an independent covariance estimate $\widehatΣ$ in a factor model with $r$ sign-symmetric factors and a rotation-invariant bulk, only the $r$ factor directions matter, adding error $\sqrt{μ_* r}\|\widehatΣ-Σ\|_{\mathrm{op}}/g$ on the scale $\|Σ\|_{\mathrm{op}}^2\|w\|^4$ ($g$ the eigengap). A one-factor Gaussian lower bound of order $\sqrt{nσ^2/(θT)}$ (for $T$ above a threshold of order $nσ^2θ/g^2$) links the rate to effective rank. We also derive the exact expectation of the HOSVD Gram matrix. Simulations confirm the contrast between relative and absolute scales and the bias floor without bulk rotation invariance, while studies on 49 daily industry portfolios show how non-stationarity and extreme-day concentration keep Gaussian and elliptical baselines competitive at moderate $T$.
 
 arXiv categories: math.ST, q-fin.PM, q-fin.RM, q-fin.ST
 ]]></content:encoded>
-<pubDate>Tue, 01 Dec 2026 06:09:49 +0000</pubDate>
 <pubDate>Tue, 01 Dec 2026 06:09:49 +0000</pubDate>
 </item>
 <item>
@@ -113,7 +250,7 @@ arXiv categories: math.ST, q-fin.PM, q-fin.RM, q-fin.ST
 <guid>https://arxiv.org/abs/2612.00542</guid>
 <content:encoded><![CDATA[
 <div> 高频数据, 极小化极大率, 波动率波动率, 跳跃补偿器, Itô半鞅
-<br><br>总结:
+<br /><br />总结:
 *   本文研究从高频Itô半鞅数据估计波动率波动率和杠杆的极小化极大率。
 *   在跳跃补偿器Blumenthal-Getoor范数指数β<2的标准非参数类中，极小化极大率为 $n^{-1/4} \vee n^{-(2-\beta)/4}$。
 *   跳跃项源于固定频率下的偏差平方根，若β≤1则无跳跃。
@@ -126,7 +263,6 @@ We determine the minimax rates for estimating the volatility of volatility $\lan
 arXiv categories: math.ST, q-fin.ST, stat.ME
 ]]></content:encoded>
 <pubDate>Mon, 30 Nov 2026 23:26:39 +0000</pubDate>
-<pubDate>Mon, 30 Nov 2026 23:26:39 +0000</pubDate>
 </item>
 <item>
 <title>Two Faces of Financial Chaos</title>
@@ -134,12 +270,11 @@ arXiv categories: math.ST, q-fin.ST, stat.ME
 <guid>https://arxiv.org/abs/2611.41833</guid>
 <content:encoded><![CDATA[
 <div> FCIX, VIX, Realized Disagreement, Tensor Index, Regime-switching Model
-<br><br>总结: FCIX衡量股票收益的相对分歧，区别于VIX。文章推导了其与张量指数的关系及敏感性。FCIX分解为隐含方差、楔形、共动及形式项。数据显示隐含方差占高混乱期方差42%。高混乱多源于分歧、共动减少或个股崩盘，非单纯VIX。状态切换模型显示市场混乱有爆发特征，且厚尾效应主要来自2020年3月。 <div>
+<br /><br />总结: FCIX衡量股票收益的相对分歧，区别于VIX。文章推导了其与张量指数的关系及敏感性。FCIX分解为隐含方差、楔形、共动及形式项。数据显示隐含方差占高混乱期方差42%。高混乱多源于分歧、共动减少或个股崩盘，非单纯VIX。状态切换模型显示市场混乱有爆发特征，且厚尾效应主要来自2020年3月。 <div>
 The VIX measures the implied volatility of a stock index, and it is silent when stocks move apart while the index stays calm. The financial chaos index (FCIX) measures the realized disagreement among the returns of all pairs of stocks, and this paper studies what the FCIX records that the VIX does not. The closed form of the FCIX equals the average pairwise disagreement of returns, and its exact relation to the tensor index, its sampling error and its sensitivity to the collapse of a single stock are derived. An exact accounting splits the monthly FCIX into implied index variance, a wedge between realized and implied market variance, the realized co-movement of stocks and a form term. For the 1,000 largest U.S.\ stocks over 1990--2025, implied variance accounts for 42\% of the variance of excess chaos. Between a third and a half of the high-chaos episodes are led by dispersion and not by the VIX, and such episodes occur throughout the sample. They arise from falling co-movement, from market turmoil beyond what index options price and, in one case, from the collapse of a single stock. Months in which the news concentrates on few themes have higher implied variance and higher realized co-movement but no more dispersion, and lagged news has no robust predictive content. A regime-switching model with exponential bursts describes the eras of market chaos, and its density-forecast gains over Gaussian benchmarks stem mostly from the fat tail revealed by March 2020.
 
 arXiv categories: q-fin.ST, econ.EM, physics.soc-ph, stat.AP
 ]]></content:encoded>
-<pubDate>Mon, 30 Nov 2026 18:33:21 +0000</pubDate>
 <pubDate>Mon, 30 Nov 2026 18:33:21 +0000</pubDate>
 </item>
 <item>
@@ -147,7 +282,7 @@ arXiv categories: q-fin.ST, econ.EM, physics.soc-ph, stat.AP
 <link>https://arxiv.org/abs/2611.41813</link>
 <guid>https://arxiv.org/abs/2611.41813</guid>
 <content:encoded><![CDATA[
-<div> Kalshi, 财报电话会议, NoLBERT, 预测, Brier得分<br><br>总结:
+<div> Kalshi, 财报电话会议, NoLBERT, 预测, Brier得分<br /><br />总结:
 1. **模型预测能力**：NoLBERT-Mentions通过阅读历史财报电话会议文本，能准确预测高管将使用的特定单词。该模型在预测2025-2026年数据时，Brier得分比仅依赖历史的模型提升2.7%，表现接近现代金融文本预训练模型。
 2. **市场动态**：将模型预测加入一周前的市场价格后，市场走势向模型预测靠拢。随着财报召开，模型与市场价格的分歧逐渐缩小直至一致。
 3. **交易获利**：基于模型与市场分歧进行的交易（做多模型做空价格）每份合同获利5.4美分（手续费后），显著高于仅基于价格交易的0.3美分。
@@ -157,7 +292,6 @@ Kalshi sells contracts that pay a dollar if a company's executives say a given w
 arXiv categories: q-fin.GN, cs.CL, q-fin.ST, q-fin.TR
 ]]></content:encoded>
 <pubDate>Mon, 30 Nov 2026 18:25:55 +0000</pubDate>
-<pubDate>Mon, 30 Nov 2026 18:25:55 +0000</pubDate>
 </item>
 <item>
 <title>Random Basket Quotes: Minimax Distributional Recovery and Price Estimation</title>
@@ -166,12 +300,11 @@ arXiv categories: q-fin.GN, cs.CL, q-fin.ST, q-fin.TR
 <content:encoded><![CDATA[
 <div> 多变量概率分布、篮子期权报价、极小极大风险、Wasserstein距离、静态复制
 
-<br><br>总结: 基于随机篮子报价恢复概率分布，其Wasserstein直径与最大价格区间相关。引入矩修正后，$L^2$误差与Sobolev范数有关。在$H^\alpha$球内，精确报价的极小极大$W_1$风险为$n^{-(\alpha+1)/d}+(\sigma^2/n)^{(\alpha+1)/(2\alpha+2d+3)}$。系统性误差$\epsilon$增加额外风险项。提出了结合局部重建与傅里叶矩的估计器，其凸对偶为静态复制问题。长篮子报价可估计联合分布及矩，但交换期权$(x_1-x_2)_+$的风险仅为$(\log n)^{-(\alpha+3/2)}$。 <div>
+<br /><br />总结: 基于随机篮子报价恢复概率分布，其Wasserstein直径与最大价格区间相关。引入矩修正后，$L^2$误差与Sobolev范数有关。在$H^\alpha$球内，精确报价的极小极大$W_1$风险为$n^{-(\alpha+1)/d}+(\sigma^2/n)^{(\alpha+1)/(2\alpha+2d+3)}$。系统性误差$\epsilon$增加额外风险项。提出了结合局部重建与傅里叶矩的估计器，其凸对偶为静态复制问题。长篮子报价可估计联合分布及矩，但交换期权$(x_1-x_2)_+$的风险仅为$(\log n)^{-(\alpha+3/2)}$。 <div>
 We study the recovery of a compactly supported multivariate probability law from random, possibly noisy basket-call prices. Exact quotes define a convex set of admissible laws, whose Wasserstein diameter equals the largest remaining price interval over Lipschitz claims. After a finite-dimensional moment correction, the $L^2$ pricing discrepancy is proportional to a homogeneous Sobolev norm of order $-(d+3)/2$. For densities in an $H^α$ ball, we establish the sharp minimax expected $W_1$ risk $n^{-(α+1)/d} +(ς^2/n)^{(α+1)/(2α+2d+3)}$, uniformly over bounded noise levels, including exact quotes. A bounded systematic quote error of size $ε$ adds the term $ε^{(α+1)/(α+(d+3)/2)}$. The upper bound is attained by a probability-valued estimator combining local reconstruction of the pricing surface with residual-corrected Fourier moments. For a given payoff, we characterize minimax price estimation at fixed positive noise through an $L^2$ modulus of continuity. Its convex dual is a penalized static replication problem, which yields an affine estimator attaining the minimax rate. Finally, long-only basket quotes identify the joint law and estimate every moment of the spread $x_1-x_2$ at the parametric rate, yet the exchange option $(x_1-x_2)_+$ has minimax risk of order $(\log n)^{-(α+3/2)}$, uniformly down to zero noise.
 
 arXiv categories: math.ST, q-fin.ST
 ]]></content:encoded>
-<pubDate>Mon, 30 Nov 2026 17:28:02 +0000</pubDate>
 <pubDate>Mon, 30 Nov 2026 17:28:02 +0000</pubDate>
 </item>
 <item>
@@ -179,9 +312,9 @@ arXiv categories: math.ST, q-fin.ST
 <link>https://arxiv.org/abs/2611.39911</link>
 <guid>https://arxiv.org/abs/2611.39911</guid>
 <content:encoded><![CDATA[
-<div> 层次风险平价、因果发现、有向无环图、骨架与边缘方向、投资组合配置<br><br>总结:
+<div> 层次风险平价、因果发现、有向无环图、骨架与边缘方向、投资组合配置<br /><br />总结:
 1. **研究目标**：将投资组合分配中的相关性矩阵替换为因果发现的有向无环图（DAG），评估其对绩效的影响。
-2. **实验设计**：在2007-2024年S&P 500数据上，比较标准HRP、仅用骨架和同时使用骨架及边缘方向的分配器。
+2. **实验设计**：在2007-2024年S&amp;P 500数据上，比较标准HRP、仅用骨架和同时使用骨架及边缘方向的分配器。
 3. **主要结论**：因果图未提高夏普比率，骨架反而降低了表现，但边缘方向抵消了这一负面影响。
 4. **机制分析**：边缘方向的作用在于去除共同市场因子。
 5. **统计显著性**：由于搜索偏差，最终结果在统计上不显著。 <div>
@@ -190,7 +323,6 @@ Hierarchical portfolio allocators typically take the return correlation matrix a
 arXiv categories: q-fin.PM, cs.LG, q-fin.ST, stat.ML
 ]]></content:encoded>
 <pubDate>Sun, 29 Nov 2026 17:34:25 +0000</pubDate>
-<pubDate>Sun, 29 Nov 2026 17:34:25 +0000</pubDate>
 </item>
 <item>
 <title>Earnings Price Discovery Outside Regular Hours: Evidence from S&amp;P 1500 Releases, 2016-2026</title>
@@ -198,8 +330,8 @@ arXiv categories: q-fin.PM, cs.LG, q-fin.ST, stat.ML
 <guid>https://arxiv.org/abs/2611.39750</guid>
 <content:encoded><![CDATA[
 <div> 收益发布 盘后交易 价格反应 统计显著性 市场微观结构
-<br><br>总结:
-1. 研究覆盖2016-2026年S&P 1500公司收益发布，分析其对价格反应的影响。
+<br /><br />总结:
+1. 研究覆盖2016-2026年S&amp;P 1500公司收益发布，分析其对价格反应的影响。
 2. 盘后交易份额增长缓慢且统计不显著，尽管交易量份额翻倍，但事件成交量份额仍稳定在7-10%。
 3. 次日上午的反应份额翻倍，但部分增长被早期开盘价“过时”所高估。
 4. 2024-2026年官方开盘价反映的收益份额显著增加，与小公司和大公司趋势一致。
@@ -209,19 +341,16 @@ Trading outside regular hours has grown over the past decade. We test whether it
 arXiv categories: q-fin.TR, q-fin.PM, q-fin.ST
 ]]></content:encoded>
 <pubDate>Sun, 29 Nov 2026 15:13:32 +0000</pubDate>
-<pubDate>Sun, 29 Nov 2026 15:13:32 +0000</pubDate>
 </item>
 <item>
 <title>When Does Learning Improve Correlation Mixtures for Value-at-Risk and Expected Shortfall?</title>
 <link>https://arxiv.org/abs/2611.39301</link>
 <guid>https://arxiv.org/abs/2611.39301</guid>
 <content:encoded><![CDATA[
-
 Does learning the weights of two correlation estimators improve one-day Value-at-Risk and Expected Shortfall forecasts over equal mixing? Using a retrospective evaluation of four portfolios of exchange-traded funds over 3,772 dates, we find that the incremental improvement from learning mixture weights over equal mixing is statistically inconclusive, even for the stock--bond portfolio, where the learned mixture substantially improves forecast accuracy relative to the equally weighted correlation estimator. These findings distinguish the benefits of combining correlation estimators from the additional value of learning their weights. We establish that two conditional loss laws can have identical endpoint forecasts and expected endpoint-score differences yet different optimal interior mixture weights. We further characterize the population-optimal weight along the variance-mixture forecast ray and examine direct-score training under common margins. In a known-margin simulation with fixed unconditional state probabilities, stronger state information improves the relative realized forecast performance of a ridge learner with driver interactions, whereas the corresponding gains for a boosted-stump learner are inconclusive under normal innovations and deteriorate under Student-$t_5$ innovations. Even with exact knowledge of the conditional endpoint-score difference, the sigmoid weighting rule incurs substantial expected regret relative to the feasible optimum. These results highlight the importance of distinguishing signal quality, weight selection, and feasible-family restrictions when evaluating adaptive forecast combinations.
 
 arXiv categories: q-fin.RM, q-fin.ST
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 04:02:31 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 04:02:31 +0000</pubDate>
 </item>
 <item>
@@ -229,12 +358,10 @@ arXiv categories: q-fin.RM, q-fin.ST
 <link>https://arxiv.org/abs/2611.39297</link>
 <guid>https://arxiv.org/abs/2611.39297</guid>
 <content:encoded><![CDATA[
-
 Portfolio backtests turn model decisions into returns through assumptions about trading, cash income, and costs. We examine how these assumptions shape model comparisons while using the same prices and portfolio decisions in each accounting comparison. QuantCortex separates portfolio construction from execution and valuation. Under baseline accounting, new holdings begin earning returns after execution. We study a fund rotation strategy and compare gradient boosting with simple trading rules across sector and country funds. Both studies revisit market histories available during development. Crediting a new allocation with returns from before execution can improve or worsen apparent performance and reverse strategy rankings. Cash income, trading costs, and the model seed also influence the comparisons. The rotation strategy's arithmetic decomposition traces its shortfall in mean return relative to cash to allocation and trading costs that outweigh positive contributions from passive exposure and exposure timing. Resampling consecutive dates together gives pointwise intervals for accounting effects, conditional on each study's models, portfolio decisions, and seeds. Interpreting a model's performance begins with the rules that translate its decisions into holdings and returns.
 
 arXiv categories: cs.LG, q-fin.PM, q-fin.ST
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 03:55:56 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 03:55:56 +0000</pubDate>
 </item>
 <item>
@@ -242,12 +369,10 @@ arXiv categories: cs.LG, q-fin.PM, q-fin.ST
 <link>https://arxiv.org/abs/2611.39245</link>
 <guid>https://arxiv.org/abs/2611.39245</guid>
 <content:encoded><![CDATA[
-
 Financial time series exhibit recurring local shapes that differ in duration and amplitude. We propose normProDTW, a divergence that combines amplitude normalization, dynamic time warping (DTW), vertical flipping, and regularized Procrustes superimposition, and use it to construct, without supervision, a pattern dictionary of observed curves shared across timeframes from 1 to 1,440 one-minute observations. On market series built from FTSE 100 and Nikkei 225 constituents, the dictionary reconstructs an unseen test period more accurately on average than dictionaries based on DTW, Euclidean distance, or a k-Shape-based distance, with greater inter-element dissimilarity, and matches the accuracy of amplitude-normalized DTW with 50 elements using approximately 17--28 elements. Each occurrence records its element, orientation, timeframe, duration, and range, giving an inspectable discrete description of price paths that could be used by language models to generate market commentary.
 
 arXiv categories: cs.LG, q-fin.ST, stat.ML
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 02:18:43 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 02:18:43 +0000</pubDate>
 </item>
 <item>
@@ -255,12 +380,10 @@ arXiv categories: cs.LG, q-fin.ST, stat.ML
 <link>https://arxiv.org/abs/2611.39172</link>
 <guid>https://arxiv.org/abs/2611.39172</guid>
 <content:encoded><![CDATA[
-
 Identifying market regimes helps characterise changing market conditions and informs allocation and risk decisions. Self-supervised learning offers a way to learn market structure without predefined regime labels, but whether its representations transfer across asset classes remains unclear. Existing studies use different data and evaluation procedures, making it difficult to distinguish representation quality from evaluation choices. We introduce FinRegimeBench, a benchmark for testing whether learned representations improve cross-asset regime identification beyond simple correlation and volatility features. It compares methods under shared evaluation rules and examines their sensitivity to the protocol and market period. In the primary comparison, some methods show modest average gains, but their lack of persistence across periods limits the evidence for a general advantage over simple features. These findings highlight evaluation design and temporal robustness as central to assessing progress in financial representation learning. The benchmark provides a reproducible basis for comparing methods and assessing which apparent improvements are robust.
 
 arXiv categories: cs.LG, q-fin.ST
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 00:10:54 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 00:10:54 +0000</pubDate>
 </item>
 <item>
@@ -268,12 +391,10 @@ arXiv categories: cs.LG, q-fin.ST
 <link>https://arxiv.org/abs/2611.38999</link>
 <guid>https://arxiv.org/abs/2611.38999</guid>
 <content:encoded><![CDATA[
-
 A randomness beacon provides cryptographic protocols with a publicly verifiable source of unbiased randomness for tasks such as selection, challenge generation, and auditing. Financial data is an attractive entropy source for such beacons because it is publicly observable, difficult to predict, and, in some markets, generated continuously. Prior work has characterized the entropy in daily stock closing prices, limiting beacon production to once per trading day. We introduce a beacon that draws entropy from trading data across a configurable window of time, and uses an entropy-based circuit breaker to fail when entropy is insufficient. Each trade-to-trade price change contributes one bit, its sign, and we quantify the entropy of each window with a conservative lower bound, keeping a margin against manipulation of the market data. We demonstrate that Binance cryptocurrency trading markets could have enabled a beacon every 5 minutes without failing once across the entire year 2025. Finally, we adapt the security analysis of an existing delay-based beacon protocol to our use case.
 
 arXiv categories: cs.CR, q-fin.ST, q-fin.TR
 ]]></content:encoded>
-<pubDate>Sat, 28 Nov 2026 17:38:15 +0000</pubDate>
 <pubDate>Sat, 28 Nov 2026 17:38:15 +0000</pubDate>
 </item>
 <item>
@@ -281,12 +402,10 @@ arXiv categories: cs.CR, q-fin.ST, q-fin.TR
 <link>https://arxiv.org/abs/2611.38974</link>
 <guid>https://arxiv.org/abs/2611.38974</guid>
 <content:encoded><![CDATA[
-
 We develop a semiparametric framework for forecasting extreme conditional Value-at-Risk (VaR) and Expected Shortfall (ES) using intraday return curves rather than daily summary statistics. Under a functional location-scale model, the conditional mean and volatility of next-day returns are estimated by local linear regression, while extreme tail risk is estimated through the Hill estimator and Weissman extrapolation applied to standardized residuals. We establish consistency and asymptotic normality under stationary, ergodic functional processes and show that location and scale estimation is asymptotically negligible relative to the extreme-value step. Monte Carlo experiments confirm that the feasible estimator approaches its oracle counterpart as probability levels become more extreme and tails become heavier, whereas operator estimation remains a significant source of error at moderate levels. A decade-long out-of-sample application to the iShares S&amp;P 500 Value ETF using one-minute bid-ask data shows that the functional model achieves the most accurate unconditional coverage among five competing specifications at the 99.5% level. During market stress, it is the only model passing both conditional coverage and dynamic quantile tests. Its advantage thus lies in the timing rather than the average magnitude of extreme forecasts: GARCH-EVT achieves a lower average joint VaR-ES loss, while the functional model remains conservative in calm markets. These findings highlight the ability of intraday price curves to improve tail-risk forecast dynamics during stress episodes and motivate hybrid specifications combining parametric volatility filters with functional high-frequency information.
 
 arXiv categories: stat.ME, q-fin.RM, q-fin.ST
 ]]></content:encoded>
-<pubDate>Sat, 28 Nov 2026 16:51:26 +0000</pubDate>
 <pubDate>Sat, 28 Nov 2026 16:51:26 +0000</pubDate>
 </item>
 <item>
@@ -294,12 +413,10 @@ arXiv categories: stat.ME, q-fin.RM, q-fin.ST
 <link>https://arxiv.org/abs/2611.38845</link>
 <guid>https://arxiv.org/abs/2611.38845</guid>
 <content:encoded><![CDATA[
-
 Household wealth is more concentrated at the top than household consumption. In weighted surveys for Australia, Germany, Italy, and the Netherlands, the fitted consumption tail index exceeds the wealth index, and three of four index gaps survive a prespecified multiple-comparison adjustment. Benchmark heterogeneous-agent models cannot reproduce this ranking: whenever optimal consumption remains above a fixed positive fraction of wealth, a Pareto-type wealth tail keeps the consumption tail at least as heavy, a Pareto trap. The restriction extends to a finitely lived overlapping-generations economy. Calibrated to each eligible wealth index, the benchmark's untargeted consumption predictions miss all four point estimates.
 
 arXiv categories: econ.TH, math.PR, q-fin.ST
 ]]></content:encoded>
-<pubDate>Sat, 28 Nov 2026 14:17:59 +0000</pubDate>
 <pubDate>Sat, 28 Nov 2026 14:17:59 +0000</pubDate>
 </item>
 <item>
@@ -307,12 +424,10 @@ arXiv categories: econ.TH, math.PR, q-fin.ST
 <link>https://arxiv.org/abs/2611.38494</link>
 <guid>https://arxiv.org/abs/2611.38494</guid>
 <content:encoded><![CDATA[
-
 Longer training histories can improve a machine-learning forecast without making it more accurate than a linear alternative. We examine this distinction using linear regressions and extreme gradient boosting (XGBoost) with matched predictors, forecast dates, and refitting schedules. Daily forecasts for 21 selected instruments target five-session Garman--Klass range variance over 1,715 dates from 2 January 2020 through 28 October 2026. With 18 common supplied features, expanding rather than rolling estimation produces an $85.45\%$ reduction in the realized XGBoost-18-minus-OLS-18 quasi-likelihood (QLIKE) gap, while linear regression retains lower loss. A three-predictor comparison gives the same ranking. Correcting log-scale forecasts with previously observed forecast errors attenuates the realized history interaction, but the change is imprecisely estimated. Moreover, 2020 accounts for $76.5\%$ of the signed history interaction, while smaller negative interactions remain in exploratory post-2020 comparisons. The history-specific procedure interaction is descriptive and its full-period precision is sensitive to serial dependence: tests using longer HAC bandwidths do not reject zero, and the basic 22-date block interval includes zero. The findings show why predictor matching, operational retransformation, and temporal stability should be assessed together when interpreting gains from longer estimation histories.
 
 arXiv categories: stat.ML, cs.LG, q-fin.ST
 ]]></content:encoded>
-<pubDate>Sat, 28 Nov 2026 04:02:33 +0000</pubDate>
 <pubDate>Sat, 28 Nov 2026 04:02:33 +0000</pubDate>
 </item>
 <item>
@@ -320,15 +435,12 @@ arXiv categories: stat.ML, cs.LG, q-fin.ST
 <link>https://arxiv.org/abs/2611.38469</link>
 <guid>https://arxiv.org/abs/2611.38469</guid>
 <content:encoded><![CDATA[
-
 In an overparameterized HMM, additional fitted states may be weakly occupied, behaviorally redundant, or unstable rather than representing new dynamics. Therefore, selecting the optimal number of hidden states requires distinguishing nominal states from genuinely distinct latent structure. We propose a novel method called the Behavioral-Complexity Model-Order Selection (BCMOS). It combines posterior state occupancy with a similarity measure that incorporates both emission and transition behaviors. The method yields an effective behavioral state count \(K_{\mathrm{BEH}}\) that is evaluated across candidate orders $K$ to form an effective-complexity curve and converted into a nominal model-order estimate using segmented regression and stability of the estimated breakpoint across a grid of behavioral weights. The diagnostic experiments and theoretical analysis identify scalar compression as an important limitation of the current procedure. Applying this methodology to the MSFT limit order book dataset, BCMOS selects a parsimonious interior order \(K=15\), while BIC attains its minimum at the upper candidate boundary \(K=30\). Overall, behavioral complexity provides a complementary perspective on HMM order selection by focusing on the emergence of distinct latent structure rather than likelihood improvement alone.
 
 arXiv categories: stat.ML, cs.LG, math.ST, q-fin.ST
 ]]></content:encoded>
 <pubDate>Sat, 28 Nov 2026 03:12:42 +0000</pubDate>
-<pubDate>Sat, 28 Nov 2026 03:12:42 +0000</pubDate>
 </item>
-
 <item>
 <title>Graph-Informed Deep Factor Model for Statistical Arbitrage</title>
 <link>https://arxiv.org/abs/2611.34209</link>

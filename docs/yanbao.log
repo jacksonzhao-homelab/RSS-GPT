@@ -154,3 +154,21 @@ Summarized using glm-4.7-flash
 Append: [估值周报：市场情绪修复，科创、中小盘估值明显回升](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202611301832204731)
 append_entries: 5
 Finish: 2026-12-05 03:41:58.632020
+------------------------------------------------------
+Started: 2026-12-12 11:47:00.690343
+Existing_entries: 26
+Fetching from file://docs/yanbao_raw.xml
+Token length: 1182
+Summarized using glm-4.7-flash
+Append: [资金流跟踪系列（二十四）：融资大幅回流，ETF转为净流出](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612091832509535)
+Token length: 1418
+Summarized using glm-4.7-flash
+Append: [资产配置跟踪周报：市场冲高回落，风格再平衡仍在进行](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612081832487346)
+Token length: 1542
+Summarized using glm-4.7-flash
+Append: [中国消费行业每周观点：风格继续有利，个股机会增多](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612081832469886)
+Token length: 269
+Summarized using glm-4.7-flash
+Append: [12月第1周立体投资策略周报：A股短期情绪指标重返历史高位](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612071832442029)
+append_entries: 4
+Finish: 2026-12-12 11:48:51.221695

@@ -236,3 +236,21 @@ Append: [Generalised Market Impact for Equities and Derivatives](https://arxiv.o
 Append: [Robust Nash Equilibria in Competitive Investment and Consumption Games with Relative Performance](https://arxiv.org/abs/2611.36589)
 append_entries: 14
 Finish: 2026-12-05 03:40:58.784003
+------------------------------------------------------
+Started: 2026-12-12 11:45:26.025314
+Existing_entries: 54
+Fetching from file://docs/arxiv-qfin-pm-raw.xml
+Token length: 1224
+Summarized using glm-4.7-flash
+Append: [Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance](https://arxiv.org/abs/2612.15702)
+Token length: 1687
+Summarized using glm-4.7-flash
+Append: [Learning tilt intensity and direction in end-to-end portfolio optimization with dual-space governance](https://arxiv.org/abs/2612.12578)
+Token length: 1361
+Summarized using glm-4.7-flash
+Append: [Environmental, Social, and Governance-aware portfolio investing in the presence of the risk-free asset and cardinality constraint](https://arxiv.org/abs/2612.09652)
+Token length: 1784
+Summarized using glm-4.7-flash
+Append: [Implementing Portfolio Weights Across Time Scales: A Spectral Multiresolution Framework for Strategic and Tactical Sleeves](https://arxiv.org/abs/2612.08253)
+append_entries: 4
+Finish: 2026-12-12 11:47:00.114129

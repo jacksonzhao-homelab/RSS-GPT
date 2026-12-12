@@ -233,3 +233,36 @@ Append: [Don't Model the Price, Model the Investors: Price Forecasting through A
 Append: [The Graded Kilobyte: Assembling a Commodity Market for AI Inference](https://arxiv.org/abs/2611.35740)
 append_entries: 15
 Finish: 2026-12-05 03:46:01.541962
+------------------------------------------------------
+Started: 2026-12-12 11:48:51.246421
+Existing_entries: 60
+Fetching from file://docs/arxiv-qfin-tr-raw.xml
+Token length: 1393
+Summarized using glm-4.7-flash
+Append: [Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach](https://arxiv.org/abs/2612.16128)
+Token length: 1178
+Summarized using glm-4.7-flash
+Append: [Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework](https://arxiv.org/abs/2612.12087)
+Token length: 1014
+Summarized using glm-4.7-flash
+Append: [Common shock multivariate Hawkes processes and multiscale statistical calibration](https://arxiv.org/abs/2612.11615)
+Token length: 1384
+Summarized using glm-4.7-flash
+Append: [Forecasting Index Rebalancing with Private Inventories](https://arxiv.org/abs/2612.11507)
+Token length: 1779
+Summarized using glm-4.7-flash
+Append: [Cost-aware inventory control in RFQ markets](https://arxiv.org/abs/2612.10372)
+Summarization failed, append the original article
+error: Error code: 429 - {'error': {'code': '1305', 'message': '该模型当前访问量过大，请您稍后再试'}}
+Append: [Bounds on Trading Exposure in Event Contracts: Position Limits, Accountability Levels, and Incentives to Influence Outcomes](https://arxiv.org/abs/2612.10349)
+Token length: 1740
+Summarized using glm-4.7-flash
+Append: [One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly](https://arxiv.org/abs/2612.09851)
+Token length: 600
+Summarized using glm-4.7-flash
+Append: [Context Trading in the G20 Context](https://arxiv.org/abs/2612.08823)
+Token length: 1784
+Summarized using glm-4.7-flash
+Append: [Implementing Portfolio Weights Across Time Scales: A Spectral Multiresolution Framework for Strategic and Tactical Sleeves](https://arxiv.org/abs/2612.08253)
+append_entries: 9
+Finish: 2026-12-12 11:52:50.032269

@@ -282,3 +282,36 @@ Append: [Estimation History and Retransformation in Machine-Learning Range-Varia
 Append: [Model Order Selection for Overparameterized Hidden Markov Models](https://arxiv.org/abs/2611.38469)
 append_entries: 21
 Finish: 2026-12-05 03:25:26.020295
+------------------------------------------------------
+Started: 2026-12-12 11:43:08.880138
+Existing_entries: 73
+Fetching from file://docs/arxiv-qfin-st-raw.xml
+Token length: 1393
+Summarized using glm-4.7-flash
+Append: [Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach](https://arxiv.org/abs/2612.16128)
+Token length: 1861
+Summarized using glm-4.7-flash
+Append: [When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions](https://arxiv.org/abs/2612.14486)
+Token length: 1018
+Summarized using glm-4.7-flash
+Append: [Semantic Dispersion in Earnings Conference Calls and Stock Market Reactions](https://arxiv.org/abs/2612.14020)
+Token length: 1595
+Summarized using glm-4.7-flash
+Append: [Performance as a Path: Function-on-Scalar and Scalar-on-Function Regression for Comparing Trading-Strategy Backtest Paths](https://arxiv.org/abs/2612.13072)
+Token length: 1374
+Summarized using glm-4.7-flash
+Append: [Invisible Hand Theorem at Walras's Bourse](https://arxiv.org/abs/2612.12276)
+Token length: 1780
+Summarized using glm-4.7-flash
+Append: [Fractional distributions and polynomially tilted stable law](https://arxiv.org/abs/2612.12082)
+Token length: 1014
+Summarized using glm-4.7-flash
+Append: [Common shock multivariate Hawkes processes and multiscale statistical calibration](https://arxiv.org/abs/2612.11615)
+Token length: 1512
+Summarized using glm-4.7-flash
+Append: [Structural Attention and Sentiment](https://arxiv.org/abs/2612.09376)
+Token length: 1322
+Summarized using glm-4.7-flash
+Append: [Beyond classical diffusion: Do quantum walks improve the characterization of option prices?](https://arxiv.org/abs/2612.07502)
+append_entries: 9
+Finish: 2026-12-12 11:45:26.001832
