@@ -254,3 +254,24 @@ Summarized using glm-4.7-flash
 Append: [Implementing Portfolio Weights Across Time Scales: A Spectral Multiresolution Framework for Strategic and Tactical Sleeves](https://arxiv.org/abs/2612.08253)
 append_entries: 4
 Finish: 2026-12-12 11:47:00.114129
+------------------------------------------------------
+Started: 2026-12-19 01:04:56.076760
+Existing_entries: 58
+Fetching from file://docs/arxiv-qfin-pm-raw.xml
+Token length: 1569
+Summarized using glm-4.7-flash
+Append: [Conic Reformulations and Lagrangian Decomposition for the Multiproduct Newsvendor Problem with a Fixed-Cost Budget Constraint](https://arxiv.org/abs/2612.28446)
+Token length: 1770
+Summarized using glm-4.7-flash
+Append: [On the Geometry of Signal-Driven Allocations: Between Mean-Variance and Isotropy](https://arxiv.org/abs/2612.26674)
+Token length: 1396
+Summarized using glm-4.7-flash
+Append: [LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction](https://arxiv.org/abs/2612.23417)
+Token length: 1068
+Summarized using glm-4.7-flash
+Append: [Can a Fund Deliver a Forecast?](https://arxiv.org/abs/2612.23261)
+Token length: 1805
+Summarized using glm-4.7-flash
+Append: [Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation](https://arxiv.org/abs/2612.19974)
+append_entries: 5
+Finish: 2026-12-19 01:07:01.843631

@@ -5,16 +5,101 @@
 <link>https://arxiv.org/list/q-fin.TR/recent</link>
 
 <item>
+<title>Oligopolistic Kyle Models: Discrete-Time Limits and Continuous-Time Admissibility</title>
+<link>https://arxiv.org/abs/2612.25661</link>
+<guid>https://arxiv.org/abs/2612.25661</guid>
+<content:encoded><![CDATA[
+<div> Kyle模型, 不完全竞争, 线性均衡, 离散时间, 连续时间
+
+<br><br>总结:
+1.  研究离散时间Kyle模型，证明知情交易者观察或不观察噪音时线性均衡的存在唯一性及收敛率。
+2.  通过信念过程解决连续时间价格不适定问题，区分有限变异与无限变异均衡。
+3.  证明连续时间均衡是离散时间均衡的精确极限。
+4.  给出有限变异策略的信息基础，基于噪音可观测性。
+5.  发现不完全竞争导致临时价格冲击和负自相关，且可容许性使利润从知情交易者转移至做市商。 <div>
+We study Kyle-type models with imperfect competition among market makers. In discrete time we prove existence and uniqueness of linear equilibria both when the informed trader observes noise trades and when noise is not observable, and we derive explicit convergence rates as the number of trading periods increases. To resolve the ill-posedness of prices in continuous time, we formulate equilibria in terms of a belief process, obtaining two versions depending on admissibility, namely the finite-variation restriction on the informed trader's strategy class and the unrestricted case with a martingale component. We show that the continuous-time equilibria arise as precise limits of their discrete-time counterparts, thereby giving the finite-variation restriction an informational foundation based on noise observability. Under imperfect competition, temporary price impact and negative autocorrelation arise, and admissibility shifts profits from the informed trader to market makers.
+
+arXiv categories: q-fin.TR, q-fin.MF
+]]></content:encoded>
+<pubDate>Wed, 16 Dec 2026 00:09:21 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 00:09:21 +0000</pubDate>
+</item>
+<item>
+<title>Probabilistic mid-price forecasting with relative order book representations</title>
+<link>https://arxiv.org/abs/2612.21695</link>
+<guid>https://arxiv.org/abs/2612.21695</guid>
+<content:encoded><![CDATA[
+<div> RelaLOB模型 订单簿预测 流动性提供 相对坐标 市场微观结构
+<br><br>总结: 1. 针对跨股票流动性提供校准难题，提出RelaLOB模型。 2. 模型通过相对坐标、窗口注意力和双边分支分离运动与方向。 3. 上海面板测试显示，RelaLOB优于基准，主要通过校准运动活动起效。 4. 深度信息辅助静态报价，双边分支在特定时段和股票上增益明显。 5. 纳斯达克对比显示，窄价差时线性模型占优，宽价差时模型仅校准活动。 6. 结论是应根据报价动态匹配模型复杂度，使用相对输入进行风险管理。 <div>
+Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks. Existing workflows either leak unit mismatch or collapse spreads under adaptive scaling, while models entangle coordinates with bilateral history. To separate both effects, the Relative-state Limit Order Book predictor (RelaLOB) pairs relative coordinates with window attention and a bid-ask branch. Controlled ablations and score decompositions across six Shanghai panels show RelaLOB beats z-scores and individual benchmarks mostly by calibrating movement activity. Depth shares remain informative on static quotes, whereas branch gains favor training stocks and quieter sessions over 33 days. Contrasting NASDAQ regimes bound these mechanisms: static one-tick books favor linear logit, while wider spreads and slower clocks leave RelaLOB calibrating only activity. Forecasters should therefore match complexity to quote dynamics, separate movement from direction, and apply relative inputs to risk monitoring.
+
+arXiv categories: q-fin.TR
+]]></content:encoded>
+<pubDate>Mon, 14 Dec 2026 07:55:08 +0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 07:55:08 +0000</pubDate>
+</item>
+<item>
+<title>Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation</title>
+<link>https://arxiv.org/abs/2612.19711</link>
+<guid>https://arxiv.org/abs/2612.19711</guid>
+<content:encoded><![CDATA[
+<div> 限价订单簿模拟器, PAR-FM, 订单规模适应, ABIDES, 行为约束<br><br>总结: 本文提出PAR-FM方法，用于在限价订单簿模拟器中适应新的订单规模。该方法通过生成无行动轨迹和动作偏差实现模型更新。在ABIDES实验中，仅更新PAR-FM适配器在128个上下文下实现了较低的均方绝对误差（0.4788）且无无行动漂移。此外，PAR-FM在适应前显著降低了错误，并在公共数据上评估了模型的保真度与行为约束。 <div>
+A limit order book simulator may need to support new order sizes after its no-action dynamics have been calibrated. We introduce Passive-Action Residual Flow Matching (PAR-FM), which generates a stochastic no-action trajectory and an action-dependent deviation from the same market history and initial noise. An action gate allows the response model to be updated while the passive generator stays fixed. In ABIDES, we adapt pretrained models to four previously unseen market-order sizes and evaluate their responses against paired simulator outcomes. With 128 adaptation contexts, updating only the PAR-FM adapter gives a normalized new-action mean absolute error of 0.4788 and zero no-action drift. Fully updating a joint conditional flow model gives a lower error of 0.4707 and a drift of 0.3236. Across three adaptation budgets, PAR-FM reduces its own pre-adaptation error by 10.7--13.7\%. In a separate ABIDES label-fraction study, the joint model has lower error at 1--25\% supervision. On LOBench-derived snapshots and FI-2010, we evaluate passive fidelity and train action responses using prescribed behavioral constraints. These public-data diagnostics measure how the model behaves under those constraints. The paired ABIDES experiments quantify response accuracy within the specified simulator.
+
+arXiv categories: cs.LG, q-fin.TR
+]]></content:encoded>
+<pubDate>Sat, 12 Dec 2026 06:55:08 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 06:55:08 +0000</pubDate>
+</item>
+<item>
+<title>The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact</title>
+<link>https://arxiv.org/abs/2612.19340</link>
+<guid>https://arxiv.org/abs/2612.19340</guid>
+<content:encoded><![CDATA[
+<div> 知情交易者, Kyle模型, 价格影响, 贝叶斯推断, 信息租金
+
+<br><br>总结:
+1. 研究将推理模型置于知情交易者角色，测试其对Kyle模型的理解。
+2. 仅告知模型做市商推断信息，无法预测价格影响，导致过度交易。
+3. 增加描述做市商信念随价值变化的语句，能恢复预测并减少极端订单。
+4. 失败根源在于第一步：识别推断。缺乏理解会导致过度交易。
+5. 在理论中，不理解推断会导致交易者过度交易，引入摩擦可产生唯一均衡。 <div>
+An informed trader earns its information rent only if it understands how its own orders move the price. In Kyle (1985) that impact exists because the market maker reads order flow as a signal. We place reasoning language models in the insider's role and separate three steps that equilibrium analysis takes together: recognising that the market maker infers from orders, computing the price impact this implies, and choosing the optimal order given it. Given the impact coefficients, the model solves the four-round problem exactly or plays the exact myopic rule. Told only that a Bayesian market maker prices order flow, it predicts that its own order will not move the price, and a fifth to a third of its orders exceed five times its advantage. In five pre-registered experiments, one sentence describing how the market maker expects informed orders to vary with the value restores the predicted impact and removes most extreme orders; stating that the pricing rule is fixed has no effect. Given the market maker's belief in numbers, the model computes the exact impact and best-responds, whatever share of the impact is informational. The failure is in the first step. In theory this is the step that matters: in Kyle's market, cursedness and information projection leave the insider's order unchanged, while a trader who expects no inference over-trades without bound. With a mechanical friction, such a trader has a unique equilibrium, can lose money despite perfect information, and is separated from an overconfident trader by the composition of price impact.
+
+arXiv categories: econ.GN, q-fin.TR
+]]></content:encoded>
+<pubDate>Fri, 11 Dec 2026 20:07:22 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 20:07:22 +0000</pubDate>
+</item>
+<item>
+<title>Market Making and Informed Trading: Leakage of Information and Adverse Selection</title>
+<link>https://arxiv.org/abs/2612.18365</link>
+<guid>https://arxiv.org/abs/2612.18365</guid>
+<content:encoded><![CDATA[
+<div> 知情交易者, 做市商, 信息泄露, 逆向选择, 均衡
+<br><br>总结:
+1. 模型研究了知情交易者与无法区分订单类型的垄断做市商之间的均衡。
+2. 无信号时，做市商通过相对于库存倾斜报价来减轻逆向选择成本。
+3. 使用信号会导致信息泄露，提升知情者估计但增加做市商的成本。
+4. 当泄露成本超过收益时，做市商选择不使用信号。 <div>
+We characterize the equilibrium between an informed trader and a monopolist market maker who cannot distinguish informed orders from the orders of price-sensitive uninformed traders. The informed trader has private information about the drift of the asset's fundamental value, which we call the signal, and responds optimally to the quotes. The market maker anticipates this response when she sets her quotes and decides how much to pay for the signal. In equilibrium, she mitigates adverse selection costs without the signal when she skews her quotes with respect to her inventory. When she uses the signal, her quotes leak her information to the informed trader. The leak can improve his estimate and increase the market maker's adverse selection costs, and, in some cases, the cost of the leak exceeds the benefit of better-informed quotes, so she prefers not to use the signal.
+
+arXiv categories: q-fin.TR
+]]></content:encoded>
+<pubDate>Fri, 11 Dec 2026 11:28:12 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 11:28:12 +0000</pubDate>
+</item>
+
+<item>
 <title>Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach</title>
 <link>https://arxiv.org/abs/2612.16128</link>
 <guid>https://arxiv.org/abs/2612.16128</guid>
 <content:encoded><![CDATA[
-<div> 知情交易 信息不对称 PIN 信息传输框架 信息事件<br><br>总结: 本文针对知情交易导致的信息不对称问题，提出一种信息传输框架。该框架将信息事件状态作为输入，买卖订单数量作为输出，并定义了正确估计事件类型的概率及从订单推断的信息量两个新参数。通过对500多只美股17年数据的计算与分析，文章探讨了这些参数的趋势及其与PIN的关系。结果显示，该方法能有效补充并扩展现有方法，深化对信息不对称的理解。 <div>
+<div> 知情交易 信息不对称 PIN 信息传输框架 信息事件<br /><br />总结: 本文针对知情交易导致的信息不对称问题，提出一种信息传输框架。该框架将信息事件状态作为输入，买卖订单数量作为输出，并定义了正确估计事件类型的概率及从订单推断的信息量两个新参数。通过对500多只美股17年数据的计算与分析，文章探讨了这些参数的趋势及其与PIN的关系。结果显示，该方法能有效补充并扩展现有方法，深化对信息不对称的理解。 <div>
 Informed trading, where some participants act on private information unavailable to others, creates information asymmetries that undermine fairness in financial markets. Several models have been developed to estimate the probability of informed trading (PIN) from trading data. While PIN quantifies the fraction of trades based on private information, it does not offer detailed insights on daily information events. In this paper, we introduce an information transmission framework to model and analyze informed trading. Within this framework, the transmission channel inputs are the underlying states of information events on trading days, while its outputs are the number of buy and sell orders. We define and calculate two parameters that shed more light on informed trading: the probability of correct estimation of various information event types and the amount of information about the event types that can be inferred from the number of buy and sell orders. Using seventeen years of trading history of over five hundred US stocks, we calculate these parameters and explore their trends, as well as their possible relations with PIN. The results demonstrate that the introduced approach complements and expands the existing methods for better understanding and characterizing information asymmetry and informed trades in financial markets.
 
 arXiv categories: eess.SP, q-fin.ST, q-fin.TR
 ]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 04:57:58 +0000</pubDate>
 <pubDate>Thu, 10 Dec 2026 04:57:58 +0000</pubDate>
 </item>
 <item>
@@ -23,17 +108,16 @@ arXiv categories: eess.SP, q-fin.ST, q-fin.TR
 <guid>https://arxiv.org/abs/2612.12087</guid>
 <content:encoded><![CDATA[
 <div> 被动限价单, 逆向选择, 生存模型, 序列编码器, Mamba
-<br><br>总结:
-<br>被动限价单执行面临知情交易者的逆向选择，且传统Transformer模型计算成本过高。
-<br>本文提出动态竞争风险生存框架，同时预测订单成交时机与是否被逆向选择。
-<br>对比了GRU、Transformer、GRU-Transformer和Mamba四种编码器，所有模型均提升时机识别精度。
-<br>毒性检测效果随时间跨度变化，长期收益因样本稀缺而减弱，无单一模型最优。
-<br>线性时间Mamba模型在实时交易中小批量处理最快，回测中毒性成本降低幅度最大。 <div>
+<br /><br />总结:
+<br />被动限价单执行面临知情交易者的逆向选择，且传统Transformer模型计算成本过高。
+<br />本文提出动态竞争风险生存框架，同时预测订单成交时机与是否被逆向选择。
+<br />对比了GRU、Transformer、GRU-Transformer和Mamba四种编码器，所有模型均提升时机识别精度。
+<br />毒性检测效果随时间跨度变化，长期收益因样本稀缺而减弱，无单一模型最优。
+<br />线性时间Mamba模型在实时交易中小批量处理最快，回测中毒性成本降低幅度最大。 <div>
 Passive limit order execution exposes traders to adverse selection: informed counterparties fill orders just before unfavorable price moves. Prior work models fill timing or toxicity separately, and dominant Transformer-based approaches incur $O(L^{2})$ re-evaluation cost prohibitive for live order management. We present a dynamic competing-risks survival framework that jointly models when an order fills and whether the fill will be adversely selected, re-evaluating both as the limit order book updates. Within this framework, we compare four sequence encoders: GRU, Transformer, GRU-Transformer, and Mamba. All improve fill-timing discrimination substantially over an uninformed baseline, while toxicity detection proves horizon-dependent: gains are large at short markout horizons and vanish where a long horizon coincides with a scarce toxic class. No encoder leads on both objectives. The linear-time Mamba encoder is the strongest operational candidate: it is fastest at the small batch sizes characteristic of live order management, and in a passive-order backtest it delivers the largest reduction in toxic cost.
 
 arXiv categories: q-fin.TR, cs.LG, q-fin.CP, stat.ML
 ]]></content:encoded>
-<pubDate>Mon, 07 Dec 2026 21:09:43 +0000</pubDate>
 <pubDate>Mon, 07 Dec 2026 21:09:43 +0000</pubDate>
 </item>
 <item>
@@ -42,12 +126,11 @@ arXiv categories: q-fin.TR, cs.LG, q-fin.CP, stat.ML
 <guid>https://arxiv.org/abs/2612.11615</guid>
 <content:encoded><![CDATA[
 <div> 多变量点过程 随机跳跃大小 延迟共同冲击 Hawkes激增 大数定律
-<br><br>总结:文章提出了一种结合外生（随机延迟的共同冲击）和内生（Hawkes激增）依赖性的多变量点过程模型。在局部平稳性下，建立了大数定律和经验协变矩阵的收敛性，给出了显式极限。提出了同时拟合签名图和Epps效应的矩估计法。应用于德国电力价格，发现依赖性主要由延迟共同冲击驱动。 <div>
+<br /><br />总结:文章提出了一种结合外生（随机延迟的共同冲击）和内生（Hawkes激增）依赖性的多变量点过程模型。在局部平稳性下，建立了大数定律和经验协变矩阵的收敛性，给出了显式极限。提出了同时拟合签名图和Epps效应的矩估计法。应用于德国电力价格，发现依赖性主要由延迟共同冲击驱动。 <div>
 We introduce a multivariate point process model with random jump sizes that combines two sources of dependence: an exogenous one, generated by Poisson-like common shocks whose effects reach the different components with random delays, and an endogenous one, generated by Hawkes excitation. In a locally stationary regime with time-varying baseline, we establish a law of large numbers and the convergence of the empirical covariation matrix computed at any sampling scale and lag that are small compared with the observation horizon. The limit is explicit and separates the contributions of individual jumps and of delayed common shocks. This yields a method-of-moments estimator that fits simultaneously signature plots and the Epps effect across time scales. As an application, we consider German intraday electricity prices of consecutive delivery hours. We establish that their dependence is primarily driven by delayed common shocks rather than cross-excitation.
 
 arXiv categories: math.ST, q-fin.ST, q-fin.TR
 ]]></content:encoded>
-<pubDate>Mon, 07 Dec 2026 18:18:59 +0000</pubDate>
 <pubDate>Mon, 07 Dec 2026 18:18:59 +0000</pubDate>
 </item>
 <item>
@@ -56,12 +139,11 @@ arXiv categories: math.ST, q-fin.ST, q-fin.TR
 <guid>https://arxiv.org/abs/2612.11507</guid>
 <content:encoded><![CDATA[
 <div> 指数再平衡, 贝叶斯均衡, 价格影响, 预测损失, 交易策略
-<br><br>总结: 指数再平衡改变成分股权重，引发跟踪基金交易，为交易者提供获利机会。模型考虑两名交易者利用公共预测和观察对手订单推断持仓。研究构建了两个完美贝叶斯均衡，用预期净成本减少衡量预测损失。当价格影响持续阈值接近时，微小的预测误差会导致大幅交易调整，引发显著收益差异。实证测试显示，该模型能准确预测回报，尤其在阈值附近表现稳健。 <div>
+<br /><br />总结: 指数再平衡改变成分股权重，引发跟踪基金交易，为交易者提供获利机会。模型考虑两名交易者利用公共预测和观察对手订单推断持仓。研究构建了两个完美贝叶斯均衡，用预期净成本减少衡量预测损失。当价格影响持续阈值接近时，微小的预测误差会导致大幅交易调整，引发显著收益差异。实证测试显示，该模型能准确预测回报，尤其在阈值附近表现稳健。 <div>
 Index rebalancing changes the stocks in an index or their weights. In turn, funds that track it trade after the change announcement. These changes give traders a chance to profit by getting ahead of the funds. Consider two traders who trade twice and then must close their positions. Each knows its own initial holdings but learns about its rival's from observed orders. Public forecasts of index membership guide their views of future returns. We construct two perfect Bayesian equilibria. We measure forecast loss by the reduction in expected net cost when one trader corrects orders based on a wrong forecast. The rival keeps its rules for trades and for inferring holdings. As the share of price impact that lasts to the next trade nears a threshold set by costs, small errors in the current return forecast can call for large trade changes and gains in one equilibrium. The other does not show this effect. This contrast holds near the threshold under small changes in common costs or small Gaussian execution noise. We derive exact gains and the best initial trade change subject to a size limit. We test post-announcement return forecasts with estimates of MSCI flows and stock returns over fifteen US review cycles, keeping calibration fixed from training data. Daily forecasts, added over time, track cumulative returns closely.
 
 arXiv categories: q-fin.MF, math.OC, q-fin.TR
 ]]></content:encoded>
-<pubDate>Mon, 07 Dec 2026 17:08:08 +0000</pubDate>
 <pubDate>Mon, 07 Dec 2026 17:08:08 +0000</pubDate>
 </item>
 <item>
@@ -70,12 +152,11 @@ arXiv categories: q-fin.MF, math.OC, q-fin.TR
 <guid>https://arxiv.org/abs/2612.10372</guid>
 <content:encoded><![CDATA[
 <div> 库存干预, 自我融资, 部分重置, 策略对比, 定价基准
-<br><br>总结: 本文开发自我融资框架，将库存视为控制随机游走并评估部分重置。利用RFQ引擎与独立验证对比常规与重置控制器。结果显示重置控制器费用低、库存少、暴露低，但常规控制器平均PnL更高。研究区分干预表现，提供了可复现基准。 <div>
+<br /><br />总结: 本文开发自我融资框架，将库存视为控制随机游走并评估部分重置。利用RFQ引擎与独立验证对比常规与重置控制器。结果显示重置控制器费用低、库存少、暴露低，但常规控制器平均PnL更高。研究区分干预表现，提供了可复现基准。 <div>
 Inventory intervention links a dealer's current exposure to future quoting opportunities and trading costs. We develop a self-financing framework that treats inventory as a controlled walker and evaluates partial exchange resets through continuation values. We then isolate the contribution of the intervention rule by matching predictive information, quote-price rules, parameter packages, and admissible inventory against a conventional basis-aware band. The prospectively specified synthetic study uses an offline RFQ execution engine, equal 24-package tuning budgets, independent validation, two held-out opponent structures, and \FinalPaths{} independent price/customer paths. Across \FinalSessions{} policy executions, the primary mean PnL is \PrimaryBandMean{} for the conventional controller and \PrimaryResetMean{} for the reset controller. The paired difference is \PrimaryGap{} currency units per session, with a stratified path-bootstrap 95\% interval [\PrimaryLow{}, \PrimaryHigh{}]. The conventional controller earns more mean PnL in this comparison, while the reset controller pays lower fees, carries lower squared inventory and loading-exposure proxies, and achieves a less negative descriptive fifth PnL percentile. The analysis derives the self-financing reduction, finite-model improvement conditions, Brownian diagnostic costs, and conditional response bounds. By retaining earlier positive comparisons alongside the matched-package results, the study shows how parameter selection and exposure affect the interpretation of apparent reset gains. The resulting benchmark provides a reproducible way to distinguish intervention performance from advantages elsewhere in the trading policy.
 
 arXiv categories: physics.soc-ph, eess.SY, math.OC, q-fin.CP, q-fin.TR
 ]]></content:encoded>
-<pubDate>Mon, 07 Dec 2026 05:31:26 +0000</pubDate>
 <pubDate>Mon, 07 Dec 2026 05:31:26 +0000</pubDate>
 </item>
 <item>
@@ -83,12 +164,10 @@ arXiv categories: physics.soc-ph, eess.SY, math.OC, q-fin.CP, q-fin.TR
 <link>https://arxiv.org/abs/2612.10349</link>
 <guid>https://arxiv.org/abs/2612.10349</guid>
 <content:encoded><![CDATA[
-
 A trader's expected settlement gain from influencing the outcome of a binary event contract depends on the number of contracts held. An exchange may instead express its position controls in dollars at risk. We compare published controls and derive the quantities permitted by stake and contract-count limits calibrated to the same worst-case winning profit. Using public executions and open interest, we bound the acquisition cost and face amount of a fully funded position. In one presidential speech market, a word contract carried more than USD 86,000 in closing face amount on the YES side, while all YES purchases together cost about USD 952. In an initial sample of 520 earnings-call word contracts, reported purchases ruled out the ordinary USD 25,000 per-strike accountability level on both sides under the acquisition-cost interpretation. For a second sample of 174 contracts, the test specified in a timestamped protocol left one YES side unresolved. A post hoc bound on simultaneously outstanding contracts, checked against minute observations and executions, ruled out a position of that size there as well. Account ownership and the effect of a speaker's actions on settlement probabilities remain unobserved.
 
 arXiv categories: q-fin.TR
 ]]></content:encoded>
-<pubDate>Mon, 07 Dec 2026 05:04:00 +0000</pubDate>
 <pubDate>Mon, 07 Dec 2026 05:04:00 +0000</pubDate>
 </item>
 <item>
@@ -97,7 +176,7 @@ arXiv categories: q-fin.TR
 <guid>https://arxiv.org/abs/2612.09851</guid>
 <content:encoded><![CDATA[
 <div> 量化金融, 强化学习, GRPO, 执行优化, 成本归一化
-<br><br>总结:
+<br /><br />总结:
 1. GRPO在更新前对奖励进行标准化。
 2. 这导致优化目标偏离，将大额订单视为等权重，忽略了其成本权重。
 3. 理论上GRPO比最优执行成本高5.0%，比RLOO高12.7%，主要牺牲了最紧急订单。
@@ -108,19 +187,17 @@ Reinforcement learning is widely used in quantitative finance, from execution an
 arXiv categories: q-fin.TR, cs.LG
 ]]></content:encoded>
 <pubDate>Sun, 06 Dec 2026 16:20:07 +0000</pubDate>
-<pubDate>Sun, 06 Dec 2026 16:20:07 +0000</pubDate>
 </item>
 <item>
 <title>Context Trading in the G20 Context</title>
 <link>https://arxiv.org/abs/2612.08823</link>
 <guid>https://arxiv.org/abs/2612.08823</guid>
 <content:encoded><![CDATA[
-<div> 原创概念, 国际贸易模型, 市场出清, 中欧贸易, 动态分析<br><br>总结: 本文应用原创概念构建了描述国际贸易的综合模型。该模型基于完全市场出清原则，包含对平衡状态的描述、寻找最小超额供给的算法以及协调供需结构的方法，旨在确保国际贸易公平。利用该模型，文章分析了2019年至2022年中国与主要欧洲生产性经济体的贸易情况，并展示了动态分析结果。 <div>
+<div> 原创概念, 国际贸易模型, 市场出清, 中欧贸易, 动态分析<br /><br />总结: 本文应用原创概念构建了描述国际贸易的综合模型。该模型基于完全市场出清原则，包含对平衡状态的描述、寻找最小超额供给的算法以及协调供需结构的方法，旨在确保国际贸易公平。利用该模型，文章分析了2019年至2022年中国与主要欧洲生产性经济体的贸易情况，并展示了动态分析结果。 <div>
 The paper contains a productive application of original concept for world trading description. The comprehensive model created on this ground with the criterion of complete market clearing, a constructive description of all equilibrium states, an original algorithm for finding equilibrium with the smallest excess supply and a method of coordinating the structures of demand and supply, under which international trade is fair, was used to analyze the trade of China with main European productive economies. We present the results of the dynamics analysis for 2019--2022.
 
 arXiv categories: q-fin.TR
 ]]></content:encoded>
-<pubDate>Sat, 05 Dec 2026 12:08:28 +0000</pubDate>
 <pubDate>Sat, 05 Dec 2026 12:08:28 +0000</pubDate>
 </item>
 <item>
@@ -129,7 +206,7 @@ arXiv categories: q-fin.TR
 <guid>https://arxiv.org/abs/2612.08253</guid>
 <content:encoded><![CDATA[
 <div> 投资组合路径, 多分辨率分解, 战略与战术, 实施成本, 低通滤波
-<br><br>总结:
+<br /><br />总结:
 1. 提出利用线性多分辨率分解将目标权重分解为不同尺度分量，解耦组合构建与实施。
 2. 二次交易成本导致最优实施呈低通滤波特性，零频率模式由战略袖口持有。
 3. 模型推导出交叉频率，决定资金在战略与战术袖口间的分配主导权。
@@ -139,9 +216,7 @@ We develop a framework for implementing a desired portfolio path across temporal
 arXiv categories: q-fin.TR, math.OC, q-fin.PM
 ]]></content:encoded>
 <pubDate>Fri, 04 Dec 2026 19:52:14 +0000</pubDate>
-<pubDate>Fri, 04 Dec 2026 19:52:14 +0000</pubDate>
 </item>
-
 <item>
 <title>The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets</title>
 <link>https://arxiv.org/abs/2612.05866</link>

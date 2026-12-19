@@ -315,3 +315,34 @@ Summarized using glm-4.7-flash
 Append: [Beyond classical diffusion: Do quantum walks improve the characterization of option prices?](https://arxiv.org/abs/2612.07502)
 append_entries: 9
 Finish: 2026-12-12 11:45:26.001832
+------------------------------------------------------
+Started: 2026-12-19 01:02:12.185081
+Existing_entries: 82
+Fetching from file://docs/arxiv-qfin-st-raw.xml
+Token length: 1307
+Summarized using glm-4.7-flash
+Append: [TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans](https://arxiv.org/abs/2612.26164)
+Token length: 1699
+Summarized using glm-4.7-flash
+Append: [Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback](https://arxiv.org/abs/2612.26143)
+Token length: 1914
+Summarized using glm-4.7-flash
+Append: [Field theory and intrinsic metric of the implied volatility surface](https://arxiv.org/abs/2612.25552)
+Token length: 1396
+Summarized using glm-4.7-flash
+Append: [LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction](https://arxiv.org/abs/2612.23417)
+Token length: 794
+Summarized using glm-4.7-flash
+Append: [Corporate Bond Valuation with Machine Learning: Model Choice and Investment Performance](https://arxiv.org/abs/2612.21541)
+Token length: 983
+Summarized using glm-4.7-flash
+Append: [The CDS-Bond Basis in Mature Markets and Implications for Russia](https://arxiv.org/abs/2612.20291)
+Token length: 1312
+Summarized using glm-4.7-flash
+Append: [Hyperbolic Geometry of Correlation](https://arxiv.org/abs/2612.20289)
+Filter: [What Can Machine Learning Learn About Bitcoin's Next-Day Direction?](https://arxiv.org/abs/2612.18797)
+Token length: 855
+Summarized using glm-4.7-flash
+Append: [Expected Returns and Large Language Models](https://arxiv.org/abs/2612.17923)
+append_entries: 8
+Finish: 2026-12-19 01:04:56.047243

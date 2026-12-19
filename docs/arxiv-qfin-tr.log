@@ -266,3 +266,24 @@ Summarized using glm-4.7-flash
 Append: [Implementing Portfolio Weights Across Time Scales: A Spectral Multiresolution Framework for Strategic and Tactical Sleeves](https://arxiv.org/abs/2612.08253)
 append_entries: 9
 Finish: 2026-12-12 11:52:50.032269
+------------------------------------------------------
+Started: 2026-12-19 01:09:19.523481
+Existing_entries: 69
+Fetching from file://docs/arxiv-qfin-tr-raw.xml
+Token length: 1028
+Summarized using glm-4.7-flash
+Append: [Oligopolistic Kyle Models: Discrete-Time Limits and Continuous-Time Admissibility](https://arxiv.org/abs/2612.25661)
+Token length: 1100
+Summarized using glm-4.7-flash
+Append: [Probabilistic mid-price forecasting with relative order book representations](https://arxiv.org/abs/2612.21695)
+Token length: 1340
+Summarized using glm-4.7-flash
+Append: [Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation](https://arxiv.org/abs/2612.19711)
+Token length: 1604
+Summarized using glm-4.7-flash
+Append: [The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact](https://arxiv.org/abs/2612.19340)
+Token length: 909
+Summarized using glm-4.7-flash
+Append: [Market Making and Informed Trading: Leakage of Information and Adverse Selection](https://arxiv.org/abs/2612.18365)
+append_entries: 5
+Finish: 2026-12-19 01:10:53.189288
