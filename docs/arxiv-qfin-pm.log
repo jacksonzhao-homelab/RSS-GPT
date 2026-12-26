@@ -275,3 +275,33 @@ Summarized using glm-4.7-flash
 Append: [Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation](https://arxiv.org/abs/2612.19974)
 append_entries: 5
 Finish: 2026-12-19 01:07:01.843631
+------------------------------------------------------
+Started: 2026-12-26 02:09:58.828093
+Existing_entries: 63
+Fetching from file://docs/arxiv-qfin-pm-raw.xml
+Token length: 1148
+Summarized using glm-4.7-flash
+Append: [Similar Returns, Similar Holdings? A Partial Membership Approach to Comparing Mutual Funds](https://arxiv.org/abs/2612.41277)
+Token length: 600
+Summarized using glm-4.7-flash
+Append: [Thermodynamics of Asset Allocation](https://arxiv.org/abs/2612.41262)
+Token length: 1323
+Summarized using glm-4.7-flash
+Append: [Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction](https://arxiv.org/abs/2612.40368)
+Token length: 1526
+Summarized using glm-4.7-flash
+Append: [Periodic Performance Evaluation, Rebalancing Costs, and Fund Risk Taking](https://arxiv.org/abs/2612.39081)
+Token length: 1361
+Summarized using glm-4.7-flash
+Append: [How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors](https://arxiv.org/abs/2612.31948)
+Token length: 1667
+Summarized using glm-4.7-flash
+Append: [Rank-dependent utility maximization under a variance constraint](https://arxiv.org/abs/2612.31908)
+Token length: 1192
+Summarized using glm-4.7-flash
+Append: [Beyond regulatory VaR: The impact of internal ES on portfolio selection](https://arxiv.org/abs/2612.30892)
+Token length: 1744
+Summarized using glm-4.7-flash
+Append: [Building AI Agents for Nonstationary Environments in Finance and Beyond](https://arxiv.org/abs/2612.30728)
+append_entries: 8
+Finish: 2026-12-26 02:15:17.162888

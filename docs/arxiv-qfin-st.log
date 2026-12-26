@@ -346,3 +346,42 @@ Summarized using glm-4.7-flash
 Append: [Expected Returns and Large Language Models](https://arxiv.org/abs/2612.17923)
 append_entries: 8
 Finish: 2026-12-19 01:04:56.047243
+------------------------------------------------------
+Started: 2026-12-26 02:02:42.810383
+Existing_entries: 90
+Fetching from file://docs/arxiv-qfin-st-raw.xml
+Token length: 1148
+Summarized using glm-4.7-flash
+Append: [Similar Returns, Similar Holdings? A Partial Membership Approach to Comparing Mutual Funds](https://arxiv.org/abs/2612.41277)
+Token length: 600
+Summarized using glm-4.7-flash
+Append: [Thermodynamics of Asset Allocation](https://arxiv.org/abs/2612.41262)
+Token length: 1323
+Summarized using glm-4.7-flash
+Append: [Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction](https://arxiv.org/abs/2612.40368)
+Token length: 913
+Summarized using glm-4.7-flash
+Append: [Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices](https://arxiv.org/abs/2612.40219)
+Token length: 1458
+Summarized using glm-4.7-flash
+Append: [Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets](https://arxiv.org/abs/2612.39882)
+Token length: 1278
+Summarized using glm-4.7-flash
+Append: [Kernel conditional factor models](https://arxiv.org/abs/2612.39817)
+Token length: 1945
+Summarized using glm-4.7-flash
+Append: [Online portfolio selection with regret $O(d \log T)$ in memory and time per round independent of $T$](https://arxiv.org/abs/2612.38058)
+Token length: 1166
+Summarized using glm-4.7-flash
+Append: [Entropy and Randomness of Financial Time Series: Models, Tests, Applications](https://arxiv.org/abs/2612.36754)
+Token length: 1645
+Summarized using glm-4.7-flash
+Append: [Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision](https://arxiv.org/abs/2612.36065)
+Token length: 1546
+Summarized using glm-4.7-flash
+Append: [Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model](https://arxiv.org/abs/2612.35397)
+Token length: 916
+Summarized using glm-4.7-flash
+Append: [Parameter Selection for Topological Data Analysis of Financial Market Instabilities](https://arxiv.org/abs/2612.31824)
+append_entries: 11
+Finish: 2026-12-26 02:09:58.796214

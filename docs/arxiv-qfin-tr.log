@@ -287,3 +287,36 @@ Summarized using glm-4.7-flash
 Append: [Market Making and Informed Trading: Leakage of Information and Adverse Selection](https://arxiv.org/abs/2612.18365)
 append_entries: 5
 Finish: 2026-12-19 01:10:53.189288
+------------------------------------------------------
+Started: 2026-12-26 02:19:18.911940
+Existing_entries: 74
+Fetching from file://docs/arxiv-qfin-tr-raw.xml
+Token length: 1771
+Summarized using glm-4.7-flash
+Append: [How Fair Can Auto-Deleveraging Be Without Increasing Risk?](https://arxiv.org/abs/2612.40535)
+Token length: 1915
+Summarized using glm-4.7-flash
+Append: [The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency](https://arxiv.org/abs/2612.40434)
+Token length: 1341
+Summarized using glm-4.7-flash
+Append: [Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers](https://arxiv.org/abs/2612.39489)
+Token length: 1645
+Summarized using glm-4.7-flash
+Append: [Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision](https://arxiv.org/abs/2612.36065)
+Token length: 1361
+Summarized using glm-4.7-flash
+Append: [How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors](https://arxiv.org/abs/2612.31948)
+Token length: 1417
+Summarized using glm-4.7-flash
+Append: [Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book](https://arxiv.org/abs/2612.31148)
+Token length: 1489
+Summarized using glm-4.7-flash
+Append: [A Kyle-Back mean-field model with a large population of insiders](https://arxiv.org/abs/2612.30973)
+Token length: 1021
+Summarized using glm-4.7-flash
+Append: [Engineered Price Integration and Locally Formed Trading: Evidence from Onchain Perpetuals](https://arxiv.org/abs/2612.34649)
+Token length: 1425
+Summarized using glm-4.7-flash
+Append: [The Verified Limit Order Book: Formal Proofs, Near-Zero Extraction Tax, and Asynchronous Shells for Market Simulation](https://arxiv.org/abs/2612.29770)
+append_entries: 9
+Finish: 2026-12-26 02:24:59.845075

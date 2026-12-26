@@ -199,3 +199,27 @@ Summarized using glm-4.7-flash
 Append: [12月行业指数基金轮动策略月报](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612131832672552)
 append_entries: 7
 Finish: 2026-12-19 01:09:19.489616
+------------------------------------------------------
+Started: 2026-12-26 02:15:17.791007
+Existing_entries: 37
+Fetching from file://docs/yanbao_raw.xml
+Token length: 169
+Summarized using glm-4.7-flash
+Append: [行业轮动ETF策略周报](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612221832980783)
+Token length: 1177
+Summarized using glm-4.7-flash
+Append: [策略周评：资金流跟踪系列（二十六）-活跃资金情绪仍存](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612221832961110)
+Token length: 261
+Summarized using glm-4.7-flash
+Append: [12月第3周立体投资策略周报：红利情绪处历史相对高位](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612211832950747)
+Token length: 1068
+Summarized using glm-4.7-flash
+Append: [投资策略：A股股票型ETF市场回顾与资金流向观察](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612211832935472)
+Token length: 483
+Summarized using glm-4.7-flash
+Append: [每周主题、产业趋势交易复盘和展望：题材轮动提速，关注OpenAI相关端侧](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612211832928142)
+Token length: 1419
+Summarized using glm-4.7-flash
+Append: [策略周报：等待成长风格切换信号](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612201832924656)
+append_entries: 6
+Finish: 2026-12-26 02:19:18.875609
