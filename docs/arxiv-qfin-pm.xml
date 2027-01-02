@@ -5,17 +5,119 @@
 <link>https://arxiv.org/list/q-fin.PM/recent</link>
 
 <item>
+<title>The Cost of Waiting When Mean Reversion Fails to Pay What Investors Capture after Execution and Costs</title>
+<link>https://arxiv.org/abs/2612.49486</link>
+<guid>https://arxiv.org/abs/2612.49486</guid>
+<content:encoded><![CDATA[
+<div> 关键词：配对交易, 均值回归, 交易成本, 投资者收益, 实证分析
+<br><br>总结:
+1. 研究配对交易策略，分析2008至2026年间ETF和加密货币的均值回归现象。
+2. 实证显示，投资者仅能捕获原价差的11%，远低于理论87%的恢复率。
+3. 延迟执行和交易成本吞噬了大部分收益，且市场压力下表现更差。
+4. 仅在价差极小时盈利，长期持有无改善，随机波动易产生虚假信号。
+5. 结论是历史价格恢复并非投资者获利的充分证据。 <div>
+A pairs trade buys one of two similar assets when it appears undervalued and sells the other. It earns a profit if the gap between their prices closes, a movement known as mean reversion. This paper examines how much of such a recovery an investor can retain after delayed execution and trading costs. We apply one trading rule to more than one hundred pairs of exchange-traded funds and cryptocurrencies between 2008 and 2026. Some prices do recover, but investors receive only a small part of the recovery. Where the recovery was larger than chance can explain, prices covered 87% of the original gap on average, whereas positions that were opened and closed one day after the trading signals captured only 11% of it. Most of the movement took place before a position could be opened or was lost before it could be closed, and even low trading costs eliminated the remaining gain. Recoveries beyond chance occurred only where the price gaps, and with them the potential profits, were small. A high share of profitable trades proved to be weak evidence of a recovery, because random price movements led to a similar share. Longer holding periods did not improve the average result, and market stress indicated larger temporary losses without a reliably higher return. We conclude that a recovery in historical prices is not sufficient evidence of a profit for the investor. The findings are exploratory and suggest four tests for strategies that rely on mean reversion. The tests examine the economic reason for convergence, the evidence of a recovery, the part that an investor can capture and the profit that remains after costs.
+
+arXiv categories: q-fin.RM, q-fin.MF, q-fin.PM, q-fin.TR, stat.AP
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 23:31:38 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 23:31:38 +0000</pubDate>
+</item>
+<item>
+<title>The Price of Protection Against Adverse Residual Correlations</title>
+<link>https://arxiv.org/abs/2612.47527</link>
+<guid>https://arxiv.org/abs/2612.47527</guid>
+<content:encoded><![CDATA[
+<div> 最小方差组合, 最坏情况方差, 相关性, 重新分配, 保护策略
+
+<br><br>总结:
+1. 文章定义了基于优化相关矩阵的最坏情况方差，并推导出不低估它的简单公式及最佳保证。
+2. 保护策略有两种：紧缩限制和重新分配。重新分配优于紧缩，能提供紧缩无法实现的保护。
+3. 重新分配成本随保护量平方增长，小保护极便宜；紧缩限制成本与量成正比。
+4. 美股实证显示，重新分配在五次决策中有四次减半最坏情况方差，并降低了约30%实际方差。 <div>
+Our study concerns a manager who has been asked to protect a minimum-variance portfolio against correlations that prove worse than estimated. Protection means a reduction in worst-case variance, where the worst case keeps each asset's variance and its covariance with an index of the same assets and lets the remaining (residual) correlations turn as adverse as possible. Worst-case variance is defined by an optimisation over correlation matrices, not by a formula. We derive a simple formula that never understates it, give the best possible guarantee of its accuracy and show when a portfolio chosen with it is truly optimal. To our knowledge all three are new. To obtain protection the manager can tighten the limit on total long and short positions (gross tightening) or keep it and change the mix of holdings (reallocation). Either remedy raises the portfolio's estimated variance, and the percentage increase is the price of protection. Reallocation delivers every level of protection that gross tightening can and never at a higher price. It also delivers protection that gross tightening cannot. A small amount of protection typically costs very little under reallocation because the price grows with the square of the amount. Under gross tightening a fund at its limit typically pays in proportion to the amount. In an application to United States equities reallocation halved worst-case variance at four decisions in five and gross tightening at fewer than one in ten. Where reallocation did so, it lowered realised variance by about 30%.
+
+arXiv categories: q-fin.PM
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 00:48:58 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 00:48:58 +0000</pubDate>
+</item>
+<item>
+<title>A Hilbert space perspective on the virtue of complexity in return prediction</title>
+<link>https://arxiv.org/abs/2612.47386</link>
+<guid>https://arxiv.org/abs/2612.47386</guid>
+<content:encoded><![CDATA[
+<div> 复杂模型, 收益预测, 夏普比率, 随机傅里叶特征, 岭回归<br><br>总结: 作者批评了Kelly, Malamud and Zhou (2024)关于复杂模型提升夏普比率的框架存在结构性局限，指出其系统性成分无法收敛。提出无限维模型，证明基于岭回归的策略夏普比率收敛于线性策略上确界，在低信噪比下渐近成立，并要求收缩项缓慢消失，数值实验支持该结论。 <div>
+Recently, complex models have been applied successfully to return prediction and the construction of trading strategies, with the Sharpe ratio increasing with model complexity. Kelly, Malamud and Zhou (2024) analyse this \emph{virtue of complexity} through a sequence of finite-dimensional models, and empirically demonstrate the success of trading strategies based on random Fourier features. We show that their theoretical framework has structural limitations. It assumes stochastic coefficients independent of the signals, and a specific scaling of the coefficients and signals with the number of parameters. We prove that, with an additional linear nesting condition, the systematic components of the finite-dimensional models cannot converge in probability, putting in doubt their interpretation as increasingly rich approximations of a true returns model. When we assume an infinite-dimensional model consistent with random feature and kernel methods, we prove that the Sharpe ratios of timing strategies based on ridge regression approximations converge in probability to the supremum of the Sharpe ratios of all linear timing strategies with coefficients in any space over which we minimise in the ridge regression. The result is exact for Gaussian signals and asymptotic in the low signal-to-noise ratio limit. In line with the standard theory of Tikhonov regularisation, and in contrast to the non-vanishing shrinkage of Kelly, Malamud and Zhou (2024), we require the shrinkage to vanish sufficiently slowly as the sample and parameter counts go to infinity, and the parameter count can grow arbitrarily quickly in the sample count. Numerical experiments support our theoretical results.
+
+arXiv categories: q-fin.PM, math.PR, math.ST, q-fin.ST
+]]></content:encoded>
+<pubDate>Tue, 29 Dec 2026 21:33:19 +0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 21:33:19 +0000</pubDate>
+</item>
+<item>
+<title>Apparent predictability and hidden dynamics of imperfectly observed valuation gaps</title>
+<link>https://arxiv.org/abs/2612.46849</link>
+<guid>https://arxiv.org/abs/2612.46849</guid>
+<content:encoded><![CDATA[
+<div> 估值缺口, 朗之万系统, 可预测性, 瞬态分量, 货币平价
+<br><br>总结: 文章将估值缺口建模为具有稳态、扩散、不可逆循环和残差的朗之万系统。瞬态分量会掩盖真实动态并提高可见修正速度，但可通过协方差分析区分持久与瞬态成分。在ETF溢价中，瞬态分量主导日间变化，修正缓慢，创造赎回仅受持久分量影响。货币平价偏差和基金中观测循环很小。 <div>
+The predictability of a valuation gap is read as evidence about how quickly the gap is corrected. The reading fails when the gap is observed imperfectly, because the components that make the observed gap more predictable conceal the dynamics of the persistent gap. A vector of gaps is described as a stationary Langevin system whose predictable energy separates into a part required by stationarity, parts due to the dispersion of correction speeds and to irreversible circulation between gaps, carried for diffusions by the probability current, and a residual. Additive transient components leave the antisymmetric lagged covariance unchanged, raise the apparent correction speed and the predictable fraction, and contract the normalized circulation with the square of the signal share when the noise is proportional to the latent covariance. Circulation sampled at a finite interval vanishes at multiples of half the rotation period, and the profile of autocorrelations across horizons separates persistent from transient components where one lag cannot. Simulations of controlled systems delimit what realistic samples can recover. In daily premiums of exchange traded funds to net asset value, transient components account for nearly all of the daily variation, the persistent gap corrects far more slowly than the observed gap suggests, the horizon profile out of sample follows the state space description, creations and redemptions respond to the persistent component only, and the transient component of international funds follows the asynchrony of net asset values. Observed circulation is small among funds and currency parity deviations, while latent circulation is not determined.
+
+arXiv categories: q-fin.PM
+]]></content:encoded>
+<pubDate>Tue, 29 Dec 2026 15:59:52 +0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 15:59:52 +0000</pubDate>
+</item>
+<item>
+<title>Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents</title>
+<link>https://arxiv.org/abs/2612.45911</link>
+<guid>https://arxiv.org/abs/2612.45911</guid>
+<content:encoded><![CDATA[
+<div> 金融大语言模型, 经验幻影, 记忆机制, 交易决策, 可靠性评估
+<br><br>总结: 本文指出了金融大语言模型代理中存在的“经验幻影”问题，真实交易经验可能提供不可靠指导。
+1. **记忆形成阶段**：代理可能将盈利性低于持仓不变的交易误记为成功。
+2. **记忆重用阶段**：过去表现优于参考的交易经验可能导致后续决策净回报降低。
+3. **现实表现**：模型在复杂市场环境下，即使具备推理和条件检查能力，仍难以准确筛选有用经验；且强推理能力未必总能提高回报。
+4. **结论**：可靠的金融记忆需要正确评估过去行动并判断其与当前决策的相关性。 <div>
+We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory formation, trading returns reflect both market movements and trading actions. Agents may remember a profitable rebalance as a success even when it earned less than leaving holdings unchanged. During memory reuse, a lesson from a trade that outperformed its reference can lower the next decision's net return, even when the agent sees current market conditions and past reuse outcomes. Controlled experiments show that models can accurately select useful experiences when the rules for applying them are clear or can be learned from sufficient examples. In real markets, however, models still struggle to identify which experiences benefit current decisions, even when they state the conditions for reuse and check whether the current context matches. Stronger reasoning also does not consistently improve returns: it sometimes avoids harmful choices but can reduce returns by missing more profitable opportunities. Reliable financial memory requires correctly evaluating past actions and judging whether their lessons apply to current decisions. Our source code is available at https://github.com/AgenticFinLab/Experience-Mirage .
+
+arXiv categories: cs.AI, q-fin.PM
+]]></content:encoded>
+<pubDate>Tue, 29 Dec 2026 04:27:27 +0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 04:27:27 +0000</pubDate>
+</item>
+<item>
+<title>Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation</title>
+<link>https://arxiv.org/abs/2612.42477</link>
+<guid>https://arxiv.org/abs/2612.42477</guid>
+<content:encoded><![CDATA[
+<div> 分布鲁棒投资组合优化, 极端风险, 重尾分布, 瓦瑟斯坦半径, 极值理论
+
+<br><br>总结:
+1. 分析了资产损失尾部概率与瓦瑟斯坦半径的相对衰减率，揭示了最优组合与名义分布渐近独立的条件。
+2. 指出极端相依性的误判会导致次优配置，即使半径已校准。
+3. 利用极值理论外推联合尾部构建名义分布，使得组合在目标尾部观测极少时仍相对最优。
+4. 在二阶尾部条件下量化了外推和稳健化的影响，并推导出用于数据驱动半径校准的统计基础（CLT）。 <div>
+We study the interplay between the nominal distribution and the Wasserstein radius in distributionally robust portfolio optimisation at extreme risk levels. Assuming that asset losses have heavy tails, we characterise how optimal portfolio allocations depend on the relative rates at which the tail probability and Wasserstein radius vanish. In particular, we identify a regime in which portfolio choice becomes asymptotically independent of the nominal distribution. We further show that misspecification of extremal dependence can lead to persistently suboptimal allocations even under oracle calibration of the radius. Motivated by these findings, we use extreme value theory to extrapolate the joint tail of asset losses and construct a nominal distribution tailored to the target risk level. The resulting portfolios are asymptotically optimal in relative terms, even when the expected number of observations in the target tail tends to zero. Under a second-order tail condition, we quantify the effects of extrapolation and robustification on portfolio choice and derive a central limit theorem that provides a statistical basis for data-driven calibration of the Wasserstein radius.
+
+arXiv categories: q-fin.PM, math.OC, math.PR, q-fin.RM
+]]></content:encoded>
+<pubDate>Sat, 26 Dec 2026 02:12:13 +0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 02:12:13 +0000</pubDate>
+</item>
+
+<item>
 <title>Similar Returns, Similar Holdings? A Partial Membership Approach to Comparing Mutual Funds</title>
 <link>https://arxiv.org/abs/2612.41277</link>
 <guid>https://arxiv.org/abs/2612.41277</guid>
 <content:encoded><![CDATA[
 <div> 部分成员模型, 共同基金, 投资组合相似性, 回报, 股权重叠
-<br><br>总结: 本文利用326只美国共同基金的月度回报，研究利用部分成员模型（PM）识别相似投资组合。研究发现，PM在预测持仓重叠和证券层面均优于Sharpe风格权重。将PM加入回归模型还能降低误差。结论表明，当缺乏持仓数据时，PM是评估基金相似性的有效工具。 <div>
+<br /><br />总结: 本文利用326只美国共同基金的月度回报，研究利用部分成员模型（PM）识别相似投资组合。研究发现，PM在预测持仓重叠和证券层面均优于Sharpe风格权重。将PM加入回归模型还能降低误差。结论表明，当缺乏持仓数据时，PM是评估基金相似性的有效工具。 <div>
 Can a fund's past returns identify which other funds have similar holdings? We study 326 U.S. mutual fund portfolios from 34 fund families. A partial membership (PM) model estimates latent profiles from monthly fund returns and represents each fund by its membership weights on those profiles. We rank candidate peers by the overlap of their membership weights and evaluate the rankings against subsequently disclosed holdings. For fund families held out when estimating the profiles, PM correctly orders 68.4-71.4$\%$ of peer comparisons by size-and-industry holdings overlap, compared with 63.7-66.0$\%$ for long-only Sharpe style weights. Among returns-based measures, PM also gives the most accurate ordering at the security level, and the peers it ranks least similar have the lowest subsequent overlap. Adding PM similarity to five conventional returns-based measures in a linear regression reduces root mean squared error for both overlap measures in all three held-out quarters. The results support using PM to compare funds when return histories are available but comparable holdings are not.
 
 arXiv categories: stat.AP, q-fin.PM, q-fin.ST
 ]]></content:encoded>
-<pubDate>Thu, 24 Dec 2026 17:13:03 +0000</pubDate>
 <pubDate>Thu, 24 Dec 2026 17:13:03 +0000</pubDate>
 </item>
 <item>
@@ -25,7 +127,7 @@ arXiv categories: stat.AP, q-fin.PM, q-fin.ST
 <content:encoded><![CDATA[
 <div> 投资组合分配 投资组合自由能 分配温度 回报温度 肥尾风险
 
-<br><br>总结:
+<br /><br />总结:
 1. 提出超越传统均值方差优化的热力学投资组合框架。
 2. 引入投资组合自由能，包含两个温度参数。
 3. 分配温度关联经济政策不确定性，控制分散化。
@@ -36,19 +138,17 @@ Going beyond conventional mean variance optimization, we develop a thermodynamic
 arXiv categories: q-fin.PM, q-fin.RM, q-fin.ST
 ]]></content:encoded>
 <pubDate>Thu, 24 Dec 2026 17:06:17 +0000</pubDate>
-<pubDate>Thu, 24 Dec 2026 17:06:17 +0000</pubDate>
 </item>
 <item>
 <title>Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction</title>
 <link>https://arxiv.org/abs/2612.40368</link>
 <guid>https://arxiv.org/abs/2612.40368</guid>
 <content:encoded><![CDATA[
-<div> 债券对冲, 协方差估计, 凸约束, 重建残差, 后悔证书<br><br>总结:1. 本文分析了受约束债券对冲中协方差估计误差的影响，确立了凸约束下的不变性，并提供了头寸响应的界和后悔证书。2. 在训练正交性下，误差仅取决于重建残差，重建型对冲无法减少自身的投影训练残差风险。3. 实证显示，暴露权重在9个无对冲组合中均改善重建，但在模型特定头寸中效果有限。4. 基于过去受约束损失的选择虽在7/9单元格降低波动率，但无法通过多重性调整。5. 纳入直接协方差估计后，基于损失的选择仅在3/9单元格优于固定样本协方差，且增加了换手率。6. 控制实验证实，当工具维度、历史和正则化使压缩有价值时，压缩才有效。 <div>
+<div> 债券对冲, 协方差估计, 凸约束, 重建残差, 后悔证书<br /><br />总结:1. 本文分析了受约束债券对冲中协方差估计误差的影响，确立了凸约束下的不变性，并提供了头寸响应的界和后悔证书。2. 在训练正交性下，误差仅取决于重建残差，重建型对冲无法减少自身的投影训练残差风险。3. 实证显示，暴露权重在9个无对冲组合中均改善重建，但在模型特定头寸中效果有限。4. 基于过去受约束损失的选择虽在7/9单元格降低波动率，但无法通过多重性调整。5. 纳入直接协方差估计后，基于损失的选择仅在3/9单元格优于固定样本协方差，且增加了换手率。6. 控制实验证实，当工具维度、历史和正则化使压缩有价值时，压缩才有效。 <div>
 Which covariance estimation errors change a constrained bond hedge? The relevant discrepancy is the change in instrument covariances with the portfolio remaining after a reference hedge. We characterize exact invariance under convex constraints, bound the position response in the candidate risk metric, and give a candidate-side regret certificate with exact slack. Under training orthogonality, these errors depend on reconstruction residuals alone; reconstruction-only hedges cannot reduce their own projected training residual risk relative to the reference position. Monthly hedges for three portfolios in the United States, Germany and Japan (1994--2023) show that exposure weighting improves reconstruction in all nine unhedged portfolios but only one at model-specific positions after output refitting. Selection by past constrained losses rather than curve reconstruction lowers volatility in seven of nine cells; none survives multiplicity adjustment, and the exercise is exploratory. When direct covariance estimates are included, loss-based selection improves on the fixed sample covariance in only three cells and increases turnover. Controlled experiments show when instrument dimension, estimation history and existing regularization make compression valuable.
 
 arXiv categories: q-fin.RM, q-fin.PM, q-fin.ST
 ]]></content:encoded>
-<pubDate>Thu, 24 Dec 2026 05:42:57 +0000</pubDate>
 <pubDate>Thu, 24 Dec 2026 05:42:57 +0000</pubDate>
 </item>
 <item>
@@ -58,7 +158,7 @@ arXiv categories: q-fin.RM, q-fin.PM, q-fin.ST
 <content:encoded><![CDATA[
 <div> 投资组合选择, 再平衡成本, 继承效应, 绩效评估, 退出机制
 
-<br><br>总结:
+<br /><br />总结:
 1. 研究无限期投资组合选择，考虑非凹奖励、投资组合限制及超线性再平衡成本。
 2. 周期权重继承使延续价值成为权重的函数，通过粘性刻画证明存在唯一性。
 3. 经理在评估日前预调整或因惩罚随时间增长而提前辞职，相同绩效可能因权重不同做出相反决定。
@@ -68,7 +168,6 @@ Periodic benchmark-based evaluation can induce fund managers to shift risk, whil
 arXiv categories: q-fin.PM
 ]]></content:encoded>
 <pubDate>Wed, 23 Dec 2026 13:22:33 +0000</pubDate>
-<pubDate>Wed, 23 Dec 2026 13:22:33 +0000</pubDate>
 </item>
 <item>
 <title>How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors</title>
@@ -76,7 +175,7 @@ arXiv categories: q-fin.PM
 <guid>https://arxiv.org/abs/2612.31948</guid>
 <content:encoded><![CDATA[
 <div> 交易 隐性时薪 模拟 预测能力 交易成本
-<br><br>总结:
+<br /><br />总结:
 - 研究利用模拟分析了个人交易员的隐性时薪。
 - 对比交易与持有策略，发现多数交易者收益不如持有。
 - 即使交易成本为零，交易时薪依然微薄，甚至为负。
@@ -86,7 +185,6 @@ People who trade their own stocks supply both the capital and the labor. How muc
 arXiv categories: q-fin.PM, q-fin.TR
 ]]></content:encoded>
 <pubDate>Sat, 19 Dec 2026 04:57:09 +0000</pubDate>
-<pubDate>Sat, 19 Dec 2026 04:57:09 +0000</pubDate>
 </item>
 <item>
 <title>Rank-dependent utility maximization under a variance constraint</title>
@@ -94,12 +192,11 @@ arXiv categories: q-fin.PM, q-fin.TR
 <guid>https://arxiv.org/abs/2612.31908</guid>
 <content:encoded><![CDATA[
 <div> 投资组合选择, 秩依赖效用, 方差约束, 最优分位数, 尾部函数
-<br><br>总结: 研究了带有无破产约束和方差上界约束的投资组合选择问题，利用秩依赖效用和分位数形式将其转化为凹最大化问题。证明了最优分位数的唯一性及约束活跃性，并给出了基于尾部函数和斯泰尔吉斯测度的变分特征及自由边界解释。文章开发了直接离散化方法，并通过数值示例展示了紧方差约束如何通过牺牲低价核状态财富来提升高价核状态财富，并增强稳定性。 <div>
+<br /><br />总结: 研究了带有无破产约束和方差上界约束的投资组合选择问题，利用秩依赖效用和分位数形式将其转化为凹最大化问题。证明了最优分位数的唯一性及约束活跃性，并给出了基于尾部函数和斯泰尔吉斯测度的变分特征及自由边界解释。文章开发了直接离散化方法，并通过数值示例展示了紧方差约束如何通过牺牲低价核状态财富来提升高价核状态财富，并增强稳定性。 <div>
 We study portfolio selection under rank-dependent utility with a concave utility function, subject to no-bankruptcy constraint and an upper bound constraint on the variance of terminal wealth. Although the objective is generally nonconcave in terminal wealth, a quantile formulation yields a concave maximization problem over square-integrable, nonnegative, non-decreasing quantile functions, with a linear budget constraint and a convex variance constraint. Under the stated assumptions, we establish constraint activity below the reference variance threshold and prove uniqueness of the constrained optimal quantile whenever it exists. We derive a variational characterization of the optimal quantile and reformulate the first-order optimality conditions using a tail function and complementarity with the quantile's Stieltjes measure. These conditions provide a necessary and sufficient integral--complementarity characterization of optimality and identify intervals on which the optimal quantile is constant, yielding a free-boundary interpretation. When the cumulative weighting function is absolutely continuous, the characterization admits an integro-differential representation. We also develop a direct discretization of the quantile problem and use numerical examples to illustrate the effects of the variance bound on the optimal terminal wealth distribution. In particular, the numerical examples illustrate how a tighter variance bound can raise terminal wealth in high-pricing-kernel states at the cost of lower wealth in low-pricing-kernel states. The performance becomes more stable with a tighter variance bound.
 
 arXiv categories: q-fin.PM, q-fin.RM
 ]]></content:encoded>
-<pubDate>Sat, 19 Dec 2026 03:46:08 +0000</pubDate>
 <pubDate>Sat, 19 Dec 2026 03:46:08 +0000</pubDate>
 </item>
 <item>
@@ -108,12 +205,11 @@ arXiv categories: q-fin.PM, q-fin.RM
 <guid>https://arxiv.org/abs/2612.30892</guid>
 <content:encoded><![CDATA[
 <div> 风险管理、投资组合选择、VaR、ES、Solvency II
-<br><br>总结: 本文研究同时包含VaR和ES的调整风险度量投资组合选择。首先确立存在性条件；其次，发现帕累托最优集合随参数变化可能不连续，支持均值-风险模型；最后，基于Solvency II的案例表明，调整度量能降低损失概率但增加资本，建议利用内部模型缓解危机期间资本低估风险。 <div>
+<br /><br />总结: 本文研究同时包含VaR和ES的调整风险度量投资组合选择。首先确立存在性条件；其次，发现帕累托最优集合随参数变化可能不连续，支持均值-风险模型；最后，基于Solvency II的案例表明，调整度量能降低损失概率但增加资本，建议利用内部模型缓解危机期间资本低估风险。 <div>
 Risk management is subject to both regulatory and internal requirements. For insurers, Value-at-Risk (VaR) is required by regulation, while Expected Shortfall (ES) is widely used internally. Standard one-period mean-risk portfolio selection, however, typically incorporates only one of these risk measures. We address this mismatch by studying portfolio selection with adjusted risk measures that incorporate VaR and ES simultaneously. First, we establish economically intuitive conditions ensuring the existence of optimal portfolios. Second, we show that the set of Pareto-optimal portfolios obtained by scalarization can change discontinuously as the risk aversion parameter varies. This sensitivity favors the mean-risk formulation when the investor's risk aversion is uncertain. Finally, a case study inspired by Solvency II shows that using an adjusted risk measure can substantially reduce the probability of certain losses at the cost of higher capital reserves. Our empirical findings also suggest that incorporating an additional internal model can help mitigate the risk of underestimating capital reserves during a period of crisis.
 
 arXiv categories: q-fin.MF, q-fin.PM, q-fin.RM
 ]]></content:encoded>
-<pubDate>Fri, 18 Dec 2026 14:47:13 +0000</pubDate>
 <pubDate>Fri, 18 Dec 2026 14:47:13 +0000</pubDate>
 </item>
 <item>
@@ -122,16 +218,14 @@ arXiv categories: q-fin.MF, q-fin.PM, q-fin.RM
 <guid>https://arxiv.org/abs/2612.30728</guid>
 <content:encoded><![CDATA[
 <div> 决策制定, 适应性, 非平稳环境, 矩阵分解, 概率漂移
-<br><br>总结:
+<br /><br />总结:
 本文探讨了在变化世界中学习系统的决策策略。研究发现，快速更新信念并不总是最优，关键取决于变化是改变了最佳决策还是仅改变了其概率。在模拟迷宫实验中，当仅发生概率漂移时，谨慎的加权平均策略优于快速适应；而在股票市场实验中，当最佳决策确实改变时，快速适应策略才有效。作者提出了一种基于矩阵分解的新方法，通过保持近期行为的一致性并检测偏离，实现了高回报和低回撤，验证了区分变化类型对选择学习方法的重要性。 <div>
 Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time. Real data, such as stock market prices, routinely break this assumption. A common view is that a learner facing a changing world should update its beliefs as quickly as possible. We show that this view is incomplete: the right choice depends on whether the changes alter which decision is best, or only how good each decision is. We study this question in two settings. In a small simulated maze where the amount of randomness drifts over time but the best route never changes, cautious learners that average over long histories make the fewest costly mistakes, while fast-adapting learners make the most. In about eight and a half years of daily prices of a widely traded fund that follows five hundred large American companies, where the best decision does appear to change over time, the cautious learners lose money and only the learners that keep adapting earn a positive return. One of these adaptive learners is a new method we propose. It summarizes the recent behavior of the environment with a compact matrix factorization, keeps that summary consistent from one day to the next so that it does not jump around, and adds a measure of how much the recent behavior departs from the summary. In the fund application, it gained about twenty-two percent and had the smallest peak-to-trough loss of all strategies tested, although simply buying and holding the fund earned more. The results suggest a simple question practitioners can ask before choosing a learning method: does the change in my data reverse which action is best?
 
 arXiv categories: econ.EM, cs.GT, eess.SY, q-fin.PM
 ]]></content:encoded>
 <pubDate>Fri, 18 Dec 2026 13:26:32 +0000</pubDate>
-<pubDate>Fri, 18 Dec 2026 13:26:32 +0000</pubDate>
 </item>
-
 <item>
 <title>Conic Reformulations and Lagrangian Decomposition for the Multiproduct Newsvendor Problem with a Fixed-Cost Budget Constraint</title>
 <link>https://arxiv.org/abs/2612.28446</link>

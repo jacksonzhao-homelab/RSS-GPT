@@ -320,3 +320,39 @@ Summarized using glm-4.7-flash
 Append: [The Verified Limit Order Book: Formal Proofs, Near-Zero Extraction Tax, and Asynchronous Shells for Market Simulation](https://arxiv.org/abs/2612.29770)
 append_entries: 9
 Finish: 2026-12-26 02:24:59.845075
+------------------------------------------------------
+Started: 2027-01-02 02:31:30.361308
+Existing_entries: 83
+Fetching from file://docs/arxiv-qfin-tr-raw.xml
+Token length: 1559
+Summarized using glm-4.7-flash
+Append: [Optimal Execution Games with Power-Law Transient Impact](https://arxiv.org/abs/2612.50826)
+Token length: 1666
+Summarized using glm-4.7-flash
+Append: [Certifying Backup Quality in Solver Auctions: Optimal Nested Calibration Paths](https://arxiv.org/abs/2612.50316)
+Token length: 1157
+Summarized using glm-4.7-flash
+Append: [Priority Fees and Hedge Design in Cross-Venue Arbitrage between Centralized and Decentralized Exchanges](https://arxiv.org/abs/2612.50312)
+Token length: 1370
+Summarized using glm-4.7-flash
+Append: [Asymmetric Zumbach Feedback in Quadratic Hawkes Processes: Stationarity and Crash Barriers](https://arxiv.org/abs/2612.49985)
+Token length: 1699
+Summarized using glm-4.7-flash
+Append: [The Cost of Waiting When Mean Reversion Fails to Pay What Investors Capture after Execution and Costs](https://arxiv.org/abs/2612.49486)
+Token length: 1606
+Summarized using glm-4.7-flash
+Append: [TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting](https://arxiv.org/abs/2612.47039)
+Token length: 1390
+Summarized using glm-4.7-flash
+Append: [PropAMMs: Liquidity Innovation and the Reincarnation of the Sandwich Attack](https://arxiv.org/abs/2612.46032)
+Token length: 1201
+Summarized using glm-4.7-flash
+Append: [How Much Does the Fill Model Matter? Fill Realism, Volume Matching and Placebo Tests in Market-Making Simulations on Binance Perpetuals](https://arxiv.org/abs/2612.43433)
+Token length: 1264
+Summarized using glm-4.7-flash
+Append: [Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making](https://arxiv.org/abs/2612.43316)
+Token length: 655
+Summarized using glm-4.7-flash
+Append: [State-Conditional Trading Behavior Across Onchain Execution Identities](https://arxiv.org/abs/2612.41768)
+append_entries: 10
+Finish: 2027-01-02 02:34:37.101200

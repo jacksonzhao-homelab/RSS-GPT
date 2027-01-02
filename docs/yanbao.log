@@ -223,3 +223,18 @@ Summarized using glm-4.7-flash
 Append: [策略周报：等待成长风格切换信号](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612201832924656)
 append_entries: 6
 Finish: 2026-12-26 02:19:18.875609
+------------------------------------------------------
+Started: 2027-01-02 02:30:41.071456
+Existing_entries: 43
+Fetching from file://docs/yanbao_raw.xml
+Token length: 565
+Summarized using glm-4.7-flash
+Append: [A股市场点评：小微盘承压](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612311833530682)
+Token length: 1384
+Summarized using glm-4.7-flash
+Append: [策略周评：宽基ETF净流入明显扩大——资金流跟踪系列（二十七）](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612281833244316)
+Token length: 569
+Summarized using glm-4.7-flash
+Append: [策略周报：市场情绪有待修复，控制仓位优先](https://data.eastmoney.com/report/zw_strategy.jshtml?infocode=AP202612281833224813)
+append_entries: 3
+Finish: 2027-01-02 02:31:30.326435

@@ -305,3 +305,27 @@ Summarized using glm-4.7-flash
 Append: [Building AI Agents for Nonstationary Environments in Finance and Beyond](https://arxiv.org/abs/2612.30728)
 append_entries: 8
 Finish: 2026-12-26 02:15:17.162888
+------------------------------------------------------
+Started: 2027-01-02 02:28:14.592153
+Existing_entries: 71
+Fetching from file://docs/arxiv-qfin-pm-raw.xml
+Token length: 1699
+Summarized using glm-4.7-flash
+Append: [The Cost of Waiting When Mean Reversion Fails to Pay What Investors Capture after Execution and Costs](https://arxiv.org/abs/2612.49486)
+Token length: 1577
+Summarized using glm-4.7-flash
+Append: [The Price of Protection Against Adverse Residual Correlations](https://arxiv.org/abs/2612.47527)
+Token length: 1753
+Summarized using glm-4.7-flash
+Append: [A Hilbert space perspective on the virtue of complexity in return prediction](https://arxiv.org/abs/2612.47386)
+Token length: 1721
+Summarized using glm-4.7-flash
+Append: [Apparent predictability and hidden dynamics of imperfectly observed valuation gaps](https://arxiv.org/abs/2612.46849)
+Token length: 1562
+Summarized using glm-4.7-flash
+Append: [Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents](https://arxiv.org/abs/2612.45911)
+Token length: 1245
+Summarized using glm-4.7-flash
+Append: [Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation](https://arxiv.org/abs/2612.42477)
+append_entries: 6
+Finish: 2027-01-02 02:30:40.252415

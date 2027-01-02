@@ -385,3 +385,42 @@ Summarized using glm-4.7-flash
 Append: [Parameter Selection for Topological Data Analysis of Financial Market Instabilities](https://arxiv.org/abs/2612.31824)
 append_entries: 11
 Finish: 2026-12-26 02:09:58.796214
+------------------------------------------------------
+Started: 2027-01-02 02:25:24.154310
+Existing_entries: 101
+Fetching from file://docs/arxiv-qfin-st-raw.xml
+Token length: 997
+Summarized using glm-4.7-flash
+Append: [Stability of Linear Models Under Temporal Aggregation](https://arxiv.org/abs/2612.50470)
+Token length: 1666
+Summarized using glm-4.7-flash
+Append: [Certifying Backup Quality in Solver Auctions: Optimal Nested Calibration Paths](https://arxiv.org/abs/2612.50316)
+Token length: 1269
+Summarized using glm-4.7-flash
+Append: [Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026](https://arxiv.org/abs/2612.48842)
+Token length: 1652
+Summarized using glm-4.7-flash
+Append: [Gaussian Process Covariances for the Prediction Error of Boosted Trees](https://arxiv.org/abs/2612.48777)
+Token length: 1126
+Summarized using glm-4.7-flash
+Append: [When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis](https://arxiv.org/abs/2612.48738)
+Token length: 1493
+Summarized using glm-4.7-flash
+Append: [What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation](https://arxiv.org/abs/2612.47398)
+Token length: 1753
+Summarized using glm-4.7-flash
+Append: [A Hilbert space perspective on the virtue of complexity in return prediction](https://arxiv.org/abs/2612.47386)
+Token length: 1257
+Summarized using glm-4.7-flash
+Append: [Multibranch Multifractal Spectra in Heterogeneous Time Series: A Cumulant-Based Analysis](https://arxiv.org/abs/2612.46322)
+Token length: 1179
+Summarized using glm-4.7-flash
+Append: [Moment Characterizations and Nonparametric Testing for Stochastic Orders](https://arxiv.org/abs/2612.44373)
+Token length: 1521
+Summarized using glm-4.7-flash
+Append: [What Backtests Cannot See](https://arxiv.org/abs/2612.43535)
+Token length: 1331
+Summarized using glm-4.7-flash
+Append: [A Sign-Guided Lasso for Multi-Response Regression with Correlated Predictors](https://arxiv.org/abs/2612.42943)
+append_entries: 11
+Finish: 2027-01-02 02:28:14.561304
